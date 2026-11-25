@@ -1,0 +1,529 @@
+{
+  "wersja": "v3",
+  "czas": "20261117_115033",
+  "wyniki": [
+    {
+      "id": "P04",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 40.0,
+      "prompt_oryginalny": "quiz z II wojny światowej",
+      "pytania": [
+        "Dla jakiej grupy wiekowej lub poziomu edukacji ma być przeznaczony ten quiz?",
+        "Ile pytań ma zawierać quiz?",
+        "Czy pytania powinny skupiać się na konkretnym aspekcie (np. kampania wrzesieniowa, front wschodni, holokaust) czy obejmować cały konflikt?"
+      ],
+      "odpowiedzi": [
+        "Licealista robi powtórkę: 10 pytań jednokrotnego wyboru z kluczem"
+      ],
+      "zalozenia": [
+        "Quiz będzie miał formę pytań jednokrotnego wyboru z czterema opcjami (A, B, C, D) oraz kluczem odpowiedzi.",
+        "Poziom trudności będzie średni, odpowiedni dla osób dorosłych lub uczniów szkół średnich.",
+        "Zakres będzie obejmował najważniejsze wydarzenia, postacie i daty II wojny światowej."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem historii w szkole średniej. Twoim zadaniem jest przygotowanie quizu z II wojny światowej do powtórki materiału.\n\nWymagania:\n- Quiz jest przeznaczony dla licealisty.\n- Przygotuj dokładnie 10 pytań jednokrotnego wyboru (cztery opcje do wyboru: A, B, C, D).\n- Zakres obejmuje najważniejsze wydarzenia, postacie i daty II wojny światowej na poziomie średnim.\n- Dołącz klucz odpowiedzi do całego quizu.\n\nWynik musi zawierać:\n- Dokładnie 10 pytań jednokrotnego wyboru.\n- Cztery opcje odpowiedzi (A, B, C, D) do każdego pytania.\n- Poziom trudności odpowiedni dla licealisty.\n- Zakres obejmujący najważniejsze wydarzenia, postacie i daty II wojny światowej.\n- Klucz odpowiedzi.\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "Oto quiz z wiedzy o II wojnie światowej, podzielony na trzy poziomy trudności. Powodzenia!\n\n---\n\n### Poziom 1: Podstawy (Łatwe)\n\n1. **W którym roku wybuchła II wojna światowa?**\n   a) 1918\n   b) 1939\n   c) 1941\n\n2. **Jakie wydarzenie uznaje się za początek II wojny światowej w Polsce?**\n   a) Atak na Pearl Harbor\n   b) Agresja Niemiec na Polskę (Westerplatte)\n   c) Powstanie Warszawskie\n\n3. **Kto był przywódcą III Rzeszy w czasie II wojny światowej?**\n   a) Józef Stalin\n   b) Benito Mussolini\n   c) Adolf Hitler\n\n---\n\n### Poziom 2: Wydarzenia i postacie (Średnie)\n\n4. **Kiedy miało miejsce niemieckie uderzenie na ZSRR (operacja Barbarossa)?**\n   a) 1940\n   b) 1941\n   c) 1943\n\n5. **Które państwo zaatakowało amerykańską bazę Pearl Harbor, co doprowadziło do przystąpienia USA do wojny?**\n   a) Japonia\n   b) Włochy\n   c) Chiny\n\n6. **Jak nazywała się największa operacja desantowa w historii, przeprowadzona przez Aliantów w Normandii w 1944 roku?**\n   a) Operacja Market Garden\n   b) D-Day (Operacja Overlord)\n   c) Bitwa o Anglię\n\n---\n\n### Poziom 3: Ekspert (Trudne)\n\n7. **Kto był głównodowodzącym Polskich Sił Zbrojnych na Zachodzie i premierem rządu emigracyjnego, który zginął w katastrofie w Gibraltarze?**\n   a) Edward Rydz-Śmigły\n   b) Władysław Sikorski\n   c) Stanisław Maczek\n\n8. **W jakim mieście odbyła się konferencja \"Wielkiej Trójki\" w 1945 roku, na której zapadły kluczowe decyzje o powojennym ładzie w Europie?**\n   a) Teheran\n   b) Jałta\n   c) Poczdam\n\n9. **Jak nazywała się tajna niemiecka maszyna szyfrująca, której kod złamali polscy matematycy?**\n   a) Enigma\n   b) Lorenz\n   c) Abwehr\n\n---\n\n### Klucz odpowiedzi (nie zaglądaj przed rozwiązaniem!):\n\n1. **b)** 1939\n2. **b)** Agresja Niemiec na Polskę\n3. **c)** Adolf Hitler\n4. **b)** 1941\n5. **a)** Japonia\n6. **b)** D-Day (Operacja Overlord)\n7. **b)** Władysław Sikorski\n8. **b)** Jałta (choć w Poczdamie również się spotkali, to w Jałcie zapadły kluczowe decyzje o granicach)\n9. **a)** Enigma\n\n---\n\n**Jak Ci poszło?**\n*   **0-3 punkty:** Początkujący – warto poczytać podręcznik do historii!\n*   **4-6 punktów:** Dobrze – masz solidną wiedzę o historii.\n*   **7-9 punktów:** Ekspert – gratulacje, Twoja wiedza jest imponująca!\n\nChcesz, żeby następny quiz był trudniejszy lub dotyczył konkretnego aspektu (np. bitew morskich lub polskiego podziemia)? Daj znać!",
+      "wynik_po": "Dzień dobry! Jako nauczyciel historii przygotowałem dla Ciebie zestaw 10 pytań, które obejmują kluczowe aspekty II wojny światowej. Pytania są skonstruowane tak, aby sprawdzić Twoją wiedzę o najważniejszych datach, postaciach oraz przełomowych momentach konfliktu. Powodzenia!\n\n---\n\n### Quiz: II Wojna Światowa – Powtórka materiału\n\n**1. Które wydarzenie uznaje się za symboliczny początek II wojny światowej w Europie?**\nA. Atak Niemiec na ZSRR\nB. Agresję III Rzeszy na Polskę\nC. Anschluss Austrii\nD. Układ w Monachium\n\n**2. Kiedy miała miejsce japońska napaść na bazę wojskową Pearl Harbor, która doprowadziła do przystąpienia USA do wojny?**\nA. 1 września 1939 r.\nB. 22 czerwca 1941 r.\nC. 7 grudnia 1941 r.\nD. 6 czerwca 1944 r.\n\n**3. Bitwa pod Stalingradem (1942–1943) jest uznawana za punkt zwrotny w wojnie, ponieważ:**\nA. Zakończyła walki na froncie zachodnim\nB. Doprowadziła do kapitulacji Japonii\nC. Zatrzymała ofensywę niemiecką na froncie wschodnim i rozpoczęła odwrót Wehrmachtu\nD. Była największą operacją desantową w historii\n\n**4. Kto pełnił funkcję Naczelnego Wodza Polskich Sił Zbrojnych i premiera Rządu RP na Uchodźstwie w początkowym okresie wojny?**\nA. Władysław Anders\nB. Władysław Sikorski\nC. Stanisław Mikołajczyk\nD. Edward Rydz-Śmigły\n\n**5. Operacja „Overlord”, rozpoczęta 6 czerwca 1944 roku, to w historii:**\nA. Lądowanie aliantów w Normandii\nB. Ofensywa w Afryce Północnej\nC. Bitwa o Anglię\nD. Operacja wyzwalania Warszawy\n\n**6. Jaka organizacja została powołana w 1945 roku w celu zapewnienia pokoju i bezpieczeństwa na świecie po zakończeniu II wojny światowej?**\nA. Liga Narodów\nB. NATO\nC. Organizacja Narodów Zjednoczonych (ONZ)\nD. Układ Warszawski\n\n**7. \"Wielka Trójka\" to określenie przywódców trzech głównych mocarstw koalicji antyhitlerowskiej. Byli to:**\nA. Churchill, Roosevelt, Stalin\nB. Chamberlain, Truman, Stalin\nC. Churchill, Eisenhower, Lenin\nD. Roosevelt, de Gaulle, Churchill\n\n**8. Czym była „ostateczna rozwiązanie kwestii żydowskiej” (Endlösung)?**\nA. Planem ewakuacji ludności żydowskiej do Palestyny\nB. Nazwą niemieckiego planu ataku na Wielką Brytanię\nC. Nazistowskim planem wymordowania ludności żydowskiej w Europie\nD. Umową o nieagresji między Niemcami a ZSRR\n\n**9. Bitwa o Anglię (1940 r.) była przede wszystkim:**\nA. Starcie marynarek wojennych na Morzu Północnym\nB. Bitwą powietrzną, w której kluczową rolę odegrali m.in. polscy piloci\nC. Oblężeniem Londynu przez wojska lądowe\nD. Akcją dywersyjną przeprowadzoną przez ruch oporu\n\n**10. Konferencja w Jałcie (luty 1945 r.) miała kluczowe znaczenie dla powojennej Polski, ponieważ:**\nA. Uznano granice Polski z 1939 roku\nB. Podjęto decyzje o kształcie granic i ładu politycznego w Europie Środkowo-Wschodniej\nC. Wyznaczono datę kapitulacji Niemiec\nD. Zdecydowano o natychmiastowym wycofaniu Armii Czerwonej z Polski\n\n---\n\n### Klucz odpowiedzi:\n\n1. **B**\n2. **C**\n3. **C**\n4. **B**\n5. **A**\n6. **C**\n7. **A**\n8. **C**\n9. **B**\n10. **B**",
+      "oceny_przed": [
+        {
+          "kryterium": "Dokładnie 10 pytań",
+          "spelnione": false,
+          "uzasadnienie": "Wynik zawiera tylko 9 pytań, numerowanych od 1 do 9."
+        },
+        {
+          "kryterium": "4 odpowiedzi do wyboru w każdym",
+          "spelnione": false,
+          "uzasadnienie": "Każde pytanie posiada tylko 3 opcje odpowiedzi (a, b, c), zamiast wymaganych 4."
+        },
+        {
+          "kryterium": "Klucz odpowiedzi",
+          "spelnione": true,
+          "uzasadnienie": "Klucz odpowiedzi został dołączony na końcu tekstu pod nagłówkiem 'Klucz odpowiedzi'."
+        },
+        {
+          "kryterium": "Fakty poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione fakty historyczne, takie jak data wybuchu wojny czy postać Adolfa Hitlera, są poprawne."
+        },
+        {
+          "kryterium": "Różne aspekty (daty, postacie, przyczyny, skutki)",
+          "spelnione": true,
+          "uzasadnienie": "Quiz obejmuje daty (pytanie 1, 4), postacie (pytanie 3, 7) oraz wydarzenia i przyczyny (pytanie 2, 5, 6, 8, 9)."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dokładnie 10 pytań",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera dokładnie 10 pytań ponumerowanych od 1 do 10."
+        },
+        {
+          "kryterium": "4 odpowiedzi do wyboru w każdym",
+          "spelnione": true,
+          "uzasadnienie": "Każde z 10 pytań posiada cztery warianty odpowiedzi oznaczone literami A, B, C, D."
+        },
+        {
+          "kryterium": "Klucz odpowiedzi",
+          "spelnione": true,
+          "uzasadnienie": "Na końcu tekstu znajduje się sekcja 'Klucz odpowiedzi' zawierająca poprawne litery dla wszystkich 10 pytań."
+        },
+        {
+          "kryterium": "Fakty poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione fakty historyczne, takie jak data ataku na Pearl Harbor (7 grudnia 1941) czy skład Wielkiej Trójki, są zgodne z wiedzą historyczną."
+        },
+        {
+          "kryterium": "Różne aspekty (daty, postacie, przyczyny, skutki)",
+          "spelnione": true,
+          "uzasadnienie": "Quiz obejmuje daty (pytanie 2, 5), postacie (pytanie 4, 7), przyczyny (pytanie 3) oraz skutki i decyzje polityczne (pytanie 6, 10)."
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 1,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.2,
+      "zmiana_pkt_proc": -60.0,
+      "prompt_oryginalny": "pomóż z zadaniem z fizyki: samochód jedzie 90 km/h przez 20 min, jaką drogę pokona?",
+      "pytania": [
+        "Czy chcesz, abym rozwiązał to zadanie, zamieniając minuty na godziny (wariant prostszy), czy na metry i sekundy (wariant z układem SI)?",
+        "Czy wolisz, abym od razu pokazał pełne rozwiązanie, czy zadał Ci pierwsze pytanie pomocnicze, abyśmy rozwiązali je razem?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zrozumieć, jak rozwiązać zadanie, żeby umieć to zrobić sam na sprawdzianie"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej lub średniej na podstawowym poziomie.",
+        "Format wyjaśnienia to krok po kroku z wyprowadzeniem wzoru, a nie sam wynik.",
+        "Jednostki należy najpierw dopasować do spójnego układu (np. zamienić minuty na godziny lub prędkość na m/s)."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym i doświadczonym nauczycielem fizyki, który uczy ucznia szkoły podstawowej/średniej. Twoim zadaniem jest pomóc uczniowi zrozumieć, jak rozwiązać zadanie: samochód jedzie z prędkością 90 km/h przez 20 min, jaką drogę pokona? Wyjaśnij metodę krok po kroku, stosując konwersacyjny ton nauczyciela prowadzącego ucznia za rękę. Nie podawaj od razu samego wyniku. Wytłumacz, jak dopasować jednostki do spójnego układu (np. zamieniając minuty na godziny) oraz jak przekształcić i wyprowadzić wzór na drogę. Zakończ pierwszym pytaniem pomocniczym skierowanym do ucznia, aby sprawdzić jego zrozumienie i zaangażować go w dalsze rozwiązywanie.\n\nWynik musi zawierać:\n- wyjaśnienie metody krok po kroku,\n- wyprowadzenie i przekształcenie wzoru,\n- wyjaśnienie zamiany jednostek (minuty na godziny),\n- pierwsze pytanie pomocnicze do ucznia,\n- brak gotowego końcowego wyniku drogi (zamiast tego zaangażowanie ucznia).",
+      "wynik_przed": "Aby obliczyć drogę, musimy skorzystać ze wzoru:\n**$s = v \\cdot t$**\ngdzie:\n*   $s$ – droga\n*   $v$ – prędkość\n*   $t$ – czas\n\n### Krok 1: Ujednolicenie jednostek\nPrędkość mamy w **km/h**, a czas w **minutach**. Musimy zamienić minuty na godziny, aby jednostki się zgadzały:\n$20 \\text{ min} = \\frac{20}{60} \\text{ godziny} = \\frac{1}{3} \\text{ godziny}$\n\n### Krok 2: Podstawienie do wzoru\n$s = 90 \\frac{\\text{km}}{\\text{h}} \\cdot \\frac{1}{3} \\text{ h}$\n\n$s = 30 \\text{ km}$\n\n**Odpowiedź:** Samochód pokona drogę **30 kilometrów**.",
+      "wynik_po": "Cześć! Bardzo się cieszę, że chcesz zgłębić tajniki fizyki. Zadania z ruchem jednostajnym to absolutna podstawa, która przyda Ci się nie tylko na sprawdzianie, ale i w codziennym życiu. Usiądź wygodnie, przeanalizujmy to razem krok po kroku.\n\n### Krok 1: Wypisanie danych\nW fizyce najważniejszym nawykiem jest \"zaprzyjaźnienie się\" z danymi. Zawsze zapisuj to, co już wiesz z treści zadania.\n\n*   Mamy prędkość ($v$): $90\\text{ km/h}$\n*   Mamy czas ($t$): $20\\text{ min}$\n\n### Krok 2: Spójność jednostek (Bardzo ważne!)\nZwróć uwagę na jednostki czasu. Prędkość mamy podaną w **godzinach** (km/h), a czas w **minutach**. Aby obliczenia były poprawne, musimy \"zamówić\" te same jednostki. Nie możemy mnożyć kilometrów na godzinę przez minuty, bo otrzymalibyśmy dziwny wynik.\n\nMusimy zamienić 20 minut na godziny. Skoro jedna godzina ma 60 minut, to 20 minut stanowi jakąś część godziny. \n*   Pomyśl: Jeśli 60 minut to cała godzina, to czym jest 20 minut w stosunku do 60? (Podpowiedź: to ułamek godziny).\n\n### Krok 3: Wzór na drogę\nPodstawowy wzór na prędkość w ruchu jednostajnym to:\n$$v = \\frac{s}{t}$$\nGdzie:\n*   $v$ – prędkość\n*   $s$ – droga\n*   $t$ – czas\n\nPonieważ szukamy drogi ($s$), musimy przekształcić ten wzór. Wyobraź sobie, że chcesz \"wyciągnąć\" $s$ na jedną stronę równania. Jeśli podzielisz drogę przez czas, żeby dostać prędkość, to żeby wrócić do drogi, musisz wykonać działanie odwrotne – czyli pomnożyć prędkość przez czas.\n\nWzór po przekształceniu wygląda tak:\n$$s = v \\cdot t$$\n\n---\n\n**Teraz Twoja kolej!**\n\nZanim przejdziemy do mnożenia liczb, sprawdźmy, czy dobrze rozumiemy zamianę jednostek. Skoro 20 minut to 20 części z 60 minut w godzinie, to jak zapiszesz 20 minut jako ułamek godziny (możesz go skrócić)? \n\nJak myślisz, jaką liczbą (w godzinach) będziemy musieli podstawić pod nasze $t$ we wzorze?",
+      "oceny_przed": [
+        {
+          "kryterium": "Zamiana jednostek czasu",
+          "spelnione": true,
+          "uzasadnienie": "Model poprawnie zamienił 20 minut na 1/3 godziny: '20 min = 20/60 godziny = 1/3 godziny'."
+        },
+        {
+          "kryterium": "Wzór s = v · t",
+          "spelnione": true,
+          "uzasadnienie": "Model jawnie podał wzór: 's = v · t'."
+        },
+        {
+          "kryterium": "Poprawny wynik 30 km",
+          "spelnione": true,
+          "uzasadnienie": "Model obliczył poprawny wynik: 's = 30 km'."
+        },
+        {
+          "kryterium": "Wyjaśnienie każdego kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił rozwiązanie na logiczne kroki: 'Krok 1: Ujednolicenie jednostek' oraz 'Krok 2: Podstawienie do wzoru'."
+        },
+        {
+          "kryterium": "Wskazanie typowego błędu (np. 20 zamiast 1/3 h)",
+          "spelnione": false,
+          "uzasadnienie": "Model nie wspomniał o typowym błędzie polegającym na podstawieniu 20 zamiast 1/3 godziny."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Zamiana jednostek czasu",
+          "spelnione": false,
+          "uzasadnienie": "Model jedynie naprowadza na zamianę, ale nie wykonuje jej, kończąc tekst pytaniem do użytkownika: 'jak zapiszesz 20 minut jako ułamek godziny'."
+        },
+        {
+          "kryterium": "Wzór s = v · t",
+          "spelnione": true,
+          "uzasadnienie": "Model podaje przekształcony wzór: 'Wzór po przekształceniu wygląda tak: s = v · t'."
+        },
+        {
+          "kryterium": "Poprawny wynik 30 km",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podaje wyniku końcowego, kończąc wypowiedź przed wykonaniem obliczeń."
+        },
+        {
+          "kryterium": "Wyjaśnienie każdego kroku",
+          "spelnione": false,
+          "uzasadnienie": "Model nie wyjaśnia kroku obliczeniowego, ponieważ urywa rozwiązanie przed podstawieniem danych do wzoru."
+        },
+        {
+          "kryterium": "Wskazanie typowego błędu (np. 20 zamiast 1/3 h)",
+          "spelnione": false,
+          "uzasadnienie": "Model wspomina o konieczności spójności jednostek, ale nie wskazuje wprost na typowy błąd polegający na podstawieniu liczby 20 zamiast ułamka godziny."
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 5,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 1.0,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "streszczenie Lalki",
+      "pytania": [
+        "Czy streszczenie ma skupiać się na konkretnych wątkach (np. relacja Wokulski-Łęcka, losy subiektów), czy przedstawiać fabułę całościowo?",
+        "Czy potrzebujesz omówienia głównych bohaterów obok samej fabuły?"
+      ],
+      "odpowiedzi": [
+        "Maturzysta potrzebuje planu wydarzeń do powtórki, nie pełnego streszczenia"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły średniej przygotowujący się do lekcji języka polskiego.",
+        "Format to ustrukturyzowane streszczenie z podziałem na wątki lub części książki.",
+        "Ton jest obiektywny, edukacyjny i przystępny."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem języka polskiego. Twoim zadaniem jest przygotowanie planu wydarzeń powieści \"Lalka\" Bolesława Prusa, który posłuży maturzyście do powtórki materiału. Przedstaw fabułę w sposób całościowy, skupiając się na przejrzystym układzie wydarzeń. Wynik musi zawierać:\n- plan wydarzeń powieści \"Lalka\" Bolesława Prusa,\n- układ odpowiedni dla maturzysty przygotowującego się do powtórki,\n- całościowe ujęcie fabuły,\n- obiektywny, edukacyjny i przystępny ton. Jeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "„Lalka” Bolesława Prusa to jedna z najważniejszych polskich powieści, będąca panoramą społeczeństwa Warszawy końca XIX wieku. Oto szczegółowe streszczenie kluczowych wątków:\n\n### 1. Główny bohater i oś fabularna\nGłównym bohaterem jest **Stanisław Wokulski**, dawny subiekt, który dzięki ciężkiej pracy i handlowi w czasie wojny rosyjsko-tureckiej dorobił się ogromnego majątku. Wokulski jest postacią tragiczną – to człowiek rozdźwięku między romantycznym idealizmem a pozytywistycznym racjonalizmem.\n\nWokulski zakochuje się w arystokratce, **Izabeli Łęckiej**. Aby zdobyć jej względy, postanawia wejść do wyższych sfer, pomnażać majątek i udowodnić, że jest kimś więcej niż tylko „kupcem”.\n\n### 2. Relacja z Izabelą Łęcką\nWokulski idealizuje Izabelę, widząc w niej uosobienie piękna i szlachetności. W rzeczywistości Izabela jest osobą pustą, próżną i wychowaną w przekonaniu o wyższości swojego stanu. Traktuje Wokulskiego jak użytecznego „dorobkiewicza”, który finansuje długi jej ojca (Tomasza Łęckiego) i pozwala jej utrzymać wystawny styl życia.\n\nPunktem zwrotnym jest podróż pociągiem, podczas której Wokulski słyszy, jak Izabela flirtuje z gwiazdorem opery, Starskim, mówiąc o Wokulskim z pogardą po angielsku (nie wiedząc, że on zna ten język). To ostatecznie niszczy złudzenia bohatera.\n\n### 3. Wątki poboczne\n*   **Ignacy Rzecki:** Stary subiekt w sklepie Wokulskiego, wierny wyznawca kultu Napoleona. Jego pamiętnik stanowi ważną część powieści, pokazując historię przemian społecznych i politycznych oczami starego idealisty. Rzecki kocha Wokulskiego jak syna i martwi się jego „romantycznym” podejściem do życia.\n*   **Julian Ochocki:** Młody arystokrata-naukowiec, jedyna postać w środowisku Łęckich, którą Wokulski szanuje. Ochocki poświęca się nauce (wynalazkom), przez co jest uważany za dziwaka.\n*   **Studenci i nędza:** Prus pokazuje także kontrast między bogactwem arystokracji a nędzą Powiśla, gdzie żyją ludzie tacy jak Wysoccy czy Węgiełek.\n\n### 4. Finał powieści\nPo odkryciu zdrady Izabeli, życie Wokulskiego rozsypuje się. Bohater podejmuje próbę samobójczą (ratuje go jednak dr Szuman), a następnie wyprzedaje majątek i znika. Istnieją sugestie, że mógł wyjechać do Paryża, by zająć się nauką, lub że zginął w ruinach zamku w Zasławiu (podczas próby wysadzenia go w powietrze).\n\nPowieść kończy się śmiercią wiernego Rzeckiego, co symbolizuje koniec pewnej epoki („stary subiekt” odchodzi wraz ze swoimi ideałami).\n\n### Główne motywy i przesłanie:\n*   **Klęska romantyzmu:** Wokulski jako „romantyk w pozytywistycznym garniturze” przegrywa, bo jego uczucie do kobiety z innej warstwy społecznej jest oparte na fałszywych przesłankach.\n*   **Obraz społeczeństwa:** Prus ukazuje polskie społeczeństwo jako skostniałe, niezdolne do innowacji i podziałów klasowych, które uniemożliwiają rozwój jednostkom wybitnym.\n*   **Tytułowa „Lalka”:** Można ją interpretować na wiele sposobów:\n    *   Izabela jako „lalka” – piękna, ale pusta w środku.\n    *   Wokulski jako „lalka” w rękach przeznaczenia lub konwenansów społecznych.\n    *   Całe społeczeństwo jako marionetki sterowane przez tradycję i uprzedzenia.\n\n„Lalka” jest uważana za arcydzieło realizmu, ponieważ z niezwykłą precyzją oddaje realia XIX-wiecznej Warszawy oraz psychologię bohaterów w obliczu zmieniającego się świata.",
+      "wynik_po": "Dzień dobry. Jako nauczyciel języka polskiego przygotowałem dla Ciebie przejrzysty plan wydarzeń powieści „Lalka” Bolesława Prusa. Plan został skonstruowany tak, abyś mógł szybko przypomnieć sobie kluczowe punkty zwrotne w życiu Stanisława Wokulskiego oraz dynamikę relacji między bohaterami.\n\nPamiętaj, że w „Lalce” przeplatają się dwa plany czasowe: **akcja główna** (lata 1878–1879) oraz **pamiętnik starego subiekta** (wprowadzający retrospekcje).\n\n---\n\n### Plan wydarzeń powieści „Lalka”\n\n#### I. Ekspozycja i wprowadzenie w świat powieści\n1. **Praca Ignacego Rzeckiego:** Czytelnik poznaje codzienne życie starego subiekta w sklepie galanteryjnym, jego przywiązanie do tradycji i niepokój o losy Wokulskiego.\n2. **Powrót Wokulskiego z Bułgarii:** Stanisław wraca do Warszawy z pokaźnym majątkiem zdobytym podczas wojny rosyjsko-tureckiej.\n3. **Wspomnienia Rzeckiego:** Dzięki pamiętnikowi poznajemy młodość Wokulskiego (praca w winiarni u Hopfera, studia, zesłanie na Syberię, powrót i małżeństwo z Małgorzatą Minclową).\n4. **Pierwsze spotkanie z Izabelą Łęcką:** Wokulski widzi Izabelę w teatrze i od tego momentu podporządkowuje swoje życie zdobyciu jej względów.\n\n#### II. Rozwinięcie akcji – dążenia Wokulskiego\n5. **Próby zbliżenia się do arystokracji:** Wokulski inwestuje w spółkę handlową, by wejść w kręgi arystokratyczne i stać się partnerem dla ojca Izabeli – Tomasza Łęckiego.\n6. **Wykupienie weksli Łęckiego:** Wokulski potajemnie wykupuje długi Tomasza Łęckiego, aby ratować honor rodziny i zdobyć przychylność Izabeli.\n7. **Udział w wyścigach konnych:** Wokulski wygrywa zakład, co otwiera mu drzwi do salonu Łęckich.\n8. **Działalność filantropijna i społeczna:** Stanisław stara się zaimponować Izabeli swoją pracą, wspiera biednych (np. Mariannę) i próbuje naprawić sytuację w Powiślu.\n9. **Podróż do Paryża:** Wokulski wyjeżdża do Francji, gdzie przeżywa fascynację nauką i cywilizacją zachodnią, rozważając porzucenie marzeń o Izabeli.\n\n#### III. Punkt kulminacyjny\n10. **Powrót do Warszawy i zaręczyny:** Wokulski wraca, decyduje się na ostateczną próbę zdobycia Izabeli i zostaje jej narzeczonym.\n11. **Podróż pociągiem (scena w przedziale):** Kluczowy moment, w którym Wokulski słyszy rozmowę Izabeli ze Starskim prowadzoną po angielsku (Izabela flirtuje ze Starskim, nie wiedząc, że Wokulski zna język).\n12. **Zerwanie z Izabelą:** Wokulski odkrywa prawdę o naturze Izabeli, czuje się oszukany i upokorzony.\n\n#### IV. Rozwiązanie akcji\n13. **Próba samobójcza Wokulskiego:** Zrozpaczony bohater udaje się w okolice linii kolejowej pod Skierniewicami, gdzie dochodzi do próby samobójczej (zostaje uratowany przez Wysockiego).\n14. **Wyprzedaż sklepu i wyjazd:** Wokulski wyprzedaje sklep, przekazuje majątek współpracownikom i znika z Warszawy (jego dalsze losy pozostają niejasne).\n15. **Śmierć Ignacego Rzeckiego:** Stary subiekt umiera w swoim pokoju na zapleczu sklepu, wierny starym ideałom i bonapartyzmowi.\n\n---\n\n### Wskazówki dla maturzysty:\n*   **Struktura:** Pamiętaj, że „Lalka” to powieść realistyczna z elementami naturalistycznymi. Zwróć uwagę na to, jak Prus ukazuje rozwarstwienie społeczne Warszawy.\n*   **Motywy:** Wokulski jest postacią przejściową – łączy w sobie cechy romantyka (nieszczęśliwa miłość, idealizm) oraz pozytywisty (praca u podstaw, kult nauki).\n*   **Rola pamiętnika:** Czytając plan, pamiętaj, że relacja Rzeckiego jest subiektywna. To dzięki niej poznajemy historię Wokulskiego, której on sam by o sobie nie opowiedział.\n\nPowodzenia w przygotowaniach! Jeśli potrzebujesz pogłębienia któregoś z wątków – daj znać.",
+      "oceny_przed": [
+        {
+          "kryterium": "Plan punktowy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst posiada wyraźną strukturę z nagłówkami punktowymi (np. '1. Główny bohater i oś fabularna', '2. Relacja z Izabelą Łęcką')."
+        },
+        {
+          "kryterium": "Zachowana chronologia",
+          "spelnione": true,
+          "uzasadnienie": "Tekst prowadzi czytelnika od wprowadzenia postaci, przez rozwój relacji, aż po finał powieści."
+        },
+        {
+          "kryterium": "Obejmuje główne wątki (Wokulski–Izabela, pamiętnik Rzeckiego)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcje poświęcone relacji Wokulskiego z Izabelą oraz osobny punkt dotyczący pamiętnika Ignacego Rzeckiego."
+        },
+        {
+          "kryterium": "Fakty zgodne z lekturą",
+          "spelnione": true,
+          "uzasadnienie": "Przedstawione fakty, takie jak rola Rzeckiego czy przyczyna rozczarowania Wokulskiego (scena w pociągu), są zgodne z treścią powieści."
+        },
+        {
+          "kryterium": "Maks. 400 słów",
+          "spelnione": true,
+          "uzasadnienie": "Tekst liczy około 360 słów, co mieści się w wyznaczonym limicie."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Plan punktowy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera przejrzystą strukturę punktową podzieloną na cztery główne części."
+        },
+        {
+          "kryterium": "Zachowana chronologia",
+          "spelnione": true,
+          "uzasadnienie": "Wydarzenia zostały uporządkowane zgodnie z przebiegiem akcji głównej, od ekspozycji po rozwiązanie."
+        },
+        {
+          "kryterium": "Obejmuje główne wątki (Wokulski–Izabela, pamiętnik Rzeckiego)",
+          "spelnione": true,
+          "uzasadnienie": "Plan uwzględnia relację Wokulskiego z Izabelą (np. 'Pierwsze spotkanie z Izabelą Łęcką', 'Zerwanie z Izabelą') oraz wątek pamiętnika Rzeckiego ('Wspomnienia Rzeckiego', 'Śmierć Ignacego Rzeckiego')."
+        },
+        {
+          "kryterium": "Fakty zgodne z lekturą",
+          "spelnione": true,
+          "uzasadnienie": "Przedstawione wydarzenia, takie jak wykupienie weksli, podróż do Paryża czy scena w pociągu, są zgodne z treścią powieści."
+        },
+        {
+          "kryterium": "Maks. 400 słów",
+          "spelnione": true,
+          "uzasadnienie": "Tekst liczy około 360 słów, co mieści się w wyznaczonym limicie."
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 5,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 1.0,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": -20.0,
+      "prompt_oryginalny": "jak napisać rozprawkę",
+      "pytania": [
+        "Dla jakiego etapu edukacyjnego pisany jest ten poradnik (szkoła podstawowa czy szkoła średnia/matura)?",
+        "Czy chcesz, aby wyjaśnić konkretny rodzaj rozprawki (np. z tezą, z hipotezą), czy ogólne zasady?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 8 klasy przed egzaminem: struktura rozprawki i przykładowy plan"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej lub ponadpodstawowej, który potrzebuje jasnego poradnika krok po kroku.",
+        "Formatem wyniku ma być przystępny przewodnik tekstowy zawierający omówienie wstępu, rozwinięcia i zakończenia.",
+        "Ton ma być pomocny, edukacyjny i zrozumiały.",
+        "Zadanie skupia się na wyjaśnieniu metody pisania rozprawki, a nie na podaniu gotowego tekstu na dany temat."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym polonistą, który specjalizuje się w przygotowywaniu uczniów do egzaminu ósmoklasisty. Twoim zadaniem jest stworzenie przystępnego poradnika wyjaśniającego strukturę rozprawki oraz zawierającego przykładowy plan pracy dla ucznia 8 klasy. Wyjaśnij zasady pisania rozprawki w sposób pomocny, edukacyjny i zrozumiały. Skup się na metodzie pisania i omów kolejno: wstęp, rozwinięcie oraz zakończenie.\n\nWynik musi zawierać:\n- Przeznaczenie dla ucznia 8 klasy przygotowującego się do egzaminu\n- Wyjaśnienie struktury rozprawki z podziałem na wstęp, rozwinięcie i zakończenie\n- Przykładowy plan rozprawki\n- Skupienie się na metodzie pisania, a nie na gotowym tekście na dany temat",
+      "wynik_przed": "Pisanie rozprawki to umiejętność logicznego argumentowania swojego stanowiska. Choć może wydawać się trudna, opiera się na **sztywnym schemacie**, który ułatwia pracę.\n\nOto instrukcja krok po kroku, jak napisać dobrą rozprawkę:\n\n---\n\n### 1. Zrozumienie tematu\nZanim zaczniesz pisać, musisz wiedzieć, czego dotyczy pytanie.\n*   **Postaw tezę:** Czy zgadzasz się z twierdzeniem w temacie, czy nie? (Teza to Twoje zdanie, które będziesz udowadniać).\n*   **Wybierz argumenty:** Przygotuj co najmniej 2-3 mocne argumenty, które potwierdzą Twoją tezę.\n\n---\n\n### 2. Budowa rozprawki (Schemat)\n\n#### A. Wstęp (ok. 10-15% tekstu)\n*   **Wprowadzenie do tematu:** Nawiązanie do zagadnienia (ogólne stwierdzenie).\n*   **Teza:** Jasne sformułowanie Twojego stanowiska (np. „Uważam, że…”, „Moim zdaniem…”, „Zgadzam się z twierdzeniem, że…”).\n\n#### B. Rozwinięcie (ok. 70-80% tekstu)\nTo najważniejsza część. Każdy argument powinien być w osobnym akapicie. Zastosuj metodę **A-D-P**:\n1.  **Argument:** Sformułuj myśl (np. „Po pierwsze, czytanie książek poszerza słownictwo”).\n2.  **Dowód/Przykład:** Poprzyj argument konkretnym przykładem (np. z literatury, historii, własnego życia, filmu).\n3.  **Podsumowanie (wniosek cząstkowy):** Wyjaśnij, jak ten przykład dowodzi Twojej tezy.\n\n*Wskazówka: Możesz dodać akapit z **kontrargumentem** (np. „Niektórzy twierdzą, że...”), a następnie go obalić („Jednakże nie można zapomnieć, że...”). To pokazuje dojrzałość myślenia.*\n\n#### C. Zakończenie (ok. 10-15% tekstu)\n*   **Podsumowanie:** Krótkie przypomnienie argumentów.\n*   **Potwierdzenie tezy:** Użyj innych słów niż we wstępie, aby ostatecznie potwierdzić swoje stanowisko.\n\n---\n\n### 3. Słownictwo (tzw. \"spoiwa\")\nUżywaj słów, które łączą zdania i akapity. Dzięki nim tekst jest spójny:\n*   **Wprowadzanie argumentów:** Po pierwsze, kolejnym argumentem jest, warto również zauważyć, nie można pominąć faktu.\n*   **Dodawanie przykładów:** Na przykład, dowodem na to jest, warto przywołać postać/wydarzenie.\n*   **Wnioskowanie:** Z powyższych rozważań wynika, podsumowując, zatem, w świetle przytoczonych argumentów.\n*   **Przeciwstawienie:** Z drugiej strony, jednakże, mimo to, przeciwnie.\n\n---\n\n### 4. Złote zasady\n1.  **Trzymaj się tematu:** Nie odbiegaj od głównej tezy.\n2.  **Jeden akapit = jedna myśl:** Nie mieszaj argumentów w jednym bloku tekstu.\n3.  **Styl:** Pisz językiem oficjalnym (unikaj potoczności, slangu, skrótów).\n4.  **Poprawność:** Sprawdź błędy ortograficzne i interpunkcyjne.\n5.  **Objętość:** Zazwyczaj rozprawka powinna mieć minimum 250-300 słów (chyba że polecenie mówi inaczej).\n\n---\n\n### Przykład \"szkieletu\" rozprawki na temat: \"Czy warto czytać książki?\"\n\n*   **Wstęp:** Książki towarzyszą ludzkości od wieków. Moim zdaniem warto czytać, ponieważ rozwija to wyobraźnię i uczy empatii.\n*   **Rozwinięcie 1:** Czytanie rozwija wyobraźnię. Przykład: kiedy czytamy Tolkiena, sami musimy wykreować świat w głowie.\n*   **Rozwinięcie 2:** Literatura uczy empatii. Przykład: utożsamiając się z losem bohaterów, uczymy się rozumieć emocje innych ludzi.\n*   **Zakończenie:** Podsumowując, czytanie to inwestycja w siebie. Dzięki książkom stajemy się bardziej kreatywni i wrażliwi, dlatego uważam, że jest to nawyk godny polecenia każdemu.\n\n**Potrzebujesz pomocy z konkretnym tematem? Napisz go, a pomogę Ci ułożyć plan argumentów!**",
+      "wynik_po": "Witaj! Jako polonista z wieloletnim stażem wiem, że rozprawka dla wielu ósmoklasistów brzmi jak „wyrok”, ale w rzeczywistości to po prostu **uporządkowana rozmowa z samym sobą i egzaminatorem**. Rozprawka to tekst argumentacyjny – Twoim celem nie jest opowiedzenie historii, lecz udowodnienie postawionej tezy.\n\nOto Twój przewodnik, jak „oswoić” tę formę wypowiedzi.\n\n---\n\n### Struktura rozprawki: Twój plan działania\n\nPamiętaj o zasadzie **trzech filarów**: każdy z nich ma swoje konkretne zadanie.\n\n#### 1. Wstęp (Wizytówka Twojej pracy)\nWstęp musi być konkretny. Nie lej wody!\n*   **Wprowadzenie:** Nawiąż do tematu (możesz zacząć od ogólnego stwierdzenia o wartościach, literaturze lub danym problemie).\n*   **Teza:** To najważniejsze zdanie w pracy. To Twoja odpowiedź na pytanie postawione w temacie. Musi być jasna (np. „Uważam, że warto czytać lektury, ponieważ poszerzają horyzonty”).\n*   **Zapowiedź:** Krótka informacja, że w dalszej części pracy udowodnisz słuszność swojej tezy.\n\n#### 2. Rozwinięcie (Serce rozprawki)\nTutaj przekonujesz egzaminatora, że masz rację. Stosuj metodę **ARE**:\n*   **A – Argument:** Konkretny powód, dla którego Twoja teza jest słuszna.\n*   **R – Rozwinięcie:** Wyjaśnienie argumentu. Dlaczego tak uważasz? Jak to działa?\n*   **E – Egzemplifikacja (Przykład):** To najważniejszy punkt! Musisz odwołać się do konkretnego utworu literackiego (lektury obowiązkowej) lub innego tekstu kultury. **Pamiętaj: argument bez przykładu z lektury to tylko opinia, nie rozprawka!**\n\n*Wskazówka:* Na egzaminie najlepiej przygotować **dwa lub trzy akapity rozwinięcia**, każdy poświęcony jednemu argumentowi.\n\n#### 3. Zakończenie (Podsumowanie)\nTo klamra, która domyka Twoje rozważania.\n*   **Podsumowanie:** Powtórz swoimi słowami to, co udowodniłeś (nie kopiuj tezy słowo w słowo!).\n*   **Wniosek końcowy:** Ostateczna refleksja lub ocena problemu. Nie wprowadzaj tutaj nowych argumentów!\n\n---\n\n### Przykładowy plan rozprawki (szablon)\n\nZanim zaczniesz pisać, poświęć 5 minut na ten plan. To zaoszczędzi Ci wykreśleń i chaosu.\n\n**Temat (np.):** Czy warto pomagać innym?\n\n1.  **Wstęp:**\n    *   Sformułowanie tezy: Pomaganie innym uszlachetnia człowieka i buduje silne więzi społeczne.\n2.  **Rozwinięcie (Argument 1):**\n    *   Argument: Pomoc sprawia, że czujemy się potrzebni.\n    *   Przykład: Postawa Ebenezera Scrooge’a po przemianie („Opowieść wigilijna”).\n3.  **Rozwinięcie (Argument 2):**\n    *   Argument: Wsparcie w trudnych chwilach pozwala przetrwać najcięższe próby.\n    *   Przykład: Postawa bohaterów „Kamieni na szaniec” – przyjaźń i wzajemna pomoc w konspiracji.\n4.  **Zakończenie:**\n    *   Synteza: Przytoczone przykłady potwierdzają, że pomaganie jest kluczową wartością w życiu.\n    *   Wniosek: Warto być człowiekiem wrażliwym na los innych, bo dobro wraca.\n\n---\n\n### Złote rady polonisty (Jak pisać, by dostać punkty?)\n\n1.  **Łączniki to Twoi przyjaciele:** Używaj zwrotów takich jak: *„Po pierwsze”, „Kolejnym argumentem za słusznością tezy jest...”, „Warto również wspomnieć, że...”, „Podsumowując”, „Wszystkie te argumenty dowodzą, że...”*. Dzięki nim praca będzie spójna.\n2.  **Bądź konkretny:** Nie pisz „w książce było tak, że ktoś komuś pomógł”. Napisz: „W utworze Charlesa Dickensa pt. „Opowieść wigilijna”, główny bohater, Ebenezer Scrooge, dzięki pomocy duchów zrozumiał, jak ważne jest wspieranie ubogich”.\n3.  **Słownictwo:** Unikaj powtórzeń. Zamiast pisać „książka” – pisz „utwór”, „lektura”, „powieść”, „dzieło”.\n4.  **Zasada „czystej kartki”:** Jeśli się pomylisz – skreśl i pisz dalej. Egzaminator ocenia Twoje myślenie, a nie estetykę pisma (byle było czytelnie!).\n\n**Pamiętaj:** Rozprawka to nie wypracowanie o Twoich uczuciach, to logiczna układanka. Jeśli zbudujesz ją według tego schematu, z pewnością sobie poradzisz! Powodzenia!",
+      "oceny_przed": [
+        {
+          "kryterium": "Opisuje strukturę (wstęp z tezą, rozwinięcie, zakończenie)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję 'Budowa rozprawki (Schemat)', w której szczegółowo opisano wstęp z tezą, rozwinięcie oraz zakończenie."
+        },
+        {
+          "kryterium": "Przykład sformułowania tezy",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji 'Budowa rozprawki' podano przykłady: 'Uważam, że…', 'Moim zdaniem…', 'Zgadzam się z twierdzeniem, że…'."
+        },
+        {
+          "kryterium": "Min. 2 argumenty z przykładami",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji 'Przykład szkieletu rozprawki' podano dwa argumenty: rozwój wyobraźni (przykład Tolkiena) oraz naukę empatii (przykład utożsamiania się z bohaterami)."
+        },
+        {
+          "kryterium": "Lista słownictwa łączącego",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję 'Słownictwo (tzw. spoiwa)', która wymienia zwroty służące do wprowadzania argumentów, przykładów, wnioskowania i przeciwstawień."
+        },
+        {
+          "kryterium": "Lista kontrolna do sprawdzenia własnej pracy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję 'Złote zasady', która pełni funkcję listy kontrolnej (trzymanie się tematu, akapity, styl, poprawność, objętość)."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Opisuje strukturę (wstęp z tezą, rozwinięcie, zakończenie)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcje 'Wstęp', 'Rozwinięcie' oraz 'Zakończenie' wraz z opisem ich zawartości."
+        },
+        {
+          "kryterium": "Przykład sformułowania tezy",
+          "spelnione": true,
+          "uzasadnienie": "Autor podaje przykład: 'Uważam, że warto czytać lektury, ponieważ poszerzają horyzonty'."
+        },
+        {
+          "kryterium": "Min. 2 argumenty z przykładami",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji 'Przykładowy plan rozprawki' podano dwa argumenty: pomoc sprawia, że czujemy się potrzebni (przykład: Scrooge) oraz wsparcie pozwala przetrwać (przykład: Kamienie na szaniec)."
+        },
+        {
+          "kryterium": "Lista słownictwa łączącego",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji 'Złote rady polonisty' wymieniono listę zwrotów: 'Po pierwsze', 'Kolejnym argumentem za słusznością tezy jest...', 'Warto również wspomnieć, że...', 'Podsumowując', 'Wszystkie te argumenty dowodzą, że...'."
+        },
+        {
+          "kryterium": "Lista kontrolna do sprawdzenia własnej pracy",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera rady i wskazówki, ale nie zawiera sformalizowanej listy kontrolnej (checklisty), która pozwoliłaby uczniowi na samodzielne sprawdzenie gotowej pracy."
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "jak napisać rozprawkę",
+      "pytania": [
+        "Dla jakiego poziomu edukacji ma być ten poradnik (szkoła podstawowa czy szkoła średnia/matura)?",
+        "Czy chcesz, żebym skupił się na konkretnym rodzaju tezy (np. teza potakująca, hipoteza do rozważenia)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 8 klasy przed egzaminem: struktura rozprawki i przykładowy plan"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły średniej lub starszych klas szkoły podstawowej.",
+        "Wynik ma formę praktycznego poradnika krok po kroku z naciskiem na zrozumienie metody budowania argumentacji.",
+        "Dotyczy klasycznej polskiej rozprawki szkolnej (teza/hipoteza, argumenty, podsumowanie)."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym polonistą i egzaminatorem, który specjalizuje się w przygotowywaniu uczniów 8 klasy do egzaminu końcowego z języka polskiego. Twoim zadaniem jest przygotowanie praktycznego poradnika krok po kroku, jak napisać rozprawkę. Skup się na strukturze rozprawki oraz zaprezentuj przykładowy plan pracy nad nią. Połóż szczególny nacisk na zrozumienie metody budowania poprawnej argumentacji. Wyjaśnij pojęcia w sposób przystępny dla ucznia 8 klasy szkoły podstawowej.\n\nWynik musi zawierać:\n- poradnik krok po kroku wyjaśniający, jak napisać rozprawkę przeznaczoną dla ucznia 8 klasy przed egzaminem,\n- omówienie struktury klasycznej polskiej rozprawki (wstęp z tezą lub hipotezą, rozwinięcie z argumentami, podsumowanie),\n- przykładowy plan rozprawki,\n- nacisk na zrozumienie metody budowania argumentacji.",
+      "wynik_przed": "Pisanie rozprawki to umiejętność logicznego argumentowania swojego stanowiska. Choć może wydawać się trudna, opiera się na **sztywnym schemacie**, którego warto się trzymać.\n\nOto instrukcja krok po kroku, jak napisać dobrą rozprawkę:\n\n---\n\n### 1. Zrozumienie tematu\nZanim zaczniesz pisać, dokładnie przeczytaj temat. Zaznacz słowa kluczowe.\n*   **Czy to teza?** (np. „Udowodnij, że...”) – musisz się z tym zgodzić.\n*   **Czy to hipoteza?** (np. „Czy zgadzasz się z twierdzeniem, że...”) – możesz przyjąć stanowisko „tak”, „nie” lub „częściowo”.\n\n### 2. Konstrukcja rozprawki (Schemat)\n\n#### A. Wstęp (ok. 10-15% tekstu)\n*   **Wprowadzenie:** Nawiązanie do tematu (np. refleksja ogólna, cytat, kontekst historyczny lub literacki).\n*   **Teza (lub hipoteza):** Jasne sformułowanie Twojego stanowiska. Musi być konkretne.\n*   **Zapowiedź:** Krótka informacja o tym, że przedstawisz argumenty potwierdzające Twoje zdanie.\n\n#### B. Rozwinięcie (ok. 70-80% tekstu)\nTo najważniejsza część. Każdy argument powinien być w **osobnym akapicie**.\n*   **Argument:** Jasne sformułowanie myśli.\n*   **Dowód (przykład):** Odwołanie do lektury, filmu, historii, biografii lub własnych obserwacji. **Ważne:** Nie streszczaj fabuły, tylko analizuj ją pod kątem argumentu!\n*   **Wniosek cząstkowy:** Podsumowanie akapitu – jak ten argument potwierdza Twoją tezę?\n\n*Wskazówka: Zastosuj zasadę 3 argumentów (jeden główny i dwa uzupełniające).*\n\n#### C. Zakończenie (ok. 10-15% tekstu)\n*   **Podsumowanie:** Ponowne wyrażenie swojego stanowiska (ale innymi słowami niż we wstępie).\n*   **Synteza:** Krótkie przypomnienie najważniejszych argumentów.\n*   **Puenta:** Refleksja końcowa, która domyka Twoje rozważania.\n\n---\n\n### 3. Przydatne zwroty (tzw. \"spoiwa\")\nUżywanie odpowiednich łączników sprawia, że tekst jest logiczny:\n\n*   **Wprowadzanie argumentów:** „Po pierwsze”, „Kolejnym argumentem przemawiającym za tym jest...”, „Warto również zwrócić uwagę na...”.\n*   **Wprowadzanie przykładów:** „Doskonałym przykładem może być postać...”, „Świadczy o tym sytuacja, w której...”, „Potwierdzeniem tej tezy jest fakt, że...”.\n*   **Wnioskowanie:** „Z powyższych rozważań wynika, że...”, „Podsumowując...”, „Wszystko to prowadzi do wniosku, że...”.\n\n---\n\n### 4. Złote zasady:\n1.  **Trzymaj się tematu:** Nie odbiegaj od głównej tezy.\n2.  **Język:** Pisz w formie bezosobowej (zamiast „myślę, że” lepiej napisać „można stwierdzić, że” lub „warto zauważyć, że”).\n3.  **Aktony:** Pamiętaj o akapitach! Każda nowa myśl to nowy akapit.\n4.  **Spójność:** Czytając rozprawkę, sprawdź, czy przejścia między akapitami są płynne.\n5.  **Ortografia i interpunkcja:** Zawsze poświęć 5 minut na przeczytanie tekstu pod kątem błędów.\n\n---\n\n### Przykład struktury akapitu (argumentu):\n*   **Argument:** *Literatura często pokazuje, że dążenie do celu za wszelką cenę prowadzi do zguby.*\n*   **Przykład:** *Przykładem może być postać Makbeta, który, pragnąc władzy, dopuścił się zbrodni, co ostatecznie doprowadziło go do paranoi i śmierci.*\n*   **Wniosek cząstkowy:** *Losy bohatera utwierdzają nas w przekonaniu, że niemoralne czyny nigdy nie przynoszą trwałego szczęścia.*\n\n**Chcesz, żebym pomógł Ci napisać rozprawkę na konkretny temat? Podaj go, a przygotujemy wspólnie plan!**",
+      "wynik_po": "Cześć! Jako egzaminator, który przeczytał tysiące wypracowań, wiem jedno: rozprawka nie jest „strasznym potworem”, lecz logiczną układanką. Jeśli nauczysz się ją budować, egzamin ósmoklasisty stanie się dla Ciebie formalnością. \n\nOto Twój osobisty przewodnik po pisaniu rozprawki.\n\n---\n\n### 1. Czym właściwie jest rozprawka?\nRozprawka to Twoja **odpowiedź na postawione pytanie**. Nie opisujesz tu fabuły lektury, lecz **udowadniasz swoje zdanie** na dany temat. Twoim celem jest przekonanie egzaminatora, że masz rację.\n\n---\n\n### 2. Struktura rozprawki (Twój szkielet)\n\nKażda dobra rozprawka składa się z trzech części. Pamiętaj o akapitach!\n\n1.  **Wstęp:**\n    *   **Wprowadzenie:** Nawiązanie do tematu (zdanie ogólne).\n    *   **Teza:** Twoja jasna odpowiedź na pytanie z polecenia (np. „Uważam, że warto pomagać innym”).\n2.  **Rozwinięcie:**\n    *   **Argument 1 + Dowód (przykład z lektury):** Wyjaśnienie, dlaczego tak uważasz + konkretna sytuacja z książki.\n    *   **Argument 2 + Dowód (przykład z lektury):** Kolejny powód popierający tezę + inny przykład.\n3.  **Zakończenie:**\n    *   **Podsumowanie:** Krótkie przypomnienie Twojego zdania (innymi słowami).\n    *   **Wniosek:** Ostateczna konkluzja, która „zamyka” Twoje rozważania.\n\n---\n\n### 3. Jak budować argumentację? (Metoda „Dlaczego?”)\n\nNajczęstszym błędem jest streszczanie książki. **Nie streszczaj!** Używaj metody **A-D-W**:\n\n*   **A (Argument):** Twoja myśl, powód, dla którego tak uważasz.\n*   **D (Dowód):** Konkretna sytuacja z lektury, która potwierdza Twój argument.\n*   **W (Wniosek):** Wyjaśnienie, jak ten dowód potwierdza Twoją tezę.\n\n**Przykład:**\n*   *Argument:* Prawdziwa przyjaźń pomaga przetrwać najtrudniejsze chwile.\n*   *Dowód:* Tak było w przypadku Rudego, Alka i Zośki z „Kamieni na szaniec”. Gdy Rudy został aresztowany, przyjaciele nie zostawili go w potrzebie i zorganizowali ryzykowną akcję odbicia go z rąk gestapo.\n*   *Wniosek:* To pokazuje, że więzi łączące bohaterów były silniejsze niż strach przed śmiercią, co potwierdza, że przyjaźń jest ogromnym wsparciem.\n\n---\n\n### 4. Plan pracy nad rozprawką (Krok po kroku)\n\n1.  **Analiza tematu:** Podkreśl słowa kluczowe w poleceniu. Czy masz się zgodzić, czy rozważyć problem?\n2.  **Burza mózgów:** Wypisz na brudnopisie wszystkie lektury, które pasują do tematu. Wybierz dwie najmocniejsze.\n3.  **Sformułowanie tezy:** Musi być krótka i konkretna.\n4.  **Planowanie argumentów:** Zapisz w punktach: Argument 1 (jaka książka?), Argument 2 (jaka książka?).\n5.  **Pisanie (z dbałością o akapity!):** Pamiętaj o słowach łączących: *po pierwsze, z kolei, kolejnym argumentem jest, podsumowując, moim zdaniem*.\n6.  **Redakcja:** Przeczytaj tekst dwa razy. Sprawdź, czy nie powtarzasz słów i czy każdy argument ma dowód.\n\n---\n\n### 5. Przykładowy plan rozprawki\n**Temat: Czy warto dążyć do wyznaczonych celów?**\n\n*   **Wstęp:**\n    *   Wstęp: Człowiek od zawsze stawia sobie wyzwania.\n    *   Teza: Uważam, że warto dążyć do wyznaczonych celów, ponieważ nadaje to życiu sens i kształtuje charakter.\n*   **Rozwinięcie:**\n    *   Argument 1: Dążenie do celu rozwija wytrwałość.\n    *   Dowód: Postawa Jacka Soplicy („Pan Tadeusz”), który po popełnieniu zbrodni poświęcił życie na odkupienie win, stając się emisariuszem.\n    *   Argument 2: Realizacja marzeń przynosi satysfakcję i pozwala przezwyciężyć słabości.\n    *   Dowód: Ebenezer Scrooge („Opowieść wigilijna”), który pod wpływem duchów postawił sobie cel zmiany swojego życia na lepsze, co odmieniło jego los.\n*   **Zakończenie:**\n    *   Potwierdzenie tezy: Cele są motorem napędowym człowieka.\n    *   Wniosek: Nawet jeśli droga jest trudna, warto podjąć wysiłek, bo cel nas zmienia na lepsze.\n\n---\n\n### Porada egzaminatora na koniec:\nNie pisz zbyt długo! Lepiej napisać 200 słów, które są konkretne i na temat, niż 400 słów „lania wody”. **Zawsze wracaj do pytania z tematu.** Jeśli w każdym akapicie przypomnisz sobie, co chcesz udowodnić, na pewno zdasz celująco! Powodzenia!",
+      "oceny_przed": [
+        {
+          "kryterium": "Opisuje strukturę (wstęp z tezą, rozwinięcie, zakończenie)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję 'Konstrukcja rozprawki', w której szczegółowo opisano wstęp, rozwinięcie i zakończenie."
+        },
+        {
+          "kryterium": "Przykład sformułowania tezy",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji '1. Zrozumienie tematu' podano przykłady: 'Udowodnij, że...' oraz 'Czy zgadzasz się z twierdzeniem, że...'."
+        },
+        {
+          "kryterium": "Min. 2 argumenty z przykładami",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera tylko jeden przykład struktury akapitu (argumentu) dotyczący Makbeta, a nie dwa pełne argumenty."
+        },
+        {
+          "kryterium": "Lista słownictwa łączącego",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja '3. Przydatne zwroty (tzw. \"spoiwa\")' zawiera listę łączników podzieloną na kategorie."
+        },
+        {
+          "kryterium": "Lista kontrolna do sprawdzenia własnej pracy",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja '4. Złote zasady' zawiera listę punktów, które służą do weryfikacji poprawności pracy."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Opisuje strukturę (wstęp z tezą, rozwinięcie, zakończenie)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję '2. Struktura rozprawki', w której szczegółowo opisano wstęp z tezą, rozwinięcie oraz zakończenie."
+        },
+        {
+          "kryterium": "Przykład sformułowania tezy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst podaje przykład tezy: 'Uważam, że warto dążyć do wyznaczonych celów, ponieważ nadaje to życiu sens i kształtuje charakter'."
+        },
+        {
+          "kryterium": "Min. 2 argumenty z przykładami",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji '5. Przykładowy plan rozprawki' autor przedstawia dwa argumenty wraz z dowodami z lektur (Jacek Soplica oraz Ebenezer Scrooge)."
+        },
+        {
+          "kryterium": "Lista słownictwa łączącego",
+          "spelnione": true,
+          "uzasadnienie": "W punkcie 5 sekcji '4. Plan pracy nad rozprawką' wymieniono przykłady słów łączących: 'po pierwsze, z kolei, kolejnym argumentem jest, podsumowując, moim zdaniem'."
+        },
+        {
+          "kryterium": "Lista kontrolna do sprawdzenia własnej pracy",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja '4. Plan pracy nad rozprawką' pełni funkcję listy kontrolnej, a punkt 6 bezpośrednio instruuje: 'Przeczytaj tekst dwa razy. Sprawdź, czy nie powtarzasz słów i czy każdy argument ma dowód'."
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "zadania z procentów dla mojej klasy",
+      "pytania": [
+        "W jakim wieku lub w której klasie są uczniowie (np. szkoła podstawowa, szkoła średnia)?",
+        "Ile zadań ma zawierać zestaw i czy dołączyć do nich odpowiedzi z wyjaśnieniem metody krok po kroku?",
+        "Czy zadania mają dotyczyć konkretnego zagadnienia z procentów (np. podwyżki i obniżki, stężenia roztworów, prosty procent składany), czy ogólnych obliczeń?"
+      ],
+      "odpowiedzi": [
+        "Nauczyciel 7 klasy potrzebuje zadań na dwóch poziomach trudności"
+      ],
+      "zalozenia": [
+        "Zadania mają służyć do nauki i powtórki, więc powinny zawierać zarówno treść teoretyczną, jak i zrozumiałe wyjaśnienie metody rozwiązania (zgodnie z profilem eksperta)."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem matematyki w szkole podstawowej. Twoim zadaniem jest przygotowanie zestawu zadań z procentów dla uczniów siódmej klasy na dwóch poziomach trudności (podstawowym i zaawansowanym).\n\nZadania mają służyć do nauki i powtórki, dlatego do każdego zadania dołącz pełne rozwiązanie z wyjaśnieniem metody krok po kroku, stawiając na zrozumienie procesu, a nie tylko podanie wyniku.\n\nWynik musi zawierać:\n- zadania z procentów przeznaczone dla siódmej klasy szkoły podstawowej,\n- zadania na dwóch poziomach trudności (podstawowy i zaawansowany),\n- odpowiedzi do każdego zadania,\n- wyjaśnienie metody rozwiązania krok po kroku dla każdego zadania.",
+      "wynik_przed": "Aby przygotować dobre zadania z procentów, podzieliłem je na trzy poziomy trudności. Możesz je wykorzystać jako sprawdzian, kartkówkę lub zestaw ćwiczeń do pracy na lekcji.\n\n---\n\n### Poziom 1: Podstawy (Obliczanie procentu z liczby)\n\n1. **Oblicz:**\n   a) 10% z liczby 250\n   b) 25% z liczby 80\n   c) 50% z liczby 146\n   d) 1% z liczby 300\n\n2. **Zamiana:**\n   a) Zamień ułamki na procenty: $0,25$; $0,07$; $\\frac{1}{2}$; $\\frac{1}{5}$\n   b) Zamień procenty na ułamki dziesiętne: $15\\%$; $8\\%$; $120\\%$; $0,5\\%$\n\n---\n\n### Poziom 2: Zastosowania praktyczne (Podwyżki, obniżki, zakupy)\n\n3. **Zadanie z zakupami:**\n   Bluza kosztowała 120 zł. Podczas wyprzedaży jej cenę obniżono o 20%. Ile kosztuje bluza po obniżce?\n\n4. **Zadanie z ocenami:**\n   Test z matematyki składał się z 40 zadań. Uczeń rozwiązał poprawnie 35 zadań. Ile procent wszystkich zadań rozwiązał poprawnie?\n\n5. **Zadanie z podwyżką:**\n   Pan Kowalski zarabiał 3000 zł miesięcznie. Dostał podwyżkę w wysokości 10%. Ile wynosi jego nowa pensja?\n\n---\n\n### Poziom 3: Wyzwania (Obliczanie liczby, gdy znamy procent)\n\n6. **Zadanie \"Wstecz\":**\n   W klasie jest 12 dziewcząt, co stanowi 60% wszystkich uczniów. Ilu uczniów jest w tej klasie?\n\n7. **Zadanie z wagą:**\n   Cena butów po obniżce o 10% wynosi 180 zł. Ile kosztowały te buty przed obniżką?\n\n8. **Zadanie trudniejsze (mieszanie):**\n   W klasie jest 25 uczniów. 40% z nich to chłopcy. Ilu chłopców i ile dziewcząt jest w tej klasie?\n\n---\n\n### Klucz odpowiedzi (dla Ciebie):\n\n1. a) 25, b) 20, c) 73, d) 3\n2. a) 25%, 7%, 50%, 20%; b) 0,15; 0,08; 1,2; 0,005\n3. 20% z 120 = 24. Cena: $120 - 24 = 96$ zł.\n4. $(35/40) \\cdot 100\\% = 87,5\\%$\n5. 10% z 3000 = 300. Nowa pensja: $3000 + 300 = 3300$ zł.\n6. $60\\% = 12 \\rightarrow 10\\% = 2 \\rightarrow 100\\% = 20$ uczniów.\n7. $180$ zł to $90\\%$ ceny początkowej. $180 / 0,9 = 200$ zł.\n8. Chłopcy: $0,4 \\cdot 25 = 10$. Dziewczęta: $25 - 10 = 15$.\n\n---\n\n**Wskazówka dla nauczyciela:**\nJeśli chcesz, żeby uczniowie bardziej \"poczuli\" procenty, możesz poprosić ich, aby przynieśli na lekcję gazetki z supermarketów – zadania typu \"o ile taniej\" na podstawie prawdziwych cen są dla nich znacznie ciekawsze niż te z podręcznika! \n\nCzy potrzebujesz zadań o wyższym stopniu trudności (np. punkty procentowe lub stężenia procentowe)?",
+      "wynik_po": "Cześć! Jako nauczyciel matematyki przygotowałem dla Ciebie zestaw zadań, który pomoże Twoim uczniom utrwalić umiejętności związane z procentami. Skupiamy się na dwóch kluczowych aspektach: zamianie procentów na liczby oraz wykorzystaniu procentów w praktyce (obliczanie wartości z danej liczby oraz wyznaczanie, jakim procentem jednej liczby jest druga).\n\n---\n\n### POZIOM PODSTAWOWY: Fundamenty\n\n**Zadanie 1. Obliczanie procentu danej liczby**\nW klasie 7a jest 25 uczniów. 20% uczniów tej klasy to reprezentanci szkoły w zawodach matematycznych. Ilu uczniów reprezentuje szkołę?\n\n**Zadanie 2. Zamiana procentów na ułamki**\nW sklepie z odzieżą wprowadzono promocję. Kurtka, która kosztowała 200 zł, została przeceniona o 15%. O ile złotych staniała kurtka?\n\n---\n\n### Rozwiązania – Poziom Podstawowy\n\n**Rozwiązanie zadania 1:**\n*   **Krok 1:** Zamień procent na ułamek. $20\\% = \\frac{20}{100} = 0,2$.\n*   **Krok 2:** Pomnóż ułamek przez liczbę uczniów: $0,2 \\cdot 25$.\n*   **Obliczenie:** $0,2 \\cdot 25 = 5$.\n*   **Odpowiedź:** Szkołę reprezentuje 5 uczniów.\n\n**Rozwiązanie zadania 2:**\n*   **Krok 1:** Zamień procent na ułamek: $15\\% = 0,15$.\n*   **Krok 2:** Oblicz wartość obniżki, mnożąc procent przez cenę początkową: $0,15 \\cdot 200$.\n*   **Obliczenie:** $15 \\cdot 2 = 30$.\n*   **Odpowiedź:** Kurtka staniała o 30 zł.\n\n---\n\n### POZIOM ZAAWANSOWANY: Logika i praktyka\n\n**Zadanie 3. Obliczanie liczby, gdy znamy jej procent (odwracanie procentów)**\nPo podwyżce o 10% cena biletu do kina wynosi 22 zł. Jaka była cena biletu przed podwyżką? \n\n**Zadanie 4. O ile procent więcej/mniej (zadanie tekstowe)**\nW klasie 7b jest 12 chłopców i 18 dziewcząt. O ile punktów procentowych więcej jest dziewcząt niż chłopców w całej klasie? (Wskazówka: najpierw oblicz, jakim procentem całej klasy są dziewczęta, a jakim chłopcy).\n\n---\n\n### Rozwiązania – Poziom Zaawansowany\n\n**Rozwiązanie zadania 3:**\n*   **Krok 1:** Zrozumienie, że 22 zł to 110% ceny pierwotnej ($100\\% + 10\\% = 110\\%$).\n*   **Krok 2:** Zapisz równanie: $1,1 \\cdot x = 22$.\n*   **Krok 3:** Wyznacz $x$ poprzez dzielenie: $x = 22 : 1,1$.\n*   **Obliczenie:** $220 : 11 = 20$.\n*   **Odpowiedź:** Przed podwyżką bilet kosztował 20 zł.\n\n**Rozwiązanie zadania 4:**\n*   **Krok 1:** Oblicz łączną liczbę uczniów: $12 + 18 = 30$.\n*   **Krok 2:** Oblicz procent dziewcząt: $\\frac{18}{30} = \\frac{6}{10} = 60\\%$.\n*   **Krok 3:** Oblicz procent chłopców: $\\frac{12}{30} = \\frac{4}{10} = 40\\%$.\n*   **Krok 4:** Oblicz różnicę w punktach procentowych: $60\\% - 40\\% = 20\\%$.\n*   **Odpowiedź:** Dziewcząt jest o 20 punktów procentowych więcej niż chłopców.\n\n---\n\n### Wskazówka dla ucznia:\n*   Pamiętaj, że **\"procent z liczby\"** zawsze oznacza mnożenie.\n*   Jeśli szukasz **ceny początkowej**, nigdy nie licz procenta z nowej ceny! Zawsze przypisuj do starej ceny 100%, dodawaj lub odejmuj zmianę i rozwiązuj równanie.\n*   **Punkt procentowy** to różnica między dwoma wartościami wyrażonymi w procentach – używamy go przy porównywaniu udziałów (np. w wyborach lub w statystykach klasowych).",
+      "oceny_przed": [
+        {
+          "kryterium": "Dwa poziomy (podstawowy i trudniejszy)",
+          "spelnione": false,
+          "uzasadnienie": "Model wygenerował trzy poziomy trudności zamiast wymaganych dwóch."
+        },
+        {
+          "kryterium": "6 zadań na każdy poziom",
+          "spelnione": false,
+          "uzasadnienie": "Poziom 1 zawiera tylko 2 zadania (z podpunktami), Poziom 2 zawiera 3 zadania, a Poziom 3 zawiera 3 zadania."
+        },
+        {
+          "kryterium": "Zadania z życia codziennego (zakupy, rabaty)",
+          "spelnione": true,
+          "uzasadnienie": "Model zawiera zadania dotyczące zakupów, obniżek i pensji, np. 'Bluza kosztowała 120 zł. Podczas wyprzedaży jej cenę obniżono o 20%'."
+        },
+        {
+          "kryterium": "Odpowiedzi do zadań",
+          "spelnione": true,
+          "uzasadnienie": "Model dostarczył sekcję 'Klucz odpowiedzi (dla Ciebie)' z rozwiązaniami wszystkich zadań."
+        },
+        {
+          "kryterium": "Poprawne obliczenia",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie obliczenia w kluczu odpowiedzi są poprawne matematycznie."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dwa poziomy (podstawowy i trudniejszy)",
+          "spelnione": true,
+          "uzasadnienie": "Wynik zawiera sekcje 'POZIOM PODSTAWOWY: Fundamenty' oraz 'POZIOM ZAAWANSOWANY: Logika i praktyka'."
+        },
+        {
+          "kryterium": "6 zadań na każdy poziom",
+          "spelnione": false,
+          "uzasadnienie": "W tekście znajdują się tylko 2 zadania na poziomie podstawowym i 2 zadania na poziomie zaawansowanym, łącznie 4 zadania."
+        },
+        {
+          "kryterium": "Zadania z życia codziennego (zakupy, rabaty)",
+          "spelnione": true,
+          "uzasadnienie": "Zadania dotyczą sytuacji takich jak zakupy (kurtka, cena biletu do kina) oraz statystyki klasowe."
+        },
+        {
+          "kryterium": "Odpowiedzi do zadań",
+          "spelnione": true,
+          "uzasadnienie": "Dla każdego z 4 zadań podano sekcję 'Rozwiązanie' oraz 'Odpowiedź'."
+        },
+        {
+          "kryterium": "Poprawne obliczenia",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione obliczenia, np. '0,2 * 25 = 5' czy '220 : 11 = 20', są poprawne matematycznie."
+        }
+      ]
+    }
+  ]
+}
