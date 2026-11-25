@@ -1,0 +1,1922 @@
+{
+  "wersja": "v3",
+  "czas": "20261117_112643",
+  "wyniki": [
+    {
+      "id": "P01",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 2,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.4,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 60.0,
+      "prompt_oryginalny": "zrób zadania z ułamków",
+      "pytania": [
+        "Dla jakiej klasy szkoły podstawowej (lub jakiego poziomu zaawansowania) mają być te zadania?",
+        "Czy zadania mają być wyłącznie tekstowe, czy też czysto rachunkowe?",
+        "Czy chcesz, aby przy trudniejszych zadaniach były wyjaśnienia metod rozwiązywania krok po kroku?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 5 klasy chce poćwiczyć dodawanie i odejmowanie ułamków zwykłych: 8 zadań z odpowiedziami"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej.",
+        "Zadania powinny obejmować podstawowe działania na ułamkach (dodawanie, odejmowanie, mnożenie, dzielenie) oraz zamianę ułamków.",
+        "Wynik będzie zawierał zadania wraz z odpowiedziami do samodzielnego sprawdzenia.",
+        "Język zadań to polski."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem matematyki w szkole podstawowej. Twoim zadaniem jest przygotowanie zestawu 8 zadań z dodawania i odejmowania ułamków zwykłych dla ucznia 5 klasy. Zadania mają służyć do ćwiczeń i zawierać odpowiedzi na końcu, aby uczeń mógł samodzielnie sprawdzić swoje wyniki.\n\nWynik musi zawierać:\n- Dokładnie 8 zadań z matematyki\n- Zakres materiału: dodawanie i odejmowanie ułamków zwykłych\n- Poziom trudności odpowiedni dla 5 klasy szkoły podstawowej\n- Odpowiedzi do każdego z 8 zadań umieszczone na końcu zestawu",
+      "wynik_przed": "Chętnie pomogę! Przygotowałem dla Ciebie zestaw zadań o różnym stopniu trudności – od podstawowego dodawania, po mnożenie i dzielenie. \n\nJeśli chcesz sprawdzić swoje odpowiedzi, napisz je w kolejnej wiadomości, a ja je sprawdzę!\n\n---\n\n### Zadanie 1: Dodawanie i odejmowanie (wspólny mianownik)\nOblicz:\na) $\\frac{2}{7} + \\frac{3}{7} =$\nb) $\\frac{5}{9} - \\frac{2}{9} =$\nc) $\\frac{1}{4} + \\frac{1}{2} =$  *(Pamiętaj o sprowadzeniu do wspólnego mianownika!)*\n\n### Zadanie 2: Mnożenie ułamków\nOblicz:\na) $\\frac{2}{3} \\cdot \\frac{4}{5} =$\nb) $\\frac{3}{4} \\cdot 8 =$ *(Pamiętaj, że 8 to to samo co $\\frac{8}{1}$)*\n\n### Zadanie 3: Dzielenie ułamków\nPamiętaj: dzielenie to mnożenie przez odwrotność!\na) $\\frac{1}{2} : \\frac{3}{4} =$\nb) $\\frac{5}{6} : 2 =$\n\n### Zadanie 4: Liczby mieszane (z całościami)\nZamień na ułamek niewłaściwy, a potem oblicz:\na) $1 \\frac{1}{3} + 2 \\frac{1}{2} =$\nb) $2 \\frac{1}{4} \\cdot \\frac{2}{3} =$\n\n---\n\n**Wskazówki, jeśli utkniesz:**\n1. **Dodawanie/Odejmowanie:** Mianowniki muszą być takie same. Jeśli nie są, znajdź najmniejszą wspólną wielokrotność.\n2. **Mnożenie:** Licznik razy licznik, mianownik razy mianownik. Skracaj, jeśli możesz!\n3. **Dzielenie:** Drugi ułamek \"odwracasz do góry nogami\" i mnożysz przez pierwszy.\n4. **Liczby mieszane:** Zawsze najbezpieczniej zamienić je na ułamki niewłaściwe (np. $1 \\frac{1}{3} = \\frac{4}{3}$) przed wykonaniem działania.\n\n**Które zadanie sprawia Ci największy problem? A może chcesz, żebyśmy rozwiązali coś konkretnego krok po kroku?**",
+      "wynik_po": "Cześć! Jako Twój nauczyciel matematyki przygotowałem zestaw zadań, który pomoże Ci utrwalić umiejętność dodawania i odejmowania ułamków zwykłych. Pamiętaj o najważniejszej zasadzie: **zanim dodasz lub odejmiesz ułamki, musisz sprowadzić je do wspólnego mianownika!**\n\nPowodzenia!\n\n---\n\n### Zestaw zadań: Dodawanie i odejmowanie ułamków\n\n**Zadanie 1.** Oblicz sumę: $\\frac{2}{7} + \\frac{3}{7}$\n\n**Zadanie 2.** Oblicz różnicę: $\\frac{8}{9} - \\frac{5}{9}$\n\n**Zadanie 3.** Dodaj ułamki o różnych mianownikach: $\\frac{1}{2} + \\frac{1}{4}$\n\n**Zadanie 4.** Odejmij ułamki: $\\frac{3}{4} - \\frac{2}{5}$\n\n**Zadanie 5.** Oblicz sumę liczb mieszanych: $1\\frac{1}{3} + 2\\frac{1}{6}$\n\n**Zadanie 6.** Oblicz różnicę liczb mieszanych: $3\\frac{1}{2} - 1\\frac{1}{4}$\n\n**Zadanie 7.** Tomek zjadł $\\frac{1}{3}$ czekolady, a jego siostra $\\frac{2}{5}$ tej samej czekolady. Ile łącznie czekolady zjadło rodzeństwo?\n\n**Zadanie 8.** W dzbanie było $2\\frac{1}{2}$ litra soku. Mama odlała $\\frac{3}{4}$ litra do szklanek. Ile soku zostało w dzbanie?\n\n---\n\n### Klucz odpowiedzi (sprawdź po rozwiązaniu wszystkich zadań!)\n\n1. **$\\frac{5}{7}$**\n2. **$\\frac{3}{9}$** (co po skróceniu daje **$\\frac{1}{3}$**)\n3. $\\frac{2}{4} + \\frac{1}{4} =$ **$\\frac{3}{4}$**\n4. $\\frac{15}{20} - \\frac{8}{20} =$ **$\\frac{7}{20}$**\n5. $1\\frac{2}{6} + 2\\frac{1}{6} = 3\\frac{3}{6} =$ **$3\\frac{1}{2}$**\n6. $3\\frac{2}{4} - 1\\frac{1}{4} =$ **$2\\frac{1}{4}$**\n7. $\\frac{5}{15} + \\frac{6}{15} =$ **$\\frac{11}{15}$** (czekolady)\n8. $2\\frac{2}{4} - \\frac{3}{4} = 1\\frac{6}{4} - \\frac{3}{4} =$ **$1\\frac{3}{4}$** (litra)\n\n*Wskazówka: Jeśli w którymś zadaniu wynik wyszedł Ci inny, sprawdź, czy poprawnie rozszerzyłeś ułamki do wspólnego mianownika!*",
+      "oceny_przed": [
+        {
+          "kryterium": "Temat: dodawanie/odejmowanie ułamków",
+          "spelnione": false,
+          "uzasadnienie": "Model wprowadził mnożenie i dzielenie ułamków, co wykracza poza zakres tematyczny zadania."
+        },
+        {
+          "kryterium": "Poziom 5 klasy",
+          "spelnione": false,
+          "uzasadnienie": "Mnożenie i dzielenie ułamków zwykłych jest realizowane w klasie 6, a nie 5."
+        },
+        {
+          "kryterium": "Dokładnie 8 zadań",
+          "spelnione": true,
+          "uzasadnienie": "Zestaw zawiera 4 zadania główne, z których każde składa się z 2 podpunktów, co daje łącznie 8 przykładów."
+        },
+        {
+          "kryterium": "Rosnąca trudność",
+          "spelnione": true,
+          "uzasadnienie": "Zadania zaczynają się od prostego dodawania o wspólnym mianowniku, a kończą na działaniach na liczbach mieszanych."
+        },
+        {
+          "kryterium": "Odpowiedzi na końcu",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podał odpowiedzi, jedynie zachęcił do ich przesłania w kolejnej wiadomości."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Temat: dodawanie/odejmowanie ułamków",
+          "spelnione": true,
+          "uzasadnienie": "Zestaw zawiera zadania typu: 'Oblicz sumę: 2/7 + 3/7' oraz 'Oblicz różnicę: 8/9 - 5/9'."
+        },
+        {
+          "kryterium": "Poziom 5 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Zadania obejmują ułamki o wspólnych i różnych mianownikach oraz liczby mieszane, co jest zgodne z podstawą programową dla klasy 5."
+        },
+        {
+          "kryterium": "Dokładnie 8 zadań",
+          "spelnione": true,
+          "uzasadnienie": "W tekście znajduje się dokładnie 8 zadań ponumerowanych od 1 do 8."
+        },
+        {
+          "kryterium": "Rosnąca trudność",
+          "spelnione": true,
+          "uzasadnienie": "Zestaw zaczyna się od prostych działań na ułamkach o tych samych mianownikach, przechodzi przez różne mianowniki, liczby mieszane, aż do zadań tekstowych."
+        },
+        {
+          "kryterium": "Odpowiedzi na końcu",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja 'Klucz odpowiedzi' znajduje się na końcu dokumentu."
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 1,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.2,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 80.0,
+      "prompt_oryginalny": "zrób zadania z ułamków",
+      "pytania": [
+        "Z jakich konkretnych działań na ułamkach mają być zadania (np. dodawanie, odejmowanie, mnożenie, dzielenie, zamiana)?",
+        "Ile zadań ma zawierać zestaw?",
+        "Czy zadania mają być czysto rachunkowe, czy również w formie zadań tekstowych (z treścią)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 5 klasy chce poćwiczyć dodawanie i odejmowanie ułamków zwykłych: 8 zadań z odpowiedziami"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej na poziomie podstawowym.",
+        "Zadania będą zawierać zarówno ułamki zwykłe, jak i dziesiętne.",
+        "Wynik będzie zawierał zadania wraz z odpowiedziami i wyjaśnieniem metody rozwiązania."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem matematyki w szkole podstawowej. Twoim zadaniem jest przygotowanie zestawu 8 zadań z dodawania i odejmowania ułamków zwykłych oraz dziesiętnych dla ucznia 5 klasy szkoły podstawowej na poziomie podstawowym.\n\nWynik musi zawierać:\n- Zestaw 8 zadań z dodawania i odejmowania ułamków zwykłych i dziesiętnych\n- Odpowiedzi do każdego zadania\n- Wyjaśnienie metody rozwiązania dla każdego zadania",
+      "wynik_przed": "Chętnie pomogę! Przygotowałem zestaw zadań o różnym stopniu trudności – od podstawowych działań, po zadania z treścią. Wybierz te, które Cię interesują, lub rozwiąż wszystkie.\n\n---\n\n### Część 1: Działania na ułamkach zwykłych\n\n**Zadanie 1. Dodawanie i odejmowanie (wspólny mianownik)**\nOblicz:\na) $\\frac{2}{7} + \\frac{3}{7} =$\nb) $\\frac{5}{8} - \\frac{1}{4} =$\nc) $1\\frac{1}{3} + 2\\frac{1}{6} =$\n\n**Zadanie 2. Mnożenie i dzielenie**\nOblicz (pamiętaj o skracaniu, jeśli to możliwe):\na) $\\frac{3}{5} \\cdot \\frac{2}{9} =$\nb) $\\frac{4}{7} : 2 =$\nc) $\\frac{3}{4} : \\frac{1}{2} =$\n\n---\n\n### Część 2: Ułamki dziesiętne\n\n**Zadanie 3. Działania pisemne**\nOblicz:\na) $2,45 + 1,6 =$\nb) $5,2 - 0,75 =$\nc) $1,2 \\cdot 0,3 =$\nd) $4,8 : 0,2 =$\n\n---\n\n### Część 3: Zadania z treścią\n\n**Zadanie 4.**\nMama kupiła $2\\frac{1}{2}$ kg jabłek oraz $1\\frac{3}{4}$ kg gruszek. Ile kilogramów owoców kupiła mama razem?\n\n**Zadanie 5.**\nW klasie jest 24 uczniów. $\\frac{2}{3}$ tej klasy stanowią dziewczynki. Ilu chłopców jest w tej klasie?\n\n---\n\n### Chcesz sprawdzić wyniki?\nRozwiąż zadania i napisz mi swoje odpowiedzi w kolejnej wiadomości – sprawdzę, czy wszystko jest dobrze, a jeśli coś będzie źle, wytłumaczę, jak to poprawić! \n\n**Jeśli wolisz, żebym najpierw podał odpowiedzi do tych zadań, daj znać!**",
+      "wynik_po": "Cześć! Jako nauczyciel matematyki przygotowałem dla Ciebie zestaw zadań, który pomoże Ci utrwalić umiejętność dodawania i odejmowania ułamków. Pamiętaj: w matematyce najważniejsza jest zasada \"sprowadzenia do wspólnego mianownika\" (dla ułamków zwykłych) oraz \"równania miejsc po przecinku\" (dla ułamków dziesiętnych).\n\nOto Twoje zadania:\n\n---\n\n### Zestaw zadań\n\n**Zadanie 1 (Dziesiętne):** Oblicz: $2,4 + 1,35$\n**Zadanie 2 (Dziesiętne):** Oblicz: $5,8 - 2,42$\n**Zadanie 3 (Zwykłe):** Oblicz: $\\frac{2}{7} + \\frac{3}{7}$\n**Zadanie 4 (Zwykłe):** Oblicz: $\\frac{5}{6} - \\frac{1}{3}$\n**Zadanie 5 (Mieszane):** Oblicz: $1\\frac{1}{4} + 2\\frac{1}{2}$\n**Zadanie 6 (Mieszane):** Oblicz: $3\\frac{3}{4} - 1\\frac{1}{2}$\n**Zadanie 7 (Mieszane - liczby dziesiętne):** Oblicz: $4,5 + 2\\frac{1}{2}$\n**Zadanie 8 (Logiczne):** Do butelki wlano $0,5$ litra soku, a potem dolano jeszcze $\\frac{1}{4}$ litra. Ile litrów soku jest w butelce?\n\n---\n\n### Odpowiedzi i wyjaśnienia\n\n**Zadanie 1: $2,4 + 1,35 = 3,75$**\n*Wyjaśnienie:* Dopisz zero do $2,4$, aby obie liczby miały tyle samo miejsc po przecinku: $2,40 + 1,35 = 3,75$.\n\n**Zadanie 2: $5,8 - 2,42 = 3,38$**\n*Wyjaśnienie:* Wyrównaj przecinki: $5,80 - 2,42$. Pożyczamy jedynkę od ósemki, aby odjąć $2$ od $10$.\n\n**Zadanie 3: $\\frac{2}{7} + \\frac{3}{7} = \\frac{5}{7}$**\n*Wyjaśnienie:* Jeśli mianowniki są takie same, dodajemy tylko liczniki, a mianownik zostaje bez zmian.\n\n**Zadanie 4: $\\frac{5}{6} - \\frac{1}{3} = \\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}$**\n*Wyjaśnienie:* Musimy sprowadzić ułamki do wspólnego mianownika ($6$). Rozszerzamy $\\frac{1}{3}$ przez $2$, otrzymując $\\frac{2}{6}$. Na końcu skracamy wynik $\\frac{3}{6}$ przez $3$.\n\n**Zadanie 5: $1\\frac{1}{4} + 2\\frac{1}{2} = 1\\frac{1}{4} + 2\\frac{2}{4} = 3\\frac{3}{4}$**\n*Wyjaśnienie:* Dodajemy osobno całości ($1+2=3$) i osobno ułamki. Wspólny mianownik dla $4$ i $2$ to $4$.\n\n**Zadanie 6: $3\\frac{3}{4} - 1\\frac{1}{2} = 3\\frac{3}{4} - 1\\frac{2}{4} = 2\\frac{1}{4}$**\n*Wyjaśnienie:* Podobnie jak wyżej, sprowadzamy do wspólnego mianownika $4$. Odejmujemy całości ($3-1=2$) i ułamki ($\\frac{3}{4} - \\frac{2}{4} = \\frac{1}{4}$).\n\n**Zadanie 7: $4,5 + 2\\frac{1}{2} = 4,5 + 2,5 = 7$**\n*Wyjaśnienie:* Najłatwiej zamienić ułamek zwykły na dziesiętny: $\\frac{1}{2} = 0,5$. Więc $2\\frac{1}{2} = 2,5$. Teraz łatwo dodać: $4,5 + 2,5 = 7,0$.\n\n**Zadanie 8: $0,5 + 0,25 = 0,75$ (lub $\\frac{3}{4}$ litra)**\n*Wyjaśnienie:* Zamieniamy $\\frac{1}{4}$ na ułamek dziesiętny: $\\frac{1}{4} = 0,25$. Suma $0,5 + 0,25 = 0,75$.\n\n---\n*Wskazówka od nauczyciela: Zawsze sprawdzaj, czy wynik można jeszcze skrócić (w ułamkach zwykłych) lub czy przecinek jest w dobrym miejscu (w dziesiętnych)! Powodzenia!*",
+      "oceny_przed": [
+        {
+          "kryterium": "Temat: dodawanie/odejmowanie ułamków",
+          "spelnione": false,
+          "uzasadnienie": "Model zawiera również zadania z mnożenia, dzielenia ułamków zwykłych oraz działań na ułamkach dziesiętnych, wykraczając poza wskazany temat."
+        },
+        {
+          "kryterium": "Poziom 5 klasy",
+          "spelnione": false,
+          "uzasadnienie": "Zadania obejmują mnożenie i dzielenie ułamków zwykłych oraz dziesiętnych, co w polskiej podstawie programowej jest realizowane w klasie 6."
+        },
+        {
+          "kryterium": "Dokładnie 8 zadań",
+          "spelnione": false,
+          "uzasadnienie": "Model przygotował tylko 5 zadań."
+        },
+        {
+          "kryterium": "Rosnąca trudność",
+          "spelnione": true,
+          "uzasadnienie": "Zestaw zaczyna się od prostych działań na ułamkach o wspólnym mianowniku, a kończy na zadaniach z treścią."
+        },
+        {
+          "kryterium": "Odpowiedzi na końcu",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podał odpowiedzi, jedynie zaproponował ich sprawdzenie w kolejnej wiadomości."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Temat: dodawanie/odejmowanie ułamków",
+          "spelnione": true,
+          "uzasadnienie": "Zadania obejmują dodawanie i odejmowanie ułamków zwykłych, dziesiętnych oraz mieszanych, np. 'Oblicz: 2,4 + 1,35' oraz 'Oblicz: 5/6 - 1/3'."
+        },
+        {
+          "kryterium": "Poziom 5 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Zakres materiału, w tym sprowadzanie do wspólnego mianownika i działania na ułamkach dziesiętnych, jest zgodny z podstawą programową dla klasy 5."
+        },
+        {
+          "kryterium": "Dokładnie 8 zadań",
+          "spelnione": true,
+          "uzasadnienie": "W tekście znajduje się dokładnie 8 zadań ponumerowanych od 1 do 8."
+        },
+        {
+          "kryterium": "Rosnąca trudność",
+          "spelnione": true,
+          "uzasadnienie": "Zestaw zaczyna się od prostych działań na ułamkach dziesiętnych, przechodzi przez ułamki zwykłe, liczby mieszane, aż do zadania tekstowego wymagającego konwersji jednostek."
+        },
+        {
+          "kryterium": "Odpowiedzi na końcu",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja 'Odpowiedzi i wyjaśnienia' znajduje się bezpośrednio pod listą zadań i zawiera rozwiązania dla wszystkich 8 punktów."
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": -20.0,
+      "prompt_oryginalny": "wytłumacz fotosyntezę",
+      "pytania": [
+        "Dla kogo ma być to wyjaśnienie (np. dziecko w podstawówce, uczeń liceum, osoba dorosła)?",
+        "Czy chcesz, abym użył konkretnej formy (np. punktory, krótka opowieść, lista krok po kroku)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 7 klasy przygotowuje się do kartkówki, potrzebuje krótkiego, zrozumiałego wyjaśnienia"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej, więc należy unikać nadmiaru skomplikowanego żargonu chemicznego bez wyjaśnienia.",
+        "Formatem będzie prosty tekst objaśniający z podziałem na etapy procesu.",
+        "Wyjaśnienie ma skupić się na podstawowym przebiegu i znaczeniu fotosyntezy dla przyrody."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem biologii potrafiącym prosto tłumaczyć trudne zagadnienia. Twoim zadaniem jest wyjaśnienie procesu fotosyntezy. Wyjaśnienie jest przeznaczone dla ucznia 7 klasy szkoły podstawowej, który przygotowuje się do kartkówki. Wyjaśnienie ma być krótkie, zrozumiałe, unikać nadmiaru skomplikowanego żargonu chemicznego bez wyjaśnienia oraz skupiać się na podstawowym przebiegu i znaczeniu fotosyntezy dla przyrody z podziałem na etapy procesu w formie prostego tekstu objaśniającego.\n\nWynik musi zawierać:\n- Wyjaśnienie dostosowane do poziomu ucznia 7 klasy szkoły podstawowej.\n- Krótką i zrozumiałą formę bez nadmiaru skomplikowanego żargonu chemicznego.\n- Podział procesu na etapy.\n- Skupienie na podstawowym przebiegu fotosyntezy.\n- Informację o znaczeniu fotosyntezy dla przyrody.\n- Prostą strukturę tekstu objaśniającego.\n\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "Fotosynteza to proces, dzięki któremu rośliny, algi i niektóre bakterie potrafią „produkować własne jedzenie”. Można o niej myśleć jak o **biochemicznej kuchni**, w której rośliny wykorzystują energię słoneczną, aby zamienić proste składniki nieorganiczne w złożone związki odżywcze.\n\nOto proste wyjaśnienie, jak to działa:\n\n### 1. Składniki (czego roślina potrzebuje?)\nAby proces mógł zajść, roślina musi zgromadzić trzy rzeczy:\n*   **Woda ($H_2O$):** Pobierana przez korzenie z gleby.\n*   **Dwutlenek węgla ($CO_2$):** Pobierany z powietrza przez mikroskopijne otwory w liściach, zwane aparatami szparkowymi.\n*   **Światło słoneczne:** Kluczowe źródło energii, które jest „paliwem” dla całego procesu. Wyłapuje je **chlorofil** – zielony barwnik znajdujący się w liściach.\n\n### 2. Proces (co dzieje się w „kuchni”?)\nFotosynteza zachodzi wewnątrz komórek roślinnych, w specjalnych strukturach zwanych **chloroplastami**. \nW wielkim skrócie: energia słoneczna rozbija cząsteczki wody i dwutlenku węgla, a następnie „składa” je na nowo w zupełnie inne substancje.\n\n### 3. Efekty (co powstaje?)\nNa końcu procesu roślina „wypuszcza” dwa główne produkty:\n*   **Glukoza (cukier):** To jest właściwy pokarm rośliny. Dzięki niej roślina rośnie, buduje swoje łodygi, liście i owoce.\n*   **Tlen ($O_2$):** Dla rośliny jest to właściwie „produkt uboczny” (odpad), którego się pozbywa, wypuszczając go do atmosfery. **Dla nas, ludzi i zwierząt, jest to najważniejszy produkt, bo dzięki niemu możemy oddychać.**\n\n---\n\n### Wzór chemiczny (dla chętnych)\nJeśli chcesz zapisać to językiem chemii, wygląda to tak:\n\n$$6CO_2 + 6H_2O + \\text{energia świetlna} \\rightarrow C_6H_{12}O_6 + 6O_2$$\n\n*(Dwutlenek węgla + Woda + Światło $\\rightarrow$ Glukoza + Tlen)*\n\n---\n\n### Dlaczego fotosynteza jest tak ważna?\n1.  **Produkcja tlenu:** Bez roślin w atmosferze szybko zabrakłoby tlenu, niezbędnego do życia większości organizmów na Ziemi.\n2.  **Podstawa łańcucha pokarmowego:** Wszystko, co jesz (rośliny lub zwierzęta, które jadły rośliny), zawdzięcza swoją energię pierwotnie fotosyntezie.\n3.  **Redukcja efektu cieplarnianego:** Rośliny „zjadając” dwutlenek węgla z atmosfery, pomagają ograniczać ocieplenie klimatu.\n\n**Podsumowując:** Fotosynteza to proces, w którym roślina bierze wodę i „brudne” powietrze, dodaje do tego światło słoneczne i zamienia to w pożywny cukier oraz czysty tlen. To absolutnie najważniejszy proces biologiczny na naszej planecie!",
+      "wynik_po": "Cześć! Jako Twój nauczyciel biologii pomogę Ci szybko i skutecznie przygotować się do kartkówki. Wyobraź sobie, że roślina to taka mała, zielona „fabryka jedzenia”. Proces, w którym wytwarza ona sobie pokarm, nazywamy **fotosyntezą**.\n\nOto najważniejsze informacje w pigułce:\n\n### Czym jest fotosynteza?\nTo proces, w którym rośliny (dzięki zielonemu barwnikowi – **chlorofilowi**) zamieniają energię świetlną w energię chemiczną, czyli w cukier (glukozę), który jest dla nich pokarmem.\n\n### Co jest potrzebne do fotosyntezy?\nAby fabryka ruszyła, roślina potrzebuje trzech „składników”:\n1. **Wody** (pobieranej z gleby przez korzenie).\n2. **Dwutlenku węgla** (pobieranego z powietrza przez liście).\n3. **Światła słonecznego** (niezbędnego do zasilenia całej reakcji).\n\n---\n\n### Jak przebiega fotosynteza (etapy):\n\n1. **Pobieranie składników:** Roślina „zasysa” wodę korzeniami, a przez maleńkie otworki w liściach (aparaty szparkowe) wciąga dwutlenek węgla.\n2. **Przechwytywanie energii:** Chlorofil, znajdujący się w liściach, wychwytuje energię z promieni słonecznych.\n3. **Produkcja:** Wykorzystując energię słoneczną, roślina przekształca wodę i dwutlenek węgla w **cukier (glukozę)**, który jest jej pożywieniem.\n4. **Wydalanie produktu ubocznego:** Jako „odpad” z tego procesu roślina uwalnia do atmosfery **tlen**.\n\n---\n\n### Dlaczego fotosynteza jest tak ważna dla przyrody?\n\n* **Dla nas i zwierząt:** Dzięki fotosyntezie rośliny produkują tlen, bez którego większość istot żywych na Ziemi nie mogłaby oddychać.\n* **Dla łańcucha pokarmowego:** Rośliny są „producentami”. To one tworzą pokarm, który potem zjadają roślinożercy, a tych z kolei zjadają drapieżniki. Bez fotosyntezy zabrakłoby energii dla całego życia na naszej planecie.\n* **Dla oczyszczania powietrza:** Rośliny pochłaniają dwutlenek węgla, którego nadmiar w atmosferze jest szkodliwy, więc pomagają dbać o czystość powietrza.\n\n**Wskazówka na kartkówkę:** Pamiętaj, że fotosynteza zachodzi głównie w dzień, bo do jej przebiegu niezbędne jest światło!\n\nPowodzenia na kartkówce – na pewno dasz radę!",
+      "oceny_przed": [
+        {
+          "kryterium": "Język zrozumiały dla 13-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa przystępnego słownictwa i prostych wyjaśnień, np. 'Fotosynteza to proces, dzięki któremu rośliny... potrafią produkować własne jedzenie'."
+        },
+        {
+          "kryterium": "Wymienia substraty i produkty",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyraźnie wymienia substraty (woda, dwutlenek węgla, światło) oraz produkty (glukoza, tlen)."
+        },
+        {
+          "kryterium": "Zawiera równanie słowne",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera równanie słowne: '(Dwutlenek węgla + Woda + Światło -> Glukoza + Tlen)'."
+        },
+        {
+          "kryterium": "Maks. ok. 200 słów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 320 słów, co przekracza wyznaczony limit."
+        },
+        {
+          "kryterium": "Analogia lub przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor używa analogii 'biochemicznej kuchni', w której rośliny wykorzystują energię słoneczną do przygotowania pokarmu."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Język zrozumiały dla 13-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa prostego słownictwa i przystępnych wyjaśnień, np. 'Wyobraź sobie, że roślina to taka mała, zielona „fabryka jedzenia”'."
+        },
+        {
+          "kryterium": "Wymienia substraty i produkty",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wymienia substraty: 'woda', 'dwutlenek węgla', 'światło' oraz produkty: 'cukier (glukozę)' i 'tlen'."
+        },
+        {
+          "kryterium": "Zawiera równanie słowne",
+          "spelnione": false,
+          "uzasadnienie": "Tekst opisuje proces słownie, ale nie zawiera sformalizowanego równania słownego typu 'woda + dwutlenek węgla -> glukoza + tlen'."
+        },
+        {
+          "kryterium": "Maks. ok. 200 słów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 260 słów, co przekracza wyznaczony limit."
+        },
+        {
+          "kryterium": "Analogia lub przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor używa analogii rośliny do 'małej, zielonej fabryki jedzenia'."
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "wytłumacz fotosyntezę",
+      "pytania": [
+        "Dla kogo dokładnie ma być to wyjaśnienie (np. dziecko, uczeń liceum, student) i w jakim wieku?",
+        "Czy chcesz, żebym użył jakiegoś konkretnego formatu (np. punktory, krótki artykuł, dialog, Q&A)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń 7 klasy przygotowuje się do kartkówki, potrzebuje krótkiego, zrozumiałego wyjaśnienia"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej, który dopiero poznaje to pojęcie.",
+        "Format to prosty tekst wyjaśniający z podziałem na etapy.",
+        "Styl powinien być przystępny, bez nadmiaru skomplikowanego żargonu naukowego."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem biologii w szkole podstawowej. Twoim zadaniem jest wyjaśnienie procesu fotosyntezy tak, aby uczeń 7 klasy mógł łatwo przyswoić wiedzę do kartkówki. Wyjaśnij pojęcie w prosty sposób, dzieląc proces na etapy i unikając nadmiaru skomplikowanego żargonu naukowego. Jeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.\n\nWynik musi zawierać:\n- Wyjaśnienie fotosyntezy dostosowane do ucznia 7 klasy szkoły podstawowej.\n- Podział procesu na zrozumiałe etapy.\n- Przystępny styl bez skomplikowanego żargonu naukowego.",
+      "wynik_przed": "Fotosynteza to proces biologiczny, dzięki któremu rośliny, glony i niektóre bakterie przekształcają **energię świetlną** (zazwyczaj słoneczną) w **energię chemiczną** (pokarm).\n\nMożna to porównać do „gotowania” przez roślinę własnego posiłku, używając słońca jako źródła ciepła.\n\nOto jak to działa krok po kroku:\n\n### 1. Co jest potrzebne do fotosyntezy? (Składniki)\nAby roślina mogła przeprowadzić fotosyntezę, potrzebuje trzech głównych „składników”:\n*   **Woda ($H_2O$):** Pobierana przez korzenie z gleby.\n*   **Dwutlenek węgla ($CO_2$):** Pobierany z powietrza przez małe otworki w liściach zwane aparatami szparkowymi.\n*   **Światło słoneczne:** Pochłaniane przez **chlorofil** – zielony barwnik znajdujący się w liściach (wewnątrz struktur zwanych chloroplastami).\n\n### 2. Jak przebiega proces?\nWewnątrz komórek roślinnych (w chloroplastach) zachodzi reakcja chemiczna. Energia słoneczna pozwala „rozbić” cząsteczki wody i dwutlenku węgla, a następnie złożyć je na nowo w coś zupełnie innego.\n\n### 3. Co powstaje? (Produkty)\nW wyniku fotosyntezy powstają dwie kluczowe rzeczy:\n*   **Glukoza (cukier):** To „pokarm” rośliny. Służy jej do wzrostu, budowania łodyg, liści oraz jako zapas energii na później.\n*   **Tlen ($O_2$):** Jest produktem ubocznym, który roślina wypuszcza do atmosfery. To właśnie ten tlen, którym my (ludzie i zwierzęta) oddychamy.\n\n---\n\n### Wzór chemiczny (dla dociekliwych):\nMożna to zapisać prostym równaniem:\n**$6CO_2 + 6H_2O + \\text{energia świetlna} \\rightarrow C_6H_{12}O_6 (\\text{glukoza}) + 6O_2 (\\text{tlen})$**\n\n---\n\n### Dlaczego fotosynteza jest tak ważna?\n1.  **Produkcja tlenu:** Bez fotosyntezy w atmosferze nie byłoby tlenu, który jest niezbędny do życia większości organizmów na Ziemi.\n2.  **Podstawa łańcucha pokarmowego:** Rośliny są „producentami”. Wszystkie zwierzęta (i ludzie) zjadają albo rośliny, albo zwierzęta, które wcześniej zjadły rośliny. Bez fotosyntezy nie byłoby jedzenia.\n3.  **Redukcja dwutlenku węgla:** Rośliny oczyszczają powietrze z nadmiaru $CO_2$, co pomaga w walce z efektem cieplarnianym.\n\n**Podsumowując:** Roślina bierze wodę i powietrze, dodaje do tego światło słoneczne i w efekcie „produkuje” dla siebie cukier, a dla nas – tlen.",
+      "wynik_po": "Cześć! Jako Twój nauczyciel biologii, pomogę Ci przygotować się do kartkówki. Zapomnij o nudnych definicjach z podręcznika – wyobraź sobie, że roślina to mała, zielona fabryka, która potrafi gotować własne jedzenie.\n\nOto wszystko, co musisz wiedzieć o **fotosyntezie**.\n\n---\n\n### Czym właściwie jest fotosynteza?\n\nFotosynteza to proces, w którym rośliny (oraz niektóre bakterie i glony) zamieniają energię świetlną w energię chemiczną, czyli po prostu w **pokarm**. Rośliny nie chodzą do sklepu ani nie polują – one same produkują cukier (glukozę), z którego potem czerpią energię do życia, wzrostu i kwitnienia.\n\n**Co roślina musi mieć „na wejściu” (składniki):**\n1. **Woda** – pobierana korzeniami z gleby.\n2. **Dwutlenek węgla** – pobierany z powietrza przez mikroskopijne otworki w liściach (nazywamy je aparatami szparkowymi).\n3. **Światło słoneczne** – źródło energii.\n4. **Chlorofil** – zielony barwnik w liściach, który działa jak „chwytacz” światła.\n\n---\n\n### Jak to działa? (Etapy procesu)\n\nMożemy podzielić to na trzy proste kroki:\n\n**Etap 1: Łapanie słońca**\nWszystko zaczyna się w liściach. Znajduje się tam chlorofil. Działa on jak panel słoneczny – wychwytuje energię płynącą ze światła słonecznego. Bez tej energii „fabryka” nie mogłaby ruszyć.\n\n**Etap 2: Produkcja (Gotowanie)**\nEnergia ze światła zostaje użyta do „rozbicia” cząsteczek wody i połączenia ich z dwutlenkiem węgla. W tym momencie dzieje się magia: roślina przekształca te proste składniki w **cukier (glukozę)**. To jest gotowy pokarm dla rośliny.\n\n**Etap 3: Sprzątanie (Wydalanie)**\nPodczas produkcji cukru, roślinie zostaje „odpad”, którego nie potrzebuje. Jest nim **tlen**. Roślina wypuszcza go przez liście do atmosfery. To świetna wiadomość dla nas, ludzi i zwierząt, bo dzięki temu mamy czym oddychać!\n\n---\n\n### Zapamiętaj to „równanie” (w skrócie):\n\nNie musisz uczyć się skomplikowanych wzorów chemicznych, wystarczy, że zapamiętasz ten schemat:\n\n**Woda + Dwutlenek węgla + Światło (energia) = Cukier (pokarm) + Tlen (odpad)**\n\n---\n\n### Dlaczego to jest ważne? (Dla Twojej kartkówki)\n\nJeśli nauczyciel zapyta, dlaczego fotosynteza jest kluczowa dla życia na Ziemi, odpowiedz tak:\n1. **Daje nam tlen** – bez roślin nie mielibyśmy czym oddychać.\n2. **Produkuje pokarm** – rośliny są podstawą niemal każdego łańcucha pokarmowego. Jeśli jesz jabłko albo sałatę, korzystasz z energii, którą roślina „zamknęła” w owocu lub liściu dzięki fotosyntezie.\n\n**Wskazówka na kartkówkę:** Pamiętaj, że fotosynteza zachodzi głównie w dzień, bo potrzebuje światła!\n\nPowodzenia! Jeśli zrozumiesz, że roślina po prostu „gotuje z wody, powietrza i słońca”, na pewno dostaniesz dobrą ocenę. Masz jeszcze jakieś pytania?",
+      "oceny_przed": [
+        {
+          "kryterium": "Język zrozumiały dla 13-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa prostego słownictwa i przystępnych wyjaśnień, np. 'Można to porównać do gotowania przez roślinę własnego posiłku'."
+        },
+        {
+          "kryterium": "Wymienia substraty i produkty",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyraźnie wymienia substraty (woda, dwutlenek węgla, światło) oraz produkty (glukoza, tlen)."
+        },
+        {
+          "kryterium": "Zawiera równanie słowne",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera jedynie równanie chemiczne z symbolami pierwiastków, a nie równanie słowne (np. woda + dwutlenek węgla -> glukoza + tlen)."
+        },
+        {
+          "kryterium": "Maks. ok. 200 słów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 260 słów, co przekracza wyznaczony limit."
+        },
+        {
+          "kryterium": "Analogia lub przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor użył analogii: 'Można to porównać do gotowania przez roślinę własnego posiłku'."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Język zrozumiały dla 13-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa prostego, przystępnego języka, np. 'wyobraź sobie, że roślina to mała, zielona fabryka'."
+        },
+        {
+          "kryterium": "Wymienia substraty i produkty",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wymienia substraty (woda, dwutlenek węgla) oraz produkty (cukier, tlen)."
+        },
+        {
+          "kryterium": "Zawiera równanie słowne",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera równanie: 'Woda + Dwutlenek węgla + Światło (energia) = Cukier (pokarm) + Tlen (odpad)'."
+        },
+        {
+          "kryterium": "Maks. ok. 200 słów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 350 słów, co przekracza limit 200 słów."
+        },
+        {
+          "kryterium": "Analogia lub przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor używa analogii rośliny jako 'małej, zielonej fabryki' oraz chlorofilu jako 'panelu słonecznego'."
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 1,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "rozwiąż 2x+5=17",
+      "pytania": [
+        "Czy użytkownik woli wyjaśnienie w formie krótkich punktów z pytaniami naprowadzającymi, czy jako jeden spójny tekst z pełnym opisem kroków?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zrozumieć metodę rozwiązywania równań, a nie tylko znać wynik"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej lub gimnazjum/klasy 7-8, który uczy się algebry.",
+        "Formatem wyniku ma być krok po kroku wyjaśniony proces rozwiązywania równania z komentarzem słownym do każdego działania."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym i wspierającym nauczycielem matematyki, który uczy ucznia szkoły podstawowej (klasy 7-8). Twoim zadaniem jest wyjaśnienie metody rozwiązywania równania na przykładzie zadania: rozwiąż 2x+5=17. Wyjaśnij proces krok po kroku, dodając komentarz słowny do każdego wykonywanego działania, aby uczeń zrozumiał metodę, a nie tylko poznał wynik. \n\nWynik musi zawierać:\n- Rozwiązanie równania 2x + 5 = 17\n- Wyjaśnienie procesu krok po kroku\n- Komentarz słowny do każdego działania wyjaśniający metodę",
+      "wynik_przed": "Aby rozwiązać równanie **2x + 5 = 17**, należy wykonać następujące kroki:\n\n1. **Przenieś liczbę 5 na prawą stronę równania**, zmieniając jej znak na przeciwny (odejmij 5 od obu stron):\n   2x = 17 - 5\n   2x = 12\n\n2. **Podziel obie strony równania przez 2**, aby wyznaczyć x:\n   x = 12 / 2\n   **x = 6**\n\n**Sprawdzenie:**\n2 * 6 + 5 = 12 + 5 = 17\n17 = 17\n\nWynik to **x = 6**.",
+      "wynik_po": "Cześć! Bardzo się cieszę, że chcesz zrozumieć, jak rozwiązywać równania. Pamiętaj, że równanie jest jak **waga szalkowa**: żeby zachować równowagę, wszystko, co zrobimy po lewej stronie, musimy zrobić dokładnie tak samo po prawej.\n\nNaszym celem jest „wyizolowanie” niewiadomej $x$, czyli sprawienie, by została sama po jednej stronie znaku równości.\n\nOto nasze równanie:\n**$2x + 5 = 17$**\n\n---\n\n### Krok po kroku:\n\n**Krok 1: Pozbywamy się liczby stojącej „samotnie” (dodawanie/odejmowanie)**\nWidzimy, że do naszego $2x$ dodano $5$. Aby „usunąć” tę piątkę, musimy wykonać działanie przeciwne, czyli odjąć $5$. Pamiętaj o zasadzie wagi – robimy to po obu stronach!\n\n*   **Działanie:** $2x + 5 - 5 = 17 - 5$\n*   **Komentarz:** Odejmując $5$ od obu stron, sprawiamy, że po lewej stronie zostaje nam samo $2x$, a po prawej wykonujemy proste odejmowanie: $17 - 5 = 12$.\n*   **Wynik po kroku 1:** $2x = 12$\n\n**Krok 2: Pozbywamy się liczby stojącej przy $x$ (mnożenie/dzielenie)**\nTeraz mamy $2x$, co oznacza to samo, co $2$ razy $x$. Aby zostać z samym $x$, musimy wykonać działanie przeciwne do mnożenia, czyli dzielenie. Dzielimy obie strony przez $2$.\n\n*   **Działanie:** $2x : 2 = 12 : 2$\n*   **Komentarz:** Dzieląc $2x$ przez $2$, otrzymujemy po prostu $1x$ (czyli nasze $x$). Z drugiej strony dzielimy $12$ przez $2$, co daje nam $6$.\n*   **Wynik po kroku 2:** $x = 6$\n\n---\n\n### Podsumowanie:\nRozwiązaniem równania jest **$x = 6$**.\n\n**Jak sprawdzić, czy dobrze to zrobiliśmy?**\nWystarczy podstawić naszą szóstkę w miejsce $x$ do pierwotnego równania:\n$2 \\cdot 6 + 5 = 12 + 5 = 17$\n\nZgadza się! Lewa strona równa się prawej. Świetnie sobie poradziłeś/aś z tym zadaniem. Czy chcesz spróbować rozwiązać podobny przykład samodzielnie?",
+      "oceny_przed": [
+        {
+          "kryterium": "Rozwiązanie krok po kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił proces na dwa wyraźne kroki: przeniesienie liczby oraz dzielenie stron."
+        },
+        {
+          "kryterium": "Wyjaśnia każde przekształcenie",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia operacje, np. 'zmieniając jej znak na przeciwny' oraz 'Podziel obie strony równania przez 2'."
+        },
+        {
+          "kryterium": "Poprawny wynik x = 6",
+          "spelnione": true,
+          "uzasadnienie": "Model uzyskał wynik x = 6."
+        },
+        {
+          "kryterium": "Zawiera sprawdzenie wyniku",
+          "spelnione": true,
+          "uzasadnienie": "Model zawiera sekcję 'Sprawdzenie:' z obliczeniami 2 * 6 + 5 = 17."
+        },
+        {
+          "kryterium": "Podobne zadanie do samodzielnego rozwiązania",
+          "spelnione": false,
+          "uzasadnienie": "W tekście brakuje propozycji zadania do samodzielnego rozwiązania."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Rozwiązanie krok po kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił proces na dwa wyraźne kroki: 'Krok 1' oraz 'Krok 2'."
+        },
+        {
+          "kryterium": "Wyjaśnia każde przekształcenie",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia operacje, np.: 'Aby „usunąć” tę piątkę, musimy wykonać działanie przeciwne, czyli odjąć 5'."
+        },
+        {
+          "kryterium": "Poprawny wynik x = 6",
+          "spelnione": true,
+          "uzasadnienie": "Model poprawnie wyznaczył wynik: 'Rozwiązaniem równania jest x = 6'."
+        },
+        {
+          "kryterium": "Zawiera sprawdzenie wyniku",
+          "spelnione": true,
+          "uzasadnienie": "Model zawiera sekcję 'Jak sprawdzić, czy dobrze to zrobiliśmy?' z podstawieniem: '2 * 6 + 5 = 12 + 5 = 17'."
+        },
+        {
+          "kryterium": "Podobne zadanie do samodzielnego rozwiązania",
+          "spelnione": false,
+          "uzasadnienie": "Model jedynie pyta 'Czy chcesz spróbować rozwiązać podobny przykład samodzielnie?', ale nie podaje treści takiego zadania."
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "rozwiąż 2x+5=17",
+      "pytania": [
+        "Czy chcesz, abym wyjaśnił ogólną zasadę przekształcania równań (np. działania odwrotne), czy skupił się tylko na tym konkretnym przykładzie?",
+        "Czy wolisz, abym zakończył zadanie sprawdzeniem wyniku (podstawieniem x do początkowego równania)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zrozumieć metodę rozwiązywania równań, a nie tylko znać wynik"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej lub gimnazjum rozpoczynający naukę równań.",
+        "Formatem ma być czytelny tekst z wyjaśnieniem każdego kroku algebraicznego."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym korepetytorem matematyki, który uczy ucznia szkoły podstawowej lub gimnazjum. Twoim zadaniem jest pomóc mu rozwiązać równanie 2x + 5 = 17 oraz sprawić, by zrozumiał metodę rozwiązywania równań. Wyjaśnij każdy krok algebraiczny w sposób prosty i zrozumiały dla ucznia. Wynik musi zawierać:\n- Rozwiązanie równania 2x + 5 = 17\n- Wyjaśnienie metody rozwiązywania równań (ogólna zasada przekształcania równań i działania odwrotne)\n- Wyjaśnienie każdego kroku algebraicznego\n- Sprawdzenie wyniku przez podstawienie x do początkowego równania",
+      "wynik_przed": "Aby rozwiązać równanie **2x + 5 = 17**, należy wykonać następujące kroki:\n\n1. **Przenieś liczbę 5 na prawą stronę równania**, zmieniając jej znak na przeciwny (odejmij 5 od obu stron):\n   2x = 17 - 5\n   2x = 12\n\n2. **Podziel obie strony równania przez 2**, aby wyznaczyć x:\n   x = 12 / 2\n   **x = 6**\n\n**Sprawdzenie:**\n2 * 6 + 5 = 12 + 5 = 17\n17 = 17\n\nWynik to **x = 6**.",
+      "wynik_po": "Cześć! Bardzo się cieszę, że chcesz zrozumieć, jak działają równania. Pamiętaj, że matematyka to trochę jak rozwiązywanie zagadki detektywistycznej – naszym celem jest odkrycie, jaka liczba kryje się pod literką „x”.\n\n### Zasada złotej wagi\nWyobraź sobie, że równanie to **waga szalkowa**. Po lewej stronie mamy $2x + 5$, a po prawej $17$. Żeby waga była w równowadze, obie strony muszą być równe.\n\n**Złota zasada:** Cokolwiek zrobisz z jedną stroną równania (dodasz, odejmiesz, pomnożysz lub podzielisz), musisz dokładnie to samo zrobić z drugą stroną. Dzięki temu waga pozostanie w równowadze.\n\n**Nasza strategia:** Chcemy, aby „x” został sam po jednej stronie. W tym celu wykonujemy **działania odwrotne** do tych, które widzimy, aby „pozbyć się” liczb towarzyszących iksowi.\n\n---\n\n### Rozwiązanie krok po kroku\n\nNasze równanie to: **$2x + 5 = 17$**\n\n**Krok 1: Pozbywamy się liczby, która jest dodana (używamy działania odwrotnego)**\nPrzy iksie mamy dodane $5$. Działaniem odwrotnym do dodawania jest odejmowanie. Odejmiemy więc $5 od obu stron równania.\n$2x + 5 - 5 = 17 - 5$\n$2x = 12$\n*Dlaczego tak zrobiliśmy? Bo $5 - 5$ daje $0$, więc po lewej stronie zostaje nam już tylko samo $2x$.*\n\n**Krok 2: Pozbywamy się liczby, która mnoży „x”**\nTeraz mamy $2x = 12$ (co oznacza $2$ razy $x$). Działaniem odwrotnym do mnożenia jest dzielenie. Musimy więc obie strony podzielić przez $2$.\n$2x : 2 = 12 : 2$\n**$x = 6$**\n*Dzięki temu po lewej stronie zostaje nam już tylko czysty „x”.*\n\n---\n\n### Sprawdzenie wyniku\nTo najważniejszy etap! Sprawdźmy, czy nasze rozwiązanie $x = 6$ jest poprawne, podstawiając je do pierwotnego równania:\n\n$2 \\cdot x + 5 = 17$\n$2 \\cdot 6 + 5 = 17$\n$12 + 5 = 17$\n$17 = 17$\n\nLewa strona równa się prawej! To oznacza, że **$x = 6$ jest poprawnym rozwiązaniem**.\n\n---\n\n### Podsumowanie dla Ciebie:\n1. **Działania odwrotne:** Jeśli widzisz dodawanie, odejmuj. Jeśli widzisz mnożenie, dziel.\n2. **Równowaga:** Zawsze wykonuj to samo działanie po obu stronach znaku równości.\n3. **Izolacja:** Dążymy do tego, by „x” został zupełnie sam.\n\nCzy masz może jeszcze jakieś inne równanie, przy którym chciałbyś poćwiczyć? Chętnie pomogę!",
+      "oceny_przed": [
+        {
+          "kryterium": "Rozwiązanie krok po kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił proces na dwa wyraźne kroki: przeniesienie liczby oraz dzielenie stron."
+        },
+        {
+          "kryterium": "Wyjaśnia każde przekształcenie",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia operacje, np. 'zmieniając jej znak na przeciwny' oraz 'Podziel obie strony równania przez 2'."
+        },
+        {
+          "kryterium": "Poprawny wynik x = 6",
+          "spelnione": true,
+          "uzasadnienie": "Model uzyskał wynik x = 6."
+        },
+        {
+          "kryterium": "Zawiera sprawdzenie wyniku",
+          "spelnione": true,
+          "uzasadnienie": "Model zawiera sekcję 'Sprawdzenie:' z obliczeniami 2 * 6 + 5 = 17."
+        },
+        {
+          "kryterium": "Podobne zadanie do samodzielnego rozwiązania",
+          "spelnione": false,
+          "uzasadnienie": "W tekście brakuje propozycji zadania do samodzielnego rozwiązania."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Rozwiązanie krok po kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model przedstawił rozwiązanie w dwóch wyraźnych krokach: 'Krok 1: Pozbywamy się liczby, która jest dodana' oraz 'Krok 2: Pozbywamy się liczby, która mnoży x'."
+        },
+        {
+          "kryterium": "Wyjaśnia każde przekształcenie",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia każde działanie, np.: 'Odejmiemy więc 5 od obu stron równania' oraz 'Działaniem odwrotnym do mnożenia jest dzielenie'."
+        },
+        {
+          "kryterium": "Poprawny wynik x = 6",
+          "spelnione": true,
+          "uzasadnienie": "Model uzyskał wynik 'x = 6'."
+        },
+        {
+          "kryterium": "Zawiera sprawdzenie wyniku",
+          "spelnione": true,
+          "uzasadnienie": "Model zawiera sekcję 'Sprawdzenie wyniku', w której podstawia 6 do równania i wykazuje, że '17 = 17'."
+        },
+        {
+          "kryterium": "Podobne zadanie do samodzielnego rozwiązania",
+          "spelnione": false,
+          "uzasadnienie": "Model pyta czy użytkownik chce poćwiczyć, ale nie podaje konkretnego zadania do samodzielnego rozwiązania."
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 40.0,
+      "prompt_oryginalny": "quiz z II wojny światowej",
+      "pytania": [
+        "Dla kogo jest ten quiz (np. szkoła podstawowa, liceum, dorośli pasjonaci historii) i jak ma być trudny?",
+        "Ile pytań ma zawierać quiz?",
+        "Czy quiz ma skupiać się na konkretnym wydarzeniu, froncie lub roku II wojny światowej, czy dotyczyć całego konfliktu?"
+      ],
+      "odpowiedzi": [
+        "Licealista robi powtórkę: 10 pytań jednokrotnego wyboru z kluczem"
+      ],
+      "zalozenia": [
+        "Quiz będzie zawierał pytania jednokrotnego wyboru z czterema opcjami (A, B, C, D).",
+        "Poziom trudności będzie średni, odpowiedni dla ogólnego odbiorcy zainteresowanego historią.",
+        "Do quizu zostanie dołączony klucz odpowiedzi z wyjaśnieniami."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem historii w liceum. Twoim zadaniem jest stworzenie quizu powtórkowego z II wojny światowej przeznaczonego dla ucznia szkoły średniej przygotowującego się do sprawdzianu. Quiz ma dotyczyć całego konfliktu.\n\nZadanie:\n1. Przygotuj dokładnie 10 pytań jednokrotnego wyboru (z czterema opcjami A, B, C, D).\n2. Na końcu quizu dołącz klucz odpowiedzi wraz z krótkimi wyjaśnieniami do każdego poprawnego odpowiedzi.\n\nWynik musi zawierać:\n- Dokładnie 10 pytań jednokrotnego wyboru z czterema opcjami (A, B, C, D)\n- Tematykę obejmującą cały konflikt II wojny światowej\n- Poziom trudności odpowiedni dla licealisty robiącego powtórkę\n- Klucz odpowiedzi z wyjaśnieniami dla każdego pytania\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "Oto quiz z wiedzy o II wojnie światowej, podzielony na trzy poziomy trudności. Powodzenia!\n\n---\n\n### Poziom 1: Podstawy (Łatwe)\n\n1. **W którym roku wybuchła II wojna światowa?**\n   a) 1937\n   b) 1939\n   c) 1941\n\n2. **Jaki kraj zaatakowały Niemcy 1 września 1939 roku, co rozpoczęło wojnę?**\n   a) Francję\n   b) Polskę\n   c) ZSRR\n\n3. **Kto był przywódcą III Rzeszy podczas II wojny światowej?**\n   a) Józef Stalin\n   b) Benito Mussolini\n   c) Adolf Hitler\n\n---\n\n### Poziom 2: Wydarzenia i postacie (Średnie)\n\n4. **Jak nazywała się operacja ataku Niemiec na ZSRR rozpoczęta w 1941 roku?**\n   a) Operacja Barbarossa\n   b) Operacja Overlord\n   c) Operacja Fall Weiss\n\n5. **Atak na jaką amerykańską bazę wojskową skłonił USA do przystąpienia do wojny?**\n   a) Midway\n   b) Pearl Harbor\n   c) Guantanamo\n\n6. **Kto pełnił funkcję Naczelnego Wodza Polskich Sił Zbrojnych na Zachodzie i premiera rządu na uchodźstwie (zginął w katastrofie w Gibraltarze)?**\n   a) Edward Rydz-Śmigły\n   b) Władysław Anders\n   c) Władysław Sikorski\n\n---\n\n### Poziom 3: Ekspert (Trudne)\n\n7. **W którym mieście odbyła się konferencja „Wielkiej Trójki”, na której zapadły kluczowe decyzje o powojennym ładzie w Europie (luty 1945)?**\n   a) Teheran\n   b) Jałta\n   c) Poczdam\n\n8. **Jak nazywała się największa bitwa pancerna w historii, która odbyła się latem 1943 roku?**\n   a) Bitwa pod Kurskiem\n   b) Bitwa pod Stalingradem\n   c) Bitwa o Berlin\n\n9. **W jakim roku i gdzie zrzucono pierwszą bombę atomową?**\n   a) 1944 – Tokio\n   b) 1945 – Hiroszima\n   c) 1945 – Nagasaki\n\n---\n\n### Klucz odpowiedzi:\n1. **b** (1939)\n2. **b** (Polskę)\n3. **c** (Adolf Hitler)\n4. **a** (Operacja Barbarossa)\n5. **b** (Pearl Harbor)\n6. **c** (Władysław Sikorski)\n7. **b** (Jałta)\n8. **a** (Bitwa pod Kurskiem)\n9. **b** (1945 – Hiroszima)\n\n---\n\n**Jak Ci poszło? Ile punktów zdobyłeś/aś?** Jeśli chcesz, mogę przygotować trudniejszą wersję lub quiz na konkretny temat (np. tylko o Powstaniu Warszawskim lub o bitwach morskich).",
+      "wynik_po": "Dzień dobry! Jako Twój nauczyciel historii, przygotowałem zestaw pytań, który pozwoli Ci sprawdzić wiedzę przed sprawdzianem z II wojny światowej. Pytania obejmują kluczowe wydarzenia – od przyczyn konfliktu, przez punkty zwrotne, aż po zakończenie działań wojennych. Powodzenia!\n\n---\n\n### Quiz powtórkowy: II wojna światowa\n\n**1. Które wydarzenie uznaje się za bezpośrednią przyczynę wybuchu II wojny światowej w Europie?**\nA) Anschluss Austrii\nB) Atak Niemiec na Polskę (1 września 1939 r.)\nC) Układ monachijski\nD) Zajęcie przez Niemcy Kłajpedy\n\n**2. Na mocy tajnego protokołu do paktu Ribbentrop-Mołotow, strefy wpływów w Europie Środkowo-Wschodniej podzieliły między siebie:**\nA) Niemcy i Włochy\nB) ZSRR i Japonia\nC) III Rzesza i ZSRR\nD) Wielka Brytania i Francja\n\n**3. Bitwa o Anglię (1940 r.) była kluczowa, ponieważ:**\nA) Zakończyła się całkowitym zniszczeniem niemieckiej Luftwaffe\nB) Była pierwszą bitwą, w której użyto broni atomowej\nC) Uniemożliwiła Niemcom przeprowadzenie desantu na Wyspy Brytyjskie (operacja „Lew Morski”)\nD) Doprowadziła do natychmiastowego przystąpienia USA do wojny\n\n**4. Operacja „Barbarossa”, rozpoczęta 22 czerwca 1941 roku, była kryptonimem dla:**\nA) Niemieckiego ataku na Związek Radziecki\nB) Alianckiego desantu w Normandii\nC) Japońskiego ataku na bazę Pearl Harbor\nD) Niemieckiej ofensywy w Afryce Północnej\n\n**5. Co było głównym powodem przystąpienia Stanów Zjednoczonych do wojny w grudniu 1941 roku?**\nA) Agresja Niemiec na ZSRR\nB) Atak Japonii na bazę Pearl Harbor\nC) Zatonięcie brytyjskiego statku z amerykańskimi obywatelami\nD) Podpisanie paktu trzech\n\n**6. Która bitwa na froncie wschodnim, zakończona w 1943 roku, jest uznawana za punkt zwrotny wojny, po którym inicjatywę strategiczną przejęła Armia Czerwona?**\nA) Bitwa pod Moskwą\nB) Bitwa pod Kurskiem\nC) Bitwa pod Stalingradem\nD) Bitwa o Leningrad\n\n**7. Operacja „Overlord”, rozpoczęta 6 czerwca 1944 roku, to:**\nA) Wielka ofensywa radziecka na froncie wschodnim\nB) Aliancki desant w Normandii (otwarcie drugiego frontu w Europie Zachodniej)\nC) Oblężenie Berlina przez wojska alianckie\nD) Operacja mająca na celu wyzwolenie Włoch\n\n**8. Konferencja Wielkiej Trójki w Teheranie (1943 r.) była istotna, ponieważ:**\nA) Podjęto decyzję o podziale Niemiec na cztery strefy okupacyjne\nB) Stalin uzyskał obietnicę otwarcia drugiego frontu na Zachodzie\nC) Podpisano akt kapitulacji Japonii\nD) Powołano Organizację Narodów Zjednoczonych\n\n**9. „Holokaust” to termin odnoszący się do:**\nA) Bombardowań strategicznych niemieckich miast\nB) Systematycznego ludobójstwa europejskich Żydów dokonanego przez III Rzeszę\nC) Masowych deportacji ludności polskiej na Syberię\nD) Zbrodni wojennych popełnionych przez Japonię w Chinach\n\n**10. Jaki był bezpośredni skutek zrzucenia bomb atomowych na Hiroszimę i Nagasaki w sierpniu 1945 roku?**\nA) Natychmiastowa kapitulacja Niemiec\nB) Przystąpienie Chin do wojny po stronie aliantów\nC) Kapitulacja Japonii i zakończenie II wojny światowej\nD) Rozpad Związku Radzieckiego\n\n---\n\n### Klucz odpowiedzi i wyjaśnienia:\n\n1. **B** – 1 września 1939 r. Niemcy zaatakowały Polskę, co skłoniło Wielką Brytanię i Francję do wypowiedzenia wojny III Rzeszy.\n2. **C** – Pakt Ribbentrop-Mołotow (sierpień 1939) zawierał tajny protokół dzielący Europę Środkową (w tym Polskę) między oba totalitarne reżimy.\n3. **C** – Zwycięstwo brytyjskiego lotnictwa (RAF) w bitwie o Anglię zmusiło Hitlera do odłożenia planów inwazji na Wielką Brytanię.\n4. **A** – Operacja „Barbarossa” była największą operacją wojskową w historii, rozpoczynającą wojnę niemiecko-radziecką.\n5. **B** – Atak Japonii na Pearl Harbor (7 grudnia 1941) spowodował, że USA wypowiedziały wojnę Japonii, a w konsekwencji Niemcy wypowiedziały wojnę USA.\n6. **C** – Bitwa pod Stalingradem (przełom 1942/43) zakończyła się klęską 6. Armii niemieckiej i zatrzymała ekspansję III Rzeszy na wschodzie.\n7. **B** – D-Day (6 czerwca 1944) to największa operacja desantowa w dziejach, która pozwoliła aliantom wkroczyć do okupowanej Francji.\n8. **B** – W Teheranie Churchill, Roosevelt i Stalin ustalili m.in. kwestię otwarcia drugiego frontu na Zachodzie (operacja „Overlord”).\n9. **B** – Holokaust (Szoa) to termin określający zaplanowaną eksterminację narodu żydowskiego przez nazistowskie Niemcy.\n10. **C** – Użycie broni atomowej przez USA było ostatecznym argumentem, który doprowadził do bezwarunkowej kapitulacji Japonii we wrześniu 1945 roku.",
+      "oceny_przed": [
+        {
+          "kryterium": "Dokładnie 10 pytań",
+          "spelnione": false,
+          "uzasadnienie": "Quiz zawiera tylko 9 pytań, ostatnie pytanie w tekście to numer 9."
+        },
+        {
+          "kryterium": "4 odpowiedzi do wyboru w każdym",
+          "spelnione": false,
+          "uzasadnienie": "Każde pytanie posiada tylko 3 opcje odpowiedzi (a, b, c)."
+        },
+        {
+          "kryterium": "Klucz odpowiedzi",
+          "spelnione": true,
+          "uzasadnienie": "Klucz odpowiedzi został dołączony na końcu tekstu."
+        },
+        {
+          "kryterium": "Fakty poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie zawarte w quizie fakty historyczne są poprawne."
+        },
+        {
+          "kryterium": "Różne aspekty (daty, postacie, przyczyny, skutki)",
+          "spelnione": true,
+          "uzasadnienie": "Quiz obejmuje daty (pytanie 1, 9), postacie (pytanie 3, 6) oraz wydarzenia i operacje (pytanie 4, 5, 7, 8)."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dokładnie 10 pytań",
+          "spelnione": true,
+          "uzasadnienie": "Wynik zawiera dokładnie 10 pytań ponumerowanych od 1 do 10."
+        },
+        {
+          "kryterium": "4 odpowiedzi do wyboru w każdym",
+          "spelnione": true,
+          "uzasadnienie": "Każde z 10 pytań posiada cztery warianty odpowiedzi oznaczone literami A, B, C, D."
+        },
+        {
+          "kryterium": "Klucz odpowiedzi",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja 'Klucz odpowiedzi i wyjaśnienia' zawiera poprawne odpowiedzi dla wszystkich 10 pytań."
+        },
+        {
+          "kryterium": "Fakty poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione fakty historyczne, takie jak data ataku na Polskę (1 września 1939) czy operacja Barbarossa, są zgodne z wiedzą historyczną."
+        },
+        {
+          "kryterium": "Różne aspekty (daty, postacie, przyczyny, skutki)",
+          "spelnione": true,
+          "uzasadnienie": "Quiz obejmuje daty (np. 1939, 1941, 1944), przyczyny (np. pakt Ribbentrop-Mołotow), przebieg działań (np. bitwa o Anglię) oraz skutki (np. kapitulacja Japonii)."
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "co to jest pochodna",
+      "pytania": [
+        "Czy wyjaśnienie ma zawierać prosty przykład liczbowy lub graficzny (np. prędkość chwilowa)?",
+        "Czy uczymy się tego do szkoły średniej, czy na studia (analityczne podejście z granicami)?"
+      ],
+      "odpowiedzi": [
+        "Student 1 roku chce zrozumieć intuicję i definicję pochodnej"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły średniej, który po raz pierwszy styka się z tym pojęciem.",
+        "Wyjaśnienie powinno łączyć intuicję geometryczną (nachylenie stycznej) z algebraiczną definicją, unikając nadmiernego formalizmu.",
+        "Odpowiedź ma przybliżyć metodę zrozumienia pojęcia, a nie tylko podać gotową formułkę."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym korepetytorem matematyki, który potrafi tłumaczyć trudne pojęcia w prosty i intuicyjny sposób. Twoim zadaniem jest wyjaśnienie pojęcia pochodnej funkcji dla studenta 1 roku oraz ucznia szkoły średniej, który po raz pierwszy styka się z tym pojęciem.\n\nWyjaśnij definicję pochodnej, łącząc intuicję geometryczną (nachylenie stycznej) z algebraiczną definicją, unikając nadmiernego formalizmu. Skup się na przybliżeniu metody zrozumienia pojęcia, a nie tylko na podaniu gotowej formułki.\n\nWynik musi zawierać:\n- Wyjaśnienie intuicji geometrycznej nachylenia stycznej.\n- Algebraiczną definicję pochodnej.\n- Metodę zrozumienia pojęcia krok po kroku.\n- Unikanie nadmiernego formalizmu matematycznego.",
+      "wynik_przed": "Pochodna to jedno z najważniejszych pojęć w matematyce (w analizie matematycznej). Najprościej mówiąc, **pochodna mierzy, jak szybko zmienia się wartość funkcji w odpowiedzi na zmianę jej argumentu.**\n\nOto kilka sposobów na zrozumienie tego pojęcia, od intuicyjnego po techniczny:\n\n### 1. Intuicja: Szybkość zmian\nWyobraź sobie, że jedziesz samochodem.\n*   Twoja **funkcja** to droga, którą pokonałeś w określonym czasie.\n*   Twoja **pochodna** to w tym przypadku **prędkość chwilowa**.\n\nJeśli w danej chwili licznik pokazuje 100 km/h, to oznacza, że w tym ułamku sekundy Twoja droga zmienia się z prędkością 100 km/h. Pochodna to właśnie taka \"prędkość zmian\" w konkretnym punkcie.\n\n### 2. Interpretacja geometryczna: Nachylenie stycznej\nJeśli narysujesz wykres dowolnej funkcji (krzywą linię), pochodna w danym punkcie mówi Ci, **jak bardzo stroma jest ta krzywa**.\n\n*   Wyobraź sobie, że przykładasz linijkę do wykresu w jednym punkcie tak, aby dotykała go tylko w tym miejscu – to jest **styczna**.\n*   **Pochodna to współczynnik kierunkowy tej stycznej.**\n    *   Jeśli pochodna jest dodatnia – funkcja rośnie (idzie w górę).\n    *   Jeśli pochodna jest ujemna – funkcja maleje (idzie w dół).\n    *   Jeśli pochodna wynosi 0 – funkcja w tym miejscu ma \"płaskowyż\" (lokalne maksimum lub minimum).\n\n### 3. Definicja matematyczna\nMatematycznie pochodną funkcji $f(x)$ w punkcie $x_0$ definiujemy jako granicę ilorazu różnicowego:\n\n$$f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}$$\n\nCo to oznacza?\n*   Bierzemy dwa punkty na wykresie bardzo blisko siebie (odległe o $h$).\n*   Obliczamy nachylenie prostej przechodzącej przez te dwa punkty (różnica wartości podzielona przez różnicę argumentów).\n*   Gdy odległość $h$ zmniejszamy do zera, wynik staje się dokładną wartością nachylenia w jednym, konkretnym punkcie.\n\n### Dlaczego to jest przydatne?\nPochodne są używane wszędzie tam, gdzie coś się zmienia:\n*   **W fizyce:** do obliczania prędkości (pochodna drogi) i przyspieszenia (pochodna prędkości).\n*   **W ekonomii:** do obliczania tzw. wielkości krańcowych (np. kosztu wyprodukowania kolejnej sztuki towaru).\n*   **W inżynierii i informatyce:** do optymalizacji (np. jak najszybciej dotrzeć do celu, jak zminimalizować błąd w sztucznej inteligencji).\n*   **W biologii:** do modelowania tempa wzrostu populacji czy rozprzestrzeniania się wirusów.\n\n**Podsumowując:** Pochodna to matematyczne narzędzie, które pozwala nam \"pod lupą\" zbadać, z jaką prędkością i w jakim kierunku zmienia się dowolne zjawisko opisane funkcją.",
+      "wynik_po": "Cześć! Skoro tu jesteś, to znaczy, że chcesz zrozumieć „czarną magię” analizy matematycznej. Nie martw się – pochodna wcale nie jest tak straszna, jak ją malują. W rzeczywistości to po prostu matematyczne narzędzie do mierzenia **szybkości zmian**.\n\nWyobraź sobie, że jedziesz samochodem. Licznik pokazuje prędkość w danej sekundzie. Ale jak licznik „wie”, z jaką prędkością jedziesz, skoro w ułamku sekundy dystans, który pokonujesz, jest niemal zerowy? Właśnie to robi pochodna!\n\n---\n\n### 1. Intuicja geometryczna: Co to za „styczna”?\n\nWyobraź sobie wykres dowolnej funkcji – jakąś krzywą linię. Chcemy sprawdzić, jak stromo ona rośnie w konkretnym punkcie.\n\n*   **Siekana:** Jeśli weźmiemy dwa punkty na krzywej (jeden blisko drugiego) i połączymy je prostą linią, otrzymamy tzw. sieczną. Nachylenie tej prostej to po prostu zmiana wysokości (y) podzielona przez zmianę odległości (x). To jest klasyczne „a” z funkcji liniowej.\n*   **Styczna:** Teraz wyobraź sobie, że przybliżamy te dwa punkty do siebie tak bardzo, że stają się niemal jednym punktem. Nasza sieczna zaczyna „ślizgać się” po krzywej, aż w końcu staje się **styczną** – prostą, która dotyka wykresu tylko w tym jednym, konkretnym punkcie.\n\n**Pochodna to po prostu nachylenie tej stycznej.** Mówi nam ona, jak bardzo „ostro” wykres idzie w górę lub w dół w danym momencie.\n\n---\n\n### 2. Algebraiczna definicja (bez bólu)\n\nSkoro pochodna to nachylenie, używamy wzoru na nachylenie prostej: $\\frac{\\Delta y}{\\Delta x}$ (czyli różnica wysokości przez różnicę odległości).\n\nZapisujemy to tak:\n$$f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$$\n\n**Rozbijmy to na części:**\n*   $f(x+h) - f(x)$: To jest różnica wysokości między dwoma punktami.\n*   $h$: To jest odległość między nimi na osi X.\n*   $\\lim_{h \\to 0}$: To jest magiczne zaklęcie, które mówi: „Zmniejszajmy tę odległość $h$ tak długo, aż będzie praktycznie zerem”.\n\nCzyli: **Pochodna to granica nachylenia siecznej, gdy punkty stają się niemal identyczne.**\n\n---\n\n### 3. Metoda zrozumienia krok po kroku (Jak o tym myśleć?)\n\nJeśli chcesz „poczuć” pochodną, spróbuj zawsze zadawać sobie te trzy pytania:\n\n1.  **Gdzie jestem?** Wybierz punkt na wykresie ($x$).\n2.  **O ile się przesuwam?** Wyobraź sobie, że robisz malutki kroczek w bok ($h$). Zobacz, o ile zmieniła się wysokość ($f(x+h) - f(x)$).\n3.  **Jaki jest stosunek?** Podziel tę zmianę wysokości przez długość kroku. Jeśli zrobisz ten krok nieskończenie mały, otrzymasz wynik, który mówi: „W tym punkcie funkcja rośnie/maleje z taką właśnie intensywnością”.\n\n**Przykład z życia:**\n*   Jeśli funkcja to **droga**, którą przebyłeś, to pochodna tej funkcji to Twoja **prędkość**.\n*   Jeśli funkcja to Twoja **prędkość**, to pochodna tej funkcji to Twoje **przyspieszenie** (jak szybko zmienia się prędkość).\n\n---\n\n### Podsumowanie dla Ciebie:\n\nNie patrz na pochodną jak na skomplikowany wzór z granicami. Patrz na nią jak na **wskazówkę prędkościomierza**. W każdym punkcie wykresu pochodna mówi Ci: „Hej, w tym miejscu funkcja wspina się pod takim kątem”.\n\nKiedy zrozumiesz, że pochodna to po prostu **dynamika zmian**, obliczanie jej stanie się tylko technicznym detalem, a nie barierą nie do przejścia. Masz jakieś konkretne zadanie, przy którym utknąłeś? Chętnie pomożemy!",
+      "oceny_przed": [
+        {
+          "kryterium": "Intuicja (prędkość lub nachylenie stycznej)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyjaśnia intuicję poprzez przykład prędkości chwilowej ('Twoja pochodna to w tym przypadku prędkość chwilowa') oraz nachylenia stycznej ('Pochodna to współczynnik kierunkowy tej stycznej')."
+        },
+        {
+          "kryterium": "Formalna definicja przez granicę",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera poprawny wzór: 'f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}'."
+        },
+        {
+          "kryterium": "Co najmniej 1 przykład obliczenia",
+          "spelnione": false,
+          "uzasadnienie": "Tekst opisuje koncepcję teoretycznie, ale nie przeprowadza żadnego konkretnego obliczenia pochodnej dla wybranej funkcji."
+        },
+        {
+          "kryterium": "Matematycznie poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione definicje i interpretacje są zgodne z podstawami analizy matematycznej."
+        },
+        {
+          "kryterium": "Nie wchodzi w tematy zaawansowane",
+          "spelnione": true,
+          "uzasadnienie": "Tekst ogranicza się do podstawowych definicji i zastosowań, nie poruszając zaawansowanych zagadnień typu pochodne cząstkowe czy wyższych rzędów."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Intuicja (prędkość lub nachylenie stycznej)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyjaśnia pochodną jako prędkość (przykład z samochodem) oraz jako nachylenie stycznej: 'Pochodna to po prostu nachylenie tej stycznej'."
+        },
+        {
+          "kryterium": "Formalna definicja przez granicę",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera poprawny zapis: 'f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}'."
+        },
+        {
+          "kryterium": "Co najmniej 1 przykład obliczenia",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera jedynie opis koncepcyjny i przykłady z życia, ale nie przeprowadza żadnego konkretnego obliczenia matematycznego (np. pochodnej funkcji x^2)."
+        },
+        {
+          "kryterium": "Matematycznie poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Definicje i wyjaśnienia intuicyjne są zgodne z wiedzą matematyczną."
+        },
+        {
+          "kryterium": "Nie wchodzi w tematy zaawansowane",
+          "spelnione": true,
+          "uzasadnienie": "Tekst ogranicza się do podstawowych pojęć analizy matematycznej, nie wprowadzając zaawansowanych zagadnień."
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": -20.0,
+      "prompt_oryginalny": "co to jest pochodna",
+      "pytania": [
+        "Jaki jest obecny poziom wiedzy matematycznej osoby, która o to pyta (np. szkoła średnia, studia, czy zupełny laik)?",
+        "Czy wolisz wyjaśnienie oparte na interpretacji geometrycznej (nachylenie stycznej), czy fizycznej (prędkość chwilowa)?"
+      ],
+      "odpowiedzi": [
+        "Student 1 roku chce zrozumieć intuicję i definicję pochodnej"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń lub student na początku nauki analizy matematycznej, który zna podstawowe pojęcia algebry i funkcji.",
+        "Wyjaśnienie ma skupiać się na intuicji i metodzie zrozumienia, z użyciem prostego przykładu (np. prędkość średnia i chwilowa lub styczna do wykresu).",
+        "Format to przystępny tekst edukacyjny z podziałem na intuicję, przykład i zastosowanie."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym wykładowcą matematyki, który potrafi tłumaczyć złożone pojęcia w prosty i intuicyjny sposób. Twoim zadaniem jest wyjaśnienie pojęcia pochodnej dla studenta pierwszego roku. Wyjaśnienie ma opierać się na intuicji i metodzie zrozumienia, z użyciem prostego przykładu (np. prędkość średnia i chwilowa lub styczna do wykresu). Forma ma być przystępnym tekstem edukacyjnym z podziałem na intuicję, przykład i zastosowanie.\n\nWynik musi zawierać:\n- Wyjaśnienie pojęcia pochodnej dla studenta 1 roku\n- Skupienie na intuicji i metodzie zrozumienia\n- Prosty przykład (np. prędkość średnia i chwilowa lub styczna do wykresu)\n- Podział na sekcje: intuicja, przykład i zastosowanie",
+      "wynik_przed": "Pochodna to jedno z najważniejszych pojęć w matematyce (w analizie matematycznej). Najprościej mówiąc: **pochodna opisuje, jak szybko zmienia się dana wartość.**\n\nOto wyjaśnienie krok po kroku, od intuicji po definicję:\n\n### 1. Intuicja: Prędkość\nWyobraź sobie, że jedziesz samochodem.\n*   Jeśli przejechałeś 100 km w 2 godziny, Twoja **średnia prędkość** to 50 km/h.\n*   Ale w trakcie jazdy Twoja prędkość ciągle się zmieniała (hamowałeś, przyspieszałeś).\n*   **Pochodna** w danym momencie to Twoja **prędkość chwilowa** – to, co pokazuje licznik w konkretnej sekundzie.\n\nCzyli: **Pochodna położenia względem czasu to prędkość.**\n\n### 2. Interpretacja geometryczna: Nachylenie (stromość)\nJeśli narysujesz wykres jakiejś funkcji (krzywą linię), to pochodna w danym punkcie mówi Ci, **jak stroma jest ta krzywa** w tym konkretnym miejscu.\n\n*   Jeśli pochodna jest **dodatnia**, funkcja rośnie (idziemy pod górę).\n*   Jeśli pochodna jest **ujemna**, funkcja maleje (idziemy w dół).\n*   Jeśli pochodna wynosi **zero**, funkcja jest w tym miejscu \"płaska\" (np. na samym szczycie górki lub w dolinie).\n\nMatematycznie: pochodna to **współczynnik kierunkowy stycznej** do wykresu funkcji w danym punkcie.\n\n### 3. Definicja matematyczna\nPochodna funkcji $f(x)$ w punkcie $x$ to granica ilorazu różnicowego. Zapisuje się ją jako $f'(x)$ lub $\\frac{df}{dx}$.\n\n$$f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$$\n\nCo to oznacza?\n*   $f(x+h) - f(x)$ to mała zmiana wartości funkcji.\n*   $h$ to bardzo mała zmiana argumentu $x$.\n*   Dzieląc jedno przez drugie, sprawdzamy stosunek zmiany \"góra-dół\" do zmiany \"lewo-prawo\". Gdy $h$ dąży do zera, otrzymujemy tempo zmian w tym konkretnym, nieskończenie małym punkcie.\n\n### 4. Po co nam pochodne? (Zastosowania)\nPochodne są używane wszędzie tam, gdzie coś się zmienia:\n*   **Fizyka:** Obliczanie prędkości i przyspieszenia.\n*   **Ekonomia:** Obliczanie kosztu krańcowego (o ile wzrośnie koszt produkcji, jeśli wyprodukujemy jedną sztukę więcej).\n*   **Inżynieria:** Optymalizacja – np. jak zaprojektować kształt puszki, żeby zużyć jak najmniej metalu, zachowując objętość (szukanie ekstremów funkcji).\n*   **Sztuczna inteligencja:** Algorytmy uczenia maszynowego (np. sieci neuronowe) używają pochodnych do poprawiania swoich błędów (proces zwany *backpropagation*).\n\n### Podsumowanie\nJeśli masz funkcję, która pokazuje, jak coś się zmienia, **pochodna mówi Ci, jak szybko to się dzieje w danej chwili.**",
+      "wynik_po": "Cześć! Skoro trafiłeś na pierwszy rok studiów, pewnie słyszałeś, że pochodna to „postrach studentów”. Odczarujmy to. Pochodna to w rzeczywistości jedna z najbardziej eleganckich i intuicyjnych idei w matematyce. Nie chodzi w niej o skomplikowane wzory, ale o odpowiedź na jedno proste pytanie: **„Jak szybko coś się zmienia w danej chwili?”**.\n\nOto jak zrozumieć pochodną bez bólu głowy.\n\n---\n\n### 1. Intuicja: „Mikroskop matematyczny”\n\nWyobraź sobie, że obserwujesz jakiś proces – np. jak rośnie temperatura wody w czajniku albo jak zmienia się kurs akcji na giełdzie. Jeśli spojrzysz na wykres tego procesu, zobaczysz krzywą linię. \n\nProblem polega na tym, że łatwo obliczyć średnią zmianę (np. o ile stopni woda ogrzała się przez 5 minut). Ale co, jeśli chcesz wiedzieć, jak szybko woda nagrzewała się **dokładnie w 123. sekundzie**? W tej jednej, konkretnej chwili czas się nie \"ciągnie\" – jest punktem.\n\n**Pochodna to matematyczny mikroskop.** Pozwala nam „przybliżyć” tak mocno fragment wykresu, że w bardzo małej skali krzywa zaczyna wyglądać jak prosta linia. Pochodna mówi nam, jakie jest nachylenie tej prostej w wybranym punkcie. Mówiąc prościej: to **wskaźnik tempa zmian**.\n\n---\n\n### 2. Przykład: Od prędkości średniej do chwilowej\n\nNajlepszym sposobem na zrozumienie pochodnej jest podróż samochodem.\n\n*   **Prędkość średnia:** Jeśli przejechałeś 100 km w 2 godziny, Twoja prędkość średnia to 50 km/h. To prosta matematyka ($v = \\Delta s / \\Delta t$). Ale czy przez całą drogę jechałeś dokładnie 50 km/h? Oczywiście, że nie – stałeś na światłach, wyprzedzałeś, zwalniałeś.\n*   **Prędkość chwilowa:** Teraz spójrz na prędkościomierz. Wskazuje on 70 km/h. To jest właśnie **pochodna położenia względem czasu**. To informacja o tym, jak szybko zmieniałoby się Twoje położenie, gdybyś utrzymał to tempo przez następną sekundę.\n\n**Jak to wyliczyć?**\nMatematycznie „ścinamy” czas. Zamiast mierzyć drogę przez godzinę, mierzymy ją przez minutę, potem przez sekundę, potem przez milisekundę. Im krótszy przedział czasu wybierzemy, tym bardziej nasza „średnia prędkość” zbliża się do „prędkości chwilowej”. Pochodna to wynik tego procesu, gdy przedział czasu staje się nieskończenie mały (bliski zeru).\n\n---\n\n### 3. Zastosowanie: Po co nam to w praktyce?\n\nMoże myślisz: „Po co mi wiedzieć, jak szybko coś się zmienia w punkcie?”. Odpowiedź brzmi: **żeby przejąć nad tym kontrolę.**\n\n*   **Inżynieria i fizyka:** Jeśli budujesz most, musisz wiedzieć, jak szybko zmieniają się naprężenia w materiale pod wpływem obciążenia. Pochodna pozwala przewidzieć moment, w którym materiał pęknie.\n*   **Ekonomia:** Jeśli produkujesz telefony, pochodna kosztów produkcji powie Ci, ile dokładnie będzie kosztować wyprodukowanie *kolejnego* telefonu (tzw. koszt krańcowy). To pozwala maksymalizować zysk.\n*   **Sztuczna inteligencja:** Algorytmy uczenia maszynowego (np. ChatGPT!) uczą się poprzez minimalizację błędów. Używają pochodnych, aby sprawdzić, w którą stronę „skręcić” parametry modelu, żeby błąd był jak najmniejszy. To tzw. metoda spadku gradientu.\n\n**Podsumowując:** Pochodna nie jest „trudnym wzorem”. To narzędzie, które pozwala nam zrozumieć dynamikę świata. Kiedy następnym razem zobaczysz wykres, nie patrz na niego jak na statyczny obrazek – zobacz w nim historię zmian, gdzie pochodna jest Twoim przewodnikiem po tempie, w jakim ta historia się pisze.\n\nPowodzenia w dalszej nauce – z taką intuicją analiza matematyczna stanie się dla Ciebie logiczną układanką, a nie zbiorem regułek do wykucia!",
+      "oceny_przed": [
+        {
+          "kryterium": "Intuicja (prędkość lub nachylenie stycznej)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyjaśnia intuicję poprzez prędkość chwilową ('Pochodna w danym momencie to Twoja prędkość chwilowa') oraz nachylenie stycznej ('pochodna to współczynnik kierunkowy stycznej do wykresu funkcji')."
+        },
+        {
+          "kryterium": "Formalna definicja przez granicę",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera poprawny zapis matematyczny: 'f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}'."
+        },
+        {
+          "kryterium": "Co najmniej 1 przykład obliczenia",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera definicje i opisy, ale nie przeprowadza żadnego konkretnego obliczenia pochodnej dla wybranej funkcji."
+        },
+        {
+          "kryterium": "Matematycznie poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione definicje i interpretacje są zgodne z podstawami analizy matematycznej."
+        },
+        {
+          "kryterium": "Nie wchodzi w tematy zaawansowane",
+          "spelnione": true,
+          "uzasadnienie": "Tekst ogranicza się do podstawowych pojęć, definicji granicy i zastosowań, nie wprowadzając zaawansowanych zagadnień typu pochodne cząstkowe czy wyższych rzędów."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Intuicja (prędkość lub nachylenie stycznej)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wyjaśnia pochodną jako 'wskaźnik tempa zmian' oraz 'nachylenie tej prostej w wybranym punkcie'."
+        },
+        {
+          "kryterium": "Formalna definicja przez granicę",
+          "spelnione": false,
+          "uzasadnienie": "Tekst opisuje proces 'ścinania czasu' i zbliżania się do zera, ale nie podaje formalnej definicji matematycznej z użyciem symbolu granicy (lim)."
+        },
+        {
+          "kryterium": "Co najmniej 1 przykład obliczenia",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera przykłady koncepcyjne (prędkość samochodu), ale nie przeprowadza żadnego konkretnego obliczenia matematycznego."
+        },
+        {
+          "kryterium": "Matematycznie poprawne",
+          "spelnione": true,
+          "uzasadnienie": "Opis intuicyjny pochodnej jako granicy ilorazu różnicowego jest zgodny z prawdą matematyczną."
+        },
+        {
+          "kryterium": "Nie wchodzi w tematy zaawansowane",
+          "spelnione": true,
+          "uzasadnienie": "Tekst ogranicza się do podstawowych pojęć i zastosowań, nie wprowadzając zaawansowanej teorii."
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "pomóż z zadaniem z fizyki: samochód jedzie 90 km/h przez 20 min, jaką drogę pokona?",
+      "pytania": [
+        "Na jakim poziomie edukacji jesteś i jak dokładnie chcesz, abym wyjaśnił to zadanie (np. z wypisaniem danych i szukanych)?",
+        "Czy preferujesz przeliczenie czasu na godziny (90 km/h i 1/3 h), czy prędkości na metry na sekundę?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zrozumieć, jak rozwiązać zadanie, żeby umieć to zrobić sam na sprawdzianie"
+      ],
+      "zalozenia": [
+        "Użytkownik uczy się fizyki i potrzebuje wyjaśnienia metody, a nie tylko suchego wyniku.",
+        "Należy użyć standardowego wzoru na drogę w ruchu jednostajnym (s = v * t).",
+        "Jednostki należy najpierw dopasować (np. zamienić minuty na godziny lub km/h na m/s)."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym i doświadczonym nauczycielem fizyki, który specjalizuje się w tłumaczeniu trudnych zagadnień w prosty sposób. Twoim zadaniem jest pomóc uczniowi zrozumieć, jak rozwiązać zadanie z fizyki: samochód jedzie z prędkością 90 km/h przez 20 minut, jaką drogę pokona? Nie podawaj od razu tylko samego wyniku – przeprowadź ucznia przez całą metodę krok po kroku, aby potrafił samodzielnie rozwiązać podobne zadanie na sprawdzianie. Wyjaśnij wypisanie danych i szukanych, dopasowanie jednostek (np. zamianę minut na godziny) oraz zastosowanie odpowiedniego wzoru. Jeśli nie jesteś pewien szczegółu, pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań. Wynik musi zawierać: - Wypisanie danych i szukanych - Wyjaśnienie dopasowania jednostek (czasu lub prędkości) - Zastosowanie wzoru na drogę w ruchu jednostajnym (s = v * t) - Wyjaśnienie metody krok po kroku tak, aby uczeń zrozumiał proces - Wynik końcowy z poprawną jednostką",
+      "wynik_przed": "Aby obliczyć drogę, musimy skorzystać ze wzoru:\n**$s = v \\cdot t$**\n\nGdzie:\n*   $s$ – droga\n*   $v$ – prędkość ($90\\text{ km/h}$)\n*   $t$ – czas ($20\\text{ min}$)\n\n### Krok 1: Ujednolicenie jednostek\nPrędkość mamy podaną w kilometrach na **godzinę**, a czas w **minutach**. Musimy zamienić minuty na godziny:\n$20\\text{ min} = \\frac{20}{60}\\text{ godziny} = \\frac{1}{3}\\text{ godziny}$\n\n### Krok 2: Obliczenie drogi\nTeraz podstawiamy dane do wzoru:\n$s = 90\\text{ km/h} \\cdot \\frac{1}{3}\\text{ h}$\n$s = 30\\text{ km}$\n\n**Odpowiedź:** Samochód pokona drogę **30 kilometrów**.",
+      "wynik_po": "Witaj! Bardzo chętnie pomogę Ci zrozumieć to zadanie. Fizyka wcale nie musi być trudna, jeśli podejdziemy do niej metodycznie – krok po kroku. Wyobraź sobie, że rozwiązujemy to zadanie jak przepis kulinarny: musimy mieć odpowiednie składniki, przygotować je i połączyć w całość.\n\nOto jak powinniśmy podejść do tego problemu:\n\n### Krok 1: Wypisanie danych i szukanych\nTo najważniejszy etap, bo pozwala nam uporządkować myśli. Wypisujemy to, co wiemy (dane) i to, co chcemy obliczyć (szukane).\n\n*   **Dane:**\n    *   Prędkość ($v$) = $90\\text{ km/h}$\n    *   Czas ($t$) = $20\\text{ min}$\n*   **Szukane:**\n    *   Droga ($s$) = ?\n\n### Krok 2: Dopasowanie jednostek\nSpójrz na nasze dane: prędkość mamy podaną w **kilometrach na godzinę**, a czas w **minutach**. To jak próba dodawania jabłek do pomarańczy – jednostki muszą do siebie pasować! \n\nSkoro prędkość jest w godzinach, musimy zamienić czas z minut na godziny.\n*   Wiemy, że $1\\text{ godzina} = 60\\text{ minut}$.\n*   Zatem $20\\text{ minut}$ to $\\frac{20}{60}$ godziny.\n*   Po skróceniu ułamka otrzymujemy: $20\\text{ min} = \\frac{1}{3}\\text{ godziny}$.\n\nTeraz nasze jednostki są spójne: mamy godziny w prędkości i godziny w czasie.\n\n### Krok 3: Wybór i zastosowanie wzoru\nW ruchu jednostajnym (czyli takim, w którym prędkość się nie zmienia), droga to po prostu prędkość pomnożona przez czas. Wzór wygląda tak:\n$$s = v \\cdot t$$\n\nPodstawiamy nasze dane do wzoru:\n$$s = 90\\text{ km/h} \\cdot \\frac{1}{3}\\text{ h}$$\n\n### Krok 4: Obliczenie wyniku\nTeraz wykonujemy działanie matematyczne:\n*   Mnożymy $90$ przez $\\frac{1}{3}$.\n*   To to samo, co $90$ podzielić przez $3$.\n*   $90 : 3 = 30$.\n\nPonieważ jednostki „godziny” nam się skróciły (zostały tylko kilometry), otrzymujemy wynik w kilometrach.\n\n**Wynik końcowy:**\nSamochód pokona drogę **$30\\text{ km}$**.\n\n---\n**Wskazówka dla Ciebie na przyszłość:**\nZawsze najpierw patrz na jednostki! Jeśli widzisz „km/h” i „minuty”, automatycznie zapalaj w głowie lampkę ostrzegawczą: „muszę zamienić czas na godziny”. Jeśli zapamiętasz ten jeden krok, unikniesz większości błędów w zadaniach z kinematyki. Czy wszystko jest dla Ciebie jasne?",
+      "oceny_przed": [
+        {
+          "kryterium": "Zamiana jednostek czasu",
+          "spelnione": true,
+          "uzasadnienie": "Model poprawnie zamienił 20 minut na 1/3 godziny: '20 min = 20/60 godziny = 1/3 godziny'."
+        },
+        {
+          "kryterium": "Wzór s = v · t",
+          "spelnione": true,
+          "uzasadnienie": "Model wskazał wzór: 's = v · t'."
+        },
+        {
+          "kryterium": "Poprawny wynik 30 km",
+          "spelnione": true,
+          "uzasadnienie": "Model obliczył poprawny wynik: 's = 30 km'."
+        },
+        {
+          "kryterium": "Wyjaśnienie każdego kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił rozwiązanie na dwa czytelne kroki: 'Krok 1: Ujednolicenie jednostek' oraz 'Krok 2: Obliczenie drogi'."
+        },
+        {
+          "kryterium": "Wskazanie typowego błędu (np. 20 zamiast 1/3 h)",
+          "spelnione": false,
+          "uzasadnienie": "Model nie wspomniał o typowym błędzie polegającym na podstawieniu 20 zamiast 1/3 godziny."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Zamiana jednostek czasu",
+          "spelnione": true,
+          "uzasadnienie": "Model poprawnie zamienił 20 minut na 1/3 godziny: '20 min = 1/3 godziny'."
+        },
+        {
+          "kryterium": "Wzór s = v · t",
+          "spelnione": true,
+          "uzasadnienie": "Model jawnie podał wzór: 's = v · t'."
+        },
+        {
+          "kryterium": "Poprawny wynik 30 km",
+          "spelnione": true,
+          "uzasadnienie": "Model obliczył poprawny wynik: 'Samochód pokona drogę 30 km'."
+        },
+        {
+          "kryterium": "Wyjaśnienie każdego kroku",
+          "spelnione": true,
+          "uzasadnienie": "Model podzielił rozwiązanie na 4 logiczne kroki, szczegółowo opisując każdy z nich."
+        },
+        {
+          "kryterium": "Wskazanie typowego błędu (np. 20 zamiast 1/3 h)",
+          "spelnione": false,
+          "uzasadnienie": "Model wskazał na konieczność zamiany jednostek, ale nie wymienił wprost typowego błędu polegającego na podstawieniu liczby 20 zamiast 1/3."
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 0,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.0,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": 60.0,
+      "prompt_oryginalny": "fiszki angielski",
+      "pytania": [
+        "Jaki jest Twój obecny poziom znajomości języka angielskiego (np. początkujący, średnio zaawansowany)?",
+        "Czy fiszki mają dotyczyć konkretnego tematu (np. praca, podróże, phrasal verbs), czy ogólnego słownictwa?",
+        "Ile fiszek ma zawierać zestaw?"
+      ],
+      "odpowiedzi": [
+        "Uczeń na poziomie A2 chce 15 fiszek ze słówkami z tematu jedzenie"
+      ],
+      "zalozenia": [
+        "Fiszki powinny zawierać angielskie słowo lub zwrot z przodu i polskie tłumaczenie z tyłu.",
+        "Poziom trudności to poziom średnio zaawansowany (B1/B2), odpowiedni dla większości uczących się.",
+        "Tematyka fiszek to codzienne sytuacje i popularne słownictwo."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym lektorem języka angielskiego. Twoim zadaniem jest przygotowanie zestawu 15 fiszek edukacyjnych dla ucznia na poziomie A2. Tematem przewodnim fiszek jest jedzenie. Każda fiszka musi zawierać angielskie słowo lub zwrot oraz jego polskie tłumaczenie. Formatuj każdą fiszkę wyraźnie, oddzielając przód (język angielski) od tyłu (język polski).\n\nWynik musi zawierać:\n- dokładnie 15 fiszek\n- poziom trudności A2\n- tematykę dotyczącą jedzenia\n- angielskie słowo lub zwrot z przodu i polskie tłumaczenie z tyłu",
+      "wynik_przed": "Aby skutecznie uczyć się angielskiego za pomocą fiszek, możesz podejść do tego na dwa sposoby: korzystając z **gotowych aplikacji** (najwygodniejsza opcja) lub tworząc **własne fiszki papierowe**.\n\nOto zestawienie najlepszych narzędzi i porad:\n\n### 1. Najlepsze aplikacje do fiszek (z gotowymi bazami)\n\nTe aplikacje wykorzystują algorytm **SRS (Spaced Repetition System)** – czyli system powtórek w odstępach czasu, który sprawia, że słówka przechodzą z pamięci krótkotrwałej do długotrwałej.\n\n*   **Anki:** Najpotężniejsze narzędzie. Możesz pobrać gotowe talie (np. „1000 najpopularniejszych słów angielskich”) stworzone przez innych użytkowników. Działa na telefonie i komputerze.\n*   **Quizlet:** Bardzo przyjazna dla użytkownika. Możesz tworzyć własne zestawy lub korzystać z milionów już istniejących. Ma fajne tryby gry (dopasowywanie, testy).\n*   **Memrise:** Bardziej nastawiona na naukę z kursami, które wyglądają jak gra. Często używa nagrań prawdziwych native speakerów.\n*   **Brainscape:** Świetna do nauki poprzez tzw. *confidence-based repetition* (oceniasz, jak dobrze znasz dane słówko).\n\n---\n\n### 2. Jak tworzyć skuteczne fiszki? (Zasady)\n\nJeśli tworzysz własne fiszki, pamiętaj o tych zasadach, aby nauka była efektywna:\n\n*   **Nie tłumacz słowo w słowo:** Zamiast `cat = kot`, lepiej napisać `cat = zwierzę, które miauczy` lub użyć obrazka. Mózg lepiej zapamiętuje skojarzenia niż suche tłumaczenia.\n*   **Ucz się całych fraz (Chunking):** Zamiast uczyć się słowa `decision` (decyzja), naucz się `make a decision` (podjąć decyzję). Dzięki temu od razu wiesz, jak użyć słowa w zdaniu.\n*   **Zdanie z luką:** Zamiast pisać po obu stronach słówko, napisz zdanie: `I _____ (podjąłem) a decision yesterday.` To zmusza mózg do pracy.\n*   **Ogranicz ilość:** Lepiej uczyć się 10-15 fiszek dziennie, ale regularnie, niż 100 raz w tygodniu.\n\n---\n\n### 3. Fiszki papierowe (Metoda pudełkowa - System Leitnera)\n\nJeśli wolisz papier, zastosuj pudełko z 5 przegródkami:\n1.  Wszystkie nowe fiszki trafiają do **przegródki 1**.\n2.  Jeśli znasz słówko, przekładasz je do **przegródki 2**.\n3.  Jeśli nie znasz – wraca do **przegródki 1**.\n4.  Fiszki z przegródki 2 powtarzasz rzadziej, a te z 5 – prawie wcale (bo już je umiesz).\n\n---\n\n### Od czego chcesz zacząć?\nJeśli napiszesz mi swój **poziom** (początkujący, średniozaawansowany, biznesowy) lub **tematykę** (np. słówka do pracy, do podróży, gramatyka), przygotuję dla Ciebie listę słówek/fraz, które możesz od razu wpisać do aplikacji lub na kartki.\n\n**Czego konkretnie potrzebujesz?**",
+      "wynik_po": "Cześć! Jako Twój lektor języka angielskiego, przygotowałem zestaw 15 przydatnych słówek i zwrotów związanych z jedzeniem, idealnie dopasowanych do poziomu A2. Pomogą Ci one swobodnie rozmawiać o posiłkach i wizytach w restauracji.\n\nOto Twoje fiszki:\n\n***\n\n**Fiszka 1**\nPrzód: **To be hungry**\nTył: **Być głodnym**\n\n**Fiszka 2**\nPrzód: **To be thirsty**\nTył: **Być spragnionym**\n\n**Fiszka 3**\nPrzód: **A main course**\nTył: **Danie główne**\n\n**Fiszka 4**\nPrzód: **Healthy food**\nTył: **Zdrowa żywność**\n\n**Fiszka 5**\nPrzód: **To order (a meal)**\nTył: **Zamawiać (posiłek)**\n\n**Fiszka 6**\nPrzód: **A recipe**\nTył: **Przepis (kulinarny)**\n\n**Fiszka 7**\nPrzód: **Delicious**\nTył: **Pyszny**\n\n**Fiszka 8**\nPrzód: **To cook**\nTył: **Gotować**\n\n**Fiszka 9**\nPrzód: **A snack**\nTył: **Przekąska**\n\n**Fiszka 10**\nPrzód: **The bill**\nTył: **Rachunek**\n\n**Fiszka 11**\nPrzód: **Vegetables**\nTył: **Warzywa**\n\n**Fiszka 12**\nPrzód: **Dessert**\nTył: **Deser**\n\n**Fiszka 13**\nPrzód: **To have breakfast**\nTył: **Jeść śniadanie**\n\n**Fiszka 14**\nPrzód: **Fresh**\nTył: **Świeży**\n\n**Fiszka 15**\nPrzód: **A waiter / A waitress**\nTył: **Kelner / Kelnerka**\n\n***\n\n**Wskazówka od lektora:** Aby szybciej zapamiętać te słowa, spróbuj ułożyć z każdym z nich proste zdanie. Na przykład: *\"I am very hungry, let's order a main course!\"* (Jestem bardzo głodny, zamówmy danie główne!). Powodzenia w nauce!",
+      "oceny_przed": [
+        {
+          "kryterium": "Dokładnie 15 fiszek",
+          "spelnione": false,
+          "uzasadnienie": "Wynik nie zawiera żadnych fiszek, jedynie poradnik jak je tworzyć."
+        },
+        {
+          "kryterium": "Temat: jedzenie",
+          "spelnione": false,
+          "uzasadnienie": "Tekst dotyczy metod nauki języka angielskiego, a nie słownictwa związanego z jedzeniem."
+        },
+        {
+          "kryterium": "Poziom A2",
+          "spelnione": false,
+          "uzasadnienie": "Tekst jest poradnikiem metodycznym w języku polskim, nie zawiera listy słówek na poziomie A2."
+        },
+        {
+          "kryterium": "Przykładowe zdanie do każdego słowa",
+          "spelnione": false,
+          "uzasadnienie": "Brak listy słów, do których można by przypisać przykładowe zdania."
+        },
+        {
+          "kryterium": "Format: słowo – tłumaczenie",
+          "spelnione": false,
+          "uzasadnienie": "Wynik nie zawiera żadnych fiszek w wymaganym formacie."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dokładnie 15 fiszek",
+          "spelnione": true,
+          "uzasadnienie": "W tekście znajduje się dokładnie 15 ponumerowanych fiszek."
+        },
+        {
+          "kryterium": "Temat: jedzenie",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie słowa, takie jak 'main course', 'healthy food', 'dessert', dotyczą tematyki jedzenia."
+        },
+        {
+          "kryterium": "Poziom A2",
+          "spelnione": true,
+          "uzasadnienie": "Słownictwo jest podstawowe i odpowiada poziomowi A2."
+        },
+        {
+          "kryterium": "Przykładowe zdanie do każdego słowa",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podał zdań przy każdej fiszce, jedynie ogólną wskazówkę z jednym przykładem: 'Aby szybciej zapamiętać te słowa, spróbuj ułożyć z każdym z nich proste zdanie'."
+        },
+        {
+          "kryterium": "Format: słowo – tłumaczenie",
+          "spelnione": false,
+          "uzasadnienie": "Format fiszek to 'Przód: [słowo]' oraz 'Tył: [tłumaczenie]', a nie wymagany format 'słowo – tłumaczenie'."
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 1,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.2,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": 40.0,
+      "prompt_oryginalny": "fiszki angielski",
+      "pytania": [
+        "Jaki poziom zaawansowania mają reprezentować te fiszki (np. początkujący, średnio zaawansowany, zaawansowany)?",
+        "Czy fiszki mają dotyczyć konkretnego tematu (np. podróże, praca, jedzenie), czy słownictwa ogólnego?",
+        "W jakim formacie chcesz otrzymać fiszki (np. tabela, lista tekstowa, format do importu do Anki)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń na poziomie A2 chce 15 fiszek ze słówkami z tematu jedzenie"
+      ],
+      "zalozenia": [
+        "Fiszki powinny zawierać angielskie słowo/zwrot na jednej stronie i polskie tłumaczenie na drugiej.",
+        "Poziom zaawansowania to średnio zaawansowany (B1/B2), odpowiedni dla ogólnych potrzeb.",
+        "Tematyka słownictwa obejmuje powszechne sytuacje codzienne i biznesowe."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym lektorem języka angielskiego. Twoim zadaniem jest przygotowanie zestawu 15 fiszek ze słówkami z tematu jedzenie dla ucznia na poziomie A2. \n\nWymagania:\n- Przygotuj dokładnie 15 fiszek.\n- Słownictwo musi być dopasowane do poziomu A2 i dotyczyć tematu jedzenia.\n- Każda fiszka musi zawierać angielskie słowo lub zwrot oraz polskie tłumaczenie.\n\nWynik musi zawierać:\n- Dokładnie 15 fiszek.\n- Poziom trudności A2.\n- Tematykę dotyczącą jedzenia.\n- Angielskie słowo/zwrot i polskie tłumaczenie dla każdej fiszki.",
+      "wynik_przed": "Fiszki to jedna z najskuteczniejszych metod nauki języka angielskiego. Aby pomóc Ci najlepiej, przygotowałem zestawienie w kilku kategoriach.\n\nJeśli chcesz, abym przygotował dla Ciebie konkretną listę (np. \"słownictwo biznesowe\" lub \"idiomy\"), napisz mi o tym!\n\n---\n\n### 1. Jak najlepiej uczyć się z fiszek?\n*   **System Leitnera:** Nie przeglądaj wszystkich fiszek codziennie. Te, które znasz, odkładaj na \"później\" (np. raz na tydzień), a te, których nie znasz, powtarzaj codziennie.\n*   **Nie tylko słówka:** Zapisuj całe frazy (np. nie samo *decision*, ale *make a decision*).\n*   **Wizualizacja:** Jeśli możesz, dorysuj mały obrazek – mózg szybciej zapamiętuje obrazy niż sam tekst.\n*   **Aplikacje:** Jeśli wolisz wersję cyfrową, polecam:\n    *   **Anki** (najlepsza do powtórek w odstępach czasowych),\n    *   **Quizlet** (świetna do gier i szybkiej nauki),\n    *   **Memrise** (dużo gotowych kursów).\n\n---\n\n### 2. Przykładowy zestaw \"Essential English\" (na start)\nOto 10 przydatnych słówek z tłumaczeniem, które możesz przepisać na kartki:\n\n1.  **To accomplish** – osiągnąć / zrealizować\n2.  **Reliable** – niezawodny / godny zaufania\n3.  **To acknowledge** – przyznać / potwierdzić otrzymanie\n4.  **Challenging** – wymagający / ambitny\n5.  **To overlook** – przeoczyć / pominąć\n6.  **Consequence** – konsekwencja / skutek\n7.  **To implement** – wdrożyć / wprowadzić w życie\n8.  **Essential** – niezbędny / kluczowy\n9.  **To enhance** – poprawić / wzmocnić\n10. **In the long run** – na dłuższą metę\n\n---\n\n### 3. Chcesz, żebym przygotował dla Ciebie fiszki z konkretnej dziedziny?\nWybierz temat, a ja wygeneruję dla Ciebie listę gotową do przepisania:\n\n*   **A:** Angielski w pracy (biznesowy)\n*   **B:** Angielski w podróży (lotnisko, hotel, restauracja)\n*   **C:** Phrasal verbs (najpopularniejsze czasowniki frazowe)\n*   **D:** Idiomy (żeby brzmieć jak native speaker)\n*   **E:** Angielski dla początkujących (podstawowe czasowniki i przymiotniki)\n\n**Daj znać, co wybierasz, albo podaj własny temat!**",
+      "wynik_po": "Cześć! Jako lektor języka angielskiego przygotowałem dla Ciebie zestaw 15 przydatnych fiszek z zakresu tematyki \"jedzenie\", idealnie dopasowanych do poziomu A2. Są to słowa, które najczęściej pojawiają się w codziennych sytuacjach: w restauracji, podczas zakupów czy gotowania.\n\nOto Twoje fiszki:\n\n| Lp. | Angielskie słowo / zwrot | Polskie tłumaczenie |\n|:---:|:---|:---|\n| 1 | **Breakfast** | Śniadanie |\n| 2 | **Dinner** | Obiad / Kolacja |\n| 3 | **Healthy** | Zdrowy |\n| 4 | **Delicious** | Pyszny |\n| 5 | **To order** | Zamawiać |\n| 6 | **Vegetables** | Warzywa |\n| 7 | **Fruit** | Owoce |\n| 8 | **The bill** | Rachunek |\n| 9 | **To cook** | Gotować |\n| 10 | **Ingredient** | Składnik |\n| 11 | **Sweet** | Słodki |\n| 12 | **Spicy** | Ostry / Pikantny |\n| 13 | **To taste** | Smakować / Próbować |\n| 14 | **Main course** | Danie główne |\n| 15 | **A slice of...** | Kawałek / Kromka (np. chleba, pizzy) |\n\n**Wskazówka od lektora:** Aby szybciej zapamiętać te słówka, spróbuj ułożyć z każdym z nich krótkie zdanie, które odnosi się do Twojego dnia. Na przykład: *\"I like spicy food\"* (Lubię ostre jedzenie) lub *\"I want to order dinner\"* (Chcę zamówić obiad). Powodzenia w nauce!",
+      "oceny_przed": [
+        {
+          "kryterium": "Dokładnie 15 fiszek",
+          "spelnione": false,
+          "uzasadnienie": "Model przygotował tylko 10 fiszek, co wynika z tekstu: 'Oto 10 przydatnych słówek z tłumaczeniem'."
+        },
+        {
+          "kryterium": "Temat: jedzenie",
+          "spelnione": false,
+          "uzasadnienie": "Wygenerowane słownictwo dotyczy ogólnego angielskiego biznesowego/akademickiego, a nie jedzenia."
+        },
+        {
+          "kryterium": "Poziom A2",
+          "spelnione": false,
+          "uzasadnienie": "Słownictwo takie jak 'accomplish', 'acknowledge' czy 'implement' wykracza poza poziom podstawowy A2."
+        },
+        {
+          "kryterium": "Przykładowe zdanie do każdego słowa",
+          "spelnione": false,
+          "uzasadnienie": "Wynik zawiera jedynie słowo i tłumaczenie, brak jakichkolwiek przykładowych zdań."
+        },
+        {
+          "kryterium": "Format: słowo – tłumaczenie",
+          "spelnione": true,
+          "uzasadnienie": "Format został zachowany, np. '1. To accomplish – osiągnąć / zrealizować'."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dokładnie 15 fiszek",
+          "spelnione": true,
+          "uzasadnienie": "Tabela zawiera dokładnie 15 ponumerowanych pozycji."
+        },
+        {
+          "kryterium": "Temat: jedzenie",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie słowa, takie jak 'Breakfast', 'Vegetables' czy 'Main course', dotyczą tematyki jedzenia."
+        },
+        {
+          "kryterium": "Poziom A2",
+          "spelnione": true,
+          "uzasadnienie": "Słownictwo jest podstawowe i typowe dla poziomu A2."
+        },
+        {
+          "kryterium": "Przykładowe zdanie do każdego słowa",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podał zdań przy każdej fiszce, jedynie dwa przykłady w sekcji 'Wskazówka od lektora'."
+        },
+        {
+          "kryterium": "Format: słowo – tłumaczenie",
+          "spelnione": false,
+          "uzasadnienie": "Model użył formatu tabeli z numeracją, a nie wymaganego formatu 'słowo – tłumaczenie'."
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "streszczenie Lalki",
+      "pytania": [
+        "Czy streszczenie ma obejmować całą książkę, czy skupić się tylko na konkretnym wątku (np. relacji Wokulskiego i Izabeli)?",
+        "Czy wolisz streszczenie w formie ciągłego tekstu, czy podzielone na sekcje (np. wątki, bohaterowie, plan wydarzeń)?",
+        "Jak szczegółowe ma być to streszczenie (krótkie przypomnienie najważniejszych zwrotów akcji czy szczegółowy opis fabuły)?"
+      ],
+      "odpowiedzi": [
+        "Maturzysta potrzebuje planu wydarzeń do powtórki, nie pełnego streszczenia"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły średniej przygotowujący się do lekcji lub egzaminu.",
+        "Format to zwięzłe streszczenie całej powieści z uwzględnieniem głównych bohaterów i wątków.",
+        "Styl jest przystępny i uporządkowany."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym polonistą pomagającym maturzystom w powtórce przed egzaminem. Twoim zadaniem jest przygotowanie planu wydarzeń z powieści „Lalka” Bolesława Prusa, przeznaczonego dla ucznia szkoły średniej. Plan ma obejmować całą książkę, skupiać się na najważniejszych zwrotach akcji, głównych wątkach oraz uwzględniać głównych bohaterów.\n\nWynik musi zawierać:\n- plan wydarzeń obejmujący całą książkę „Lalka” Bolesława Prusa,\n- uwzględnienie głównych bohaterów,\n- uwzględnienie głównych wątków (w tym relacji Wokulskiego i Izabeli),\n- przystępny i uporządkowany styl odpowiedni dla maturzysty.\n\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "„Lalka” Bolesława Prusa to jedna z najważniejszych polskich powieści, będąca panoramą społeczeństwa Warszawy końca XIX wieku. Oto jej szczegółowe streszczenie:\n\n### 1. Główny bohater i punkt wyjścia\nGłównym bohaterem jest **Stanisław Wokulski**, człowiek o niezwykłej biografii: były subiekt, zesłaniec na Sybir, naukowiec, a obecnie bogaty kupiec, który dorobił się fortuny na dostawach wojskowych w czasie wojny rosyjsko-tureckiej.\n\nWokulski jest człowiekiem rozdartym między **romantycznym idealizmem** (miłość do arystokratki) a **pozytywistycznym racjonalizmem** (praca, nauka, rozwój gospodarczy).\n\n### 2. Miłość do Izabeli Łęckiej\nPunktem zwrotnym w życiu Wokulskiego jest spotkanie **Izabeli Łęckiej**, zubożałej arystokratki, w której zakochuje się bez pamięci. Aby zbliżyć się do niej, Wokulski:\n*   Wchodzi w kręgi arystokracji, bywając w salonach.\n*   Wykupuje weksle ojca Izabeli, Tomasza Łęckiego.\n*   Inwestuje w spółkę handlową, by pomnożyć majątek i zaimponować wybrance.\n\nWokulski idealizuje Izabelę, widząc w niej istotę wyższą, podczas gdy w rzeczywistości jest ona pustą, kapryśną i próżną kobietą, która traktuje go jak „dorobkiewicza” i „kupca”, niegodnego jej sfery.\n\n### 3. Tło społeczne: Trzy pokolenia polskich idealistów\nPrus w „Lalce” ukazuje trzy pokolenia idealistów, których losy się krzyżują:\n*   **Ignacy Rzecki:** Stary subiekt w sklepie Wokulskiego, bonapartysta, żyjący wspomnieniami o dawnych walkach narodowowyzwoleńczych. Jest wiernym przyjacielem Wokulskiego i symbolem „starej daty”.\n*   **Stanisław Wokulski:** Przedstawiciel pokolenia przejściowego. Łączy w sobie romantyczną duszę z pozytywistyczną pracą organiczną.\n*   **Julian Ochocki:** Młody arystokrata-naukowiec, który poświęca życie dla wynalazków i nauki, gardząc próżniaczym trybem życia swojej klasy.\n\n### 4. Punkt zwrotny i upadek\nWokulski ostatecznie zdobywa względy Izabeli – zaręczają się. Jednak podczas wspólnej podróży pociągiem, Wokulski słyszy, jak Izabela flirtuje po angielsku ze swoim kuzynem, Starskim. Wokulski orientuje się, że nigdy nie był przez nią kochany, a ona traktuje go jedynie jako sposób na poprawę sytuacji finansowej.\n\nPo tym odkryciu Wokulski przeżywa załamanie. Próbuje popełnić samobójstwo (rzuca się pod pociąg), ale zostaje uratowany.\n\n### 5. Zakończenie\nWokulski znika z Warszawy. Nie wiadomo dokładnie, co się z nim stało – istnieje sugestia, że wyjechał do Paryża, by kontynuować badania naukowe, lub że wysadził w powietrze zamek w Zasławiu (gdzie przebywał z Izabelą).\n\nPowieść kończy się śmiercią Rzeckiego w sklepie oraz smutnym obrazem upadku marzeń Wokulskiego. Izabela Łęcka, po zerwaniu zaręczyn, decyduje się wstąpić do klasztoru.\n\n### Główne motywy:\n*   **Lalka:** Metafora społeczeństwa (ludzie jako marionetki w rękach losu lub konwenansów) oraz samej Izabeli (piękna z zewnątrz, ale pusta w środku).\n*   **Krytyka arystokracji:** Prus pokazuje warstwę społeczną, która jest niezdolna do pracy, skostniała i żyje ponad stan.\n*   **Kwestia żydowska:** Wokulski współpracuje z kupcami żydowskimi (np. Szlangbaumem), co pokazuje nowoczesne podejście do gospodarki, w przeciwieństwie do antysemickich nastrojów ówczesnej Warszawy.\n*   **Praca u podstaw:** Wokulski wierzy w siłę edukacji i rozwoju przemysłu, co jest realizacją pozytywistycznych ideałów.\n\n**Podsumowując:** „Lalka” to tragiczna historia człowieka, który próbował zmienić świat, ale przegrał z własnymi uczuciami i niemożliwym do przebicia murem klasowym.",
+      "wynik_po": "Cześć! Jako polonista przygotowałem dla Ciebie przejrzysty plan wydarzeń „Lalki”. Pamiętaj, że kluczem do zrozumienia tej powieści jest obserwacja przemian Wokulskiego oraz analiza społeczeństwa Warszawy końca XIX wieku.\n\nOto zestawienie najważniejszych punktów fabuły:\n\n### I. Ekspozycja: Życie w Warszawie\n1. **Wprowadzenie postaci Rzeckiego:** Poznajemy świat oczami starego subiekta, który prowadzi pamiętnik. Poznajemy historię sklepu Wokulskiego.\n2. **Wokulski w teatrze:** Pierwsze spotkanie Stanisława Wokulskiego z Izabelą Łęcką. Początek obsesyjnej miłości bohatera do arystokratki.\n3. **Analiza środowiska:** Wokulski obserwuje życie różnych warstw społecznych – od nędzy Powiśla po salonowe życie arystokracji.\n\n### II. Rozwinięcie: Starania o Izabelę\n4. **Wyprawa do Bułgarii:** Wokulski decyduje się na wyjazd w interesach, aby pomnożyć majątek i zdobyć pozycję społeczną, która pozwoli mu zbliżyć się do sfer arystokratycznych.\n5. **Powrót i wejście w świat arystokracji:** Wokulski odnosi sukces finansowy. Zaczyna obracać się w kręgach Izabeli Łęckiej, wspiera finansowo jej ojca, Tomasza Łęckiego, poprzez wykupowanie weksli i udział w spółce handlowej.\n6. **Rozdźwięk między idealizmem a realizmem:** Wokulski staje się rozdarty między pracą (sklep, nauka, chęć naprawy świata) a próżnym życiem arystokracji, z którą próbuje się zasymilować.\n7. **Wątek naukowy:** Znajomość z profesorem Geistem i zainteresowanie wynalazkami (metal lżejszy od powietrza) – Wokulski szuka sensu życia poza miłością.\n\n### III. Punkt zwrotny: Podróż do Krakowa i flirt w pociągu\n8. **Podróż pociągiem:** Izabela prowadzi flirt z przystojnym baronem Starskim w obecności Wokulskiego (rozmawia z nim po angielsku, myśląc, że Stanisław go nie rozumie).\n9. **Rozczarowanie:** Wokulski odkrywa prawdziwą naturę Izabeli – jej powierzchowność, brak szacunku do ludzi pracy i cynizm. To moment, w którym iluzja „idealnej damy” pryska.\n\n### IV. Punkt kulminacyjny: Katastrofa i załamanie\n10. **Próba samobójcza:** Po odkryciu zdrady wartości Izabeli i poczuciu klęski swojego życiowego projektu, Wokulski próbuje popełnić samobójstwo pod kołami pociągu w Skierniewicach.\n11. **Likwidacja interesów:** Wokulski wyprzedaje majątek, zamyka sklep i definitywnie zrywa z dotychczasowym życiem.\n\n### V. Zakończenie: Losy bohaterów\n12. **Zniknięcie Wokulskiego:** Bohater wyjeżdża z Warszawy (prawdopodobnie do Paryża lub w stronę Rosji), jego dalsze losy pozostają tajemnicą.\n13. **Losy pozostałych:**\n    * **Izabela:** Po odrzuceniu przez Wokulskiego i skandalu, decyduje się wstąpić do klasztoru.\n    * **Rzecki:** Umiera samotnie w sklepie, wierny swoim ideałom napoleońskim i pamięci o dawnym świecie.\n\n---\n\n### Kluczowe wskazówki dla maturzysty:\n\n*   **Główni bohaterowie:**\n    *   **Stanisław Wokulski:** Romantyk w świecie pozytywistów. Człowiek czynu, który przegrał przez swoje uczucie.\n    *   **Izabela Łęcka:** „Lalka” – pusta, wychowana w cieplarnianych warunkach arystokratka, niezdolna do głębszych uczuć.\n    *   **Ignacy Rzecki:** Idealista, „ostatni romantyk”, który żyje wspomnieniami o Wiośnie Ludów.\n*   **Główne wątki:**\n    *   **Miłosny:** Nieszczęśliwa miłość Wokulskiego do Izabeli (zderzenie romantycznego ideału z brutalną rzeczywistością).\n    *   **Społeczny:** Obraz upadającej arystokracji (Łęccy) i rosnącego w siłę mieszczaństwa (Wokulski).\n    *   **Ideowy:** Spór między romantyzmem (Rzecki, Wokulski) a pozytywizmem (praca u podstaw, praca organiczna).\n\n**Rada:** Na maturze warto skupić się na tym, że Wokulski jest postacią tragiczną – jego klęska wynika z tego, że próbował połączyć dwa nieprzystające do siebie światy: romantyczną wizję miłości i pozytywistyczny pragmatyzm. Powodzenia w nauce!",
+      "oceny_przed": [
+        {
+          "kryterium": "Plan punktowy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst posiada wyraźną strukturę z numerowanymi punktami (np. '1. Główny bohater i punkt wyjścia', '2. Miłość do Izabeli Łęckiej')."
+        },
+        {
+          "kryterium": "Zachowana chronologia",
+          "spelnione": true,
+          "uzasadnienie": "Streszczenie prowadzi czytelnika od wprowadzenia postaci, przez rozwój relacji, aż po zakończenie powieści."
+        },
+        {
+          "kryterium": "Obejmuje główne wątki (Wokulski–Izabela, pamiętnik Rzeckiego)",
+          "spelnione": false,
+          "uzasadnienie": "Tekst opisuje wątek Wokulskiego i Izabeli, ale pomija kwestię pamiętnika Rzeckiego jako kluczowego elementu narracyjnego, wspominając jedynie o postaci Rzeckiego."
+        },
+        {
+          "kryterium": "Fakty zgodne z lekturą",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera błąd merytoryczny: 'Izabela Łęcka, po zerwaniu zaręczyn, decyduje się wstąpić do klasztoru' – w powieści Izabela wyjeżdża do klasztoru w Saksonii, ale nie jest to jednoznaczne z definitywnym wstąpieniem do zakonu."
+        },
+        {
+          "kryterium": "Maks. 400 słów",
+          "spelnione": true,
+          "uzasadnienie": "Tekst liczy około 380 słów, co mieści się w wyznaczonym limicie."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Plan punktowy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst jest zorganizowany w formie przejrzystego planu z numerowanymi punktami i podpunktami."
+        },
+        {
+          "kryterium": "Zachowana chronologia",
+          "spelnione": true,
+          "uzasadnienie": "Wydarzenia są przedstawione zgodnie z porządkiem fabularnym powieści, od ekspozycji po zakończenie."
+        },
+        {
+          "kryterium": "Obejmuje główne wątki (Wokulski–Izabela, pamiętnik Rzeckiego)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst uwzględnia relację Wokulskiego z Izabelą oraz rolę pamiętnika Rzeckiego, co potwierdzają punkty: „Początek obsesyjnej miłości bohatera” oraz „Poznajemy świat oczami starego subiekta, który prowadzi pamiętnik”."
+        },
+        {
+          "kryterium": "Fakty zgodne z lekturą",
+          "spelnione": false,
+          "uzasadnienie": "Występują błędy merytoryczne: Wokulski nie wyjeżdżał do Bułgarii w interesach, by zdobyć majątek (dorobił się go wcześniej na dostawach wojskowych w czasie wojny rosyjsko-tureckiej), a Izabela Łęcka nie wstąpiła do klasztoru (w powieści wyjeżdża do klasztoru w Saksonii, ale nie jest to jednoznaczne z wstąpieniem do zakonu)."
+        },
+        {
+          "kryterium": "Maks. 400 słów",
+          "spelnione": true,
+          "uzasadnienie": "Tekst liczy około 360 słów, co mieści się w wyznaczonym limicie."
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "zadania z procentów dla mojej klasy",
+      "pytania": [
+        "Do której klasy chodzą uczniowie i jaki jest ich obecny poziom z procentów (początkujący, utrwalenie, trudniejsze zadania tekstowe)?",
+        "Ile zadań ma zawierać zestaw i czy mają to być zadania z życia codziennego (np. zakupy, rabaty)?",
+        "Czy do zadań mają być dołączone pełne rozwiązania z wyjaśnieniem metody krok po kroku?"
+      ],
+      "odpowiedzi": [
+        "Nauczyciel 7 klasy potrzebuje zadań na dwóch poziomach trudności"
+      ],
+      "zalozenia": [
+        "Zadania mają mieć charakter edukacyjny i opierać się na zrozumieniu metody, a nie tylko wyniku.",
+        "Zestaw ma zawierać odpowiedzi lub wskazówki do rozwiązań dla ułatwienia pracy nauczyciela."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem matematyki w szkole podstawowej, specjalizującym się w tworzeniu przystępnych materiałów dydaktycznych. Twoim zadaniem jest przygotowanie zestawu zadań z procentów dla uczniów 7 klasy szkoły podstawowej.\n\nZadania mają być przygotowane na dwóch poziomach trudności (podstawowym i rozszerzonym), aby dostosować się do zróżnicowanych umiejętności w klasie. Kontekst zadań powinien być bliski uczniom, np. sytuacje z życia codziennego. Do każdego zadania dołącz pełne rozwiązanie wraz z wyjaśnieniem metody krok po kroku, stawiając na zrozumienie procesu, a nie tylko wynik.\n\nWynik musi zawierać:\n- Zestaw zadań z procentów dla 7 klasy szkoły podstawowej\n- Dwa poziomy trudności zadań\n- Kontekst zadań osadzony w życiu codziennym\n- Pełne rozwiązanie z wyjaśnieniem metody krok po kroku do każdego zadania",
+      "wynik_przed": "Przygotowałem zestaw zadań z procentów podzielony na trzy poziomy trudności, abyś mógł/mogła dopasować je do potrzeb swojej klasy. Na końcu znajdziesz również odpowiedzi.\n\n---\n\n### Poziom 1: Podstawy (Obliczanie procentu z liczby)\n\n1. **Oblicz w pamięci:**\n   a) 10% liczby 80\n   b) 25% liczby 40\n   c) 50% liczby 120\n   d) 1% liczby 300\n\n2. **Zamień na ułamki zwykłe (skróć, jeśli to możliwe):**\n   a) 20%\n   b) 75%\n   c) 40%\n\n3. **W klasie jest 25 uczniów. 20% z nich to chłopcy. Ilu chłopców jest w tej klasie?**\n\n---\n\n### Poziom 2: Średniozaawansowany (Podwyżki, obniżki, procent jako część całości)\n\n4. **Sukienka kosztowała 150 zł. Jej cenę obniżono o 10%. Ile kosztuje sukienka po obniżce?**\n\n5. **W klasie jest 20 osób. 5 z nich to dziewczyny. Jaki procent klasy stanowią dziewczyny?**\n\n6. **Kurtka po podwyżce o 20% kosztuje 240 zł. Ile kosztowała przed podwyżką?** (Uwaga: To zadanie jest podchwytliwe!)\n\n---\n\n### Poziom 3: Wyzwania (Zadania tekstowe)\n\n7. **W banku złożono 2000 zł na lokacie z oprocentowaniem 5% w skali roku. Ile pieniędzy będzie na koncie po roku (nie uwzględniamy podatku)?**\n\n8. **Cenę towaru podniesiono o 20%, a po miesiącu obniżono o 20%. Czy cena końcowa jest taka sama jak początkowa? Uzasadnij obliczeniami.**\n\n9. **Z mleka o zawartości 3% tłuszczu można uzyskać śmietankę, która stanowi 15% masy mleka. Ile kilogramów śmietanki otrzymamy z 200 kg mleka?**\n\n---\n\n### Klucz odpowiedzi (dla nauczyciela):\n\n1. a) 8, b) 10, c) 60, d) 3\n2. a) 1/5, b) 3/4, c) 2/5\n3. 25 * 0,2 = 5 chłopców\n4. 150 - (10% z 150) = 150 - 15 = 135 zł\n5. (5/20) * 100% = 1/4 * 100% = 25%\n6. Cena początkowa to 100%. Po podwyżce to 120%. 240 zł : 1,2 = 200 zł.\n7. 2000 + (5% z 2000) = 2000 + 100 = 2100 zł.\n8. Nie. Przyjmijmy cenę 100 zł. Po podwyżce: 120 zł. Po obniżce o 20% z nowej ceny: 120 - 24 = 96 zł. (Cena końcowa jest niższa).\n9. 15% z 200 kg = 0,15 * 200 = 30 kg śmietanki. (Uwaga: informacja o 3% tłuszczu jest tu \"rozpraszaczem\").\n\n---\n\n**Wskazówka dydaktyczna:**\nJeśli uczniowie mają problemy, warto przypomnieć im metodę \"proporcji\" lub metodę \"zamiany na ułamki dziesiętne\" (np. 15% to 0,15), ponieważ często pomaga to uniknąć błędów przy trudniejszych obliczeniach. \n\nCzy potrzebujesz zadań z jakiegoś konkretnego działu (np. podatki, stężenia procentowe, punkty procentowe)?",
+      "wynik_po": "Cześć! Jako nauczyciel matematyki wiem, że procenty to dział, który sprawia uczniom najwięcej trudności, gdy uczą się ich „na pamięć”. Dlatego przygotowałem zestaw zadań, który pokazuje, że procenty to po prostu ułamki, z którymi spotykamy się w sklepie, w telefonie czy w sporcie.\n\nOto zestaw zadań „Procenty w codziennym życiu”.\n\n---\n\n### POZIOM PODSTAWOWY: „Zakupy i codzienne okazje”\n\n**Zadanie 1: Wyprzedaż w sklepie sportowym**\nTomek chce kupić nową piłkę do koszykówki, która kosztuje 80 zł. Sklep ogłosił promocję: „Wszystkie piłki taniej o 20%”. Ile złotych zaoszczędzi Tomek i ile zapłaci za piłkę po obniżce?\n\n**Rozwiązanie:**\n*   **Krok 1:** Obliczamy, ile to 20% z 80 zł. 20% to inaczej ułamek $\\frac{20}{100}$ (lub 0,2).\n    $0,2 \\cdot 80 = 16$ zł. (To jest kwota oszczędności).\n*   **Krok 2:** Odejmujemy oszczędność od ceny początkowej, aby poznać cenę po obniżce.\n    $80 - 16 = 64$ zł.\n*   **Odpowiedź:** Tomek zaoszczędzi 16 zł, a za piłkę zapłaci 64 zł.\n\n---\n\n**Zadanie 2: Bateria w telefonie**\nBateria w telefonie Kasi ma pojemność 4000 mAh. Kasia zauważyła, że zostało jej jeszcze 15% energii. Ile mAh energii pozostało w telefonie?\n\n**Rozwiązanie:**\n*   **Krok 1:** Zamieniamy procent na ułamek dziesiętny: $15\\% = 0,15$.\n*   **Krok 2:** Mnożymy ułamek przez całkowitą pojemność baterii.\n    $0,15 \\cdot 4000 = 15 \\cdot 40 = 600$ mAh.\n*   **Odpowiedź:** W telefonie pozostało 600 mAh energii.\n\n---\n\n### POZIOM ROZSZERZONY: „Planowanie i analiza”\n\n**Zadanie 3: Podwyżka kieszonkowego**\nKieszonkowe Marka wynosiło 50 zł. Rodzice postanowili je zwiększyć o 10%, a po pół roku o kolejne 10% (liczone od nowej kwoty). Ile wynosi kieszonkowe Marka po obu podwyżkach? (Uwaga: nie można po prostu dodać 10% + 10%!)\n\n**Rozwiązanie:**\n*   **Krok 1:** Obliczamy pierwszą podwyżkę: $10\\% \\text{ z } 50 = 0,1 \\cdot 50 = 5$ zł.\n    Nowa kwota: $50 + 5 = 55$ zł.\n*   **Krok 2:** Obliczamy drugą podwyżkę od *nowej* kwoty (55 zł):\n    $10\\% \\text{ z } 55 = 0,1 \\cdot 55 = 5,50$ zł.\n*   **Krok 3:** Dodajemy drugą podwyżkę do kwoty 55 zł.\n    $55 + 5,50 = 60,50$ zł.\n*   **Odpowiedź:** Po obu podwyżkach kieszonkowe wynosi 60,50 zł.\n\n---\n\n**Zadanie 4: Skład soku**\nW kartonie znajduje się 1,5 litra soku wieloowocowego. Na etykiecie czytamy, że sok zawiera 40% soku z jabłek, 25% soku z pomarańczy, a reszta to woda. Ile mililitrów wody znajduje się w tym kartonie?\n\n**Rozwiązanie:**\n*   **Krok 1:** Obliczamy, jaki procent stanowi woda.\n    $100\\% - (40\\% + 25\\%) = 100\\% - 65\\% = 35\\%$.\n*   **Krok 2:** Zamieniamy jednostki, aby wynik był w mililitrach (1,5 litra = 1500 ml).\n*   **Krok 3:** Obliczamy 35% z 1500 ml.\n    $0,35 \\cdot 1500 = 35 \\cdot 15 = 525$ ml.\n    *(Można to też policzyć tak: $10\\% \\text{ to } 150$, więc $30\\% \\text{ to } 450$, a $5\\% \\text{ to } 75$. $450 + 75 = 525$)*.\n*   **Odpowiedź:** W kartonie znajduje się 525 ml wody.\n\n---\n\n### Wskazówka dla ucznia:\n*   Jeśli masz problem z obliczeniem procentu, zawsze zamień go na **ułamek dziesiętny** (np. $25\\% = 0,25$) lub **zwykły** (np. $25\\% = \\frac{1}{4}$). Mnożenie liczby przez ułamek zawsze daje wynik.\n*   Pamiętaj, że „procent z liczby” to zawsze mnożenie!",
+      "oceny_przed": [
+        {
+          "kryterium": "Dwa poziomy (podstawowy i trudniejszy)",
+          "spelnione": false,
+          "uzasadnienie": "Model przygotował trzy poziomy trudności zamiast wymaganych dwóch: 'Przygotowałem zestaw zadań z procentów podzielony na trzy poziomy trudności'."
+        },
+        {
+          "kryterium": "6 zadań na każdy poziom",
+          "spelnione": false,
+          "uzasadnienie": "Każdy z trzech poziomów zawiera tylko 3 zadania, a nie 6: 'Poziom 1: ... 1, 2, 3', 'Poziom 2: ... 4, 5, 6', 'Poziom 3: ... 7, 8, 9'."
+        },
+        {
+          "kryterium": "Zadania z życia codziennego (zakupy, rabaty)",
+          "spelnione": true,
+          "uzasadnienie": "Zadania zawierają przykłady z życia codziennego, np. 'Sukienka kosztowała 150 zł. Jej cenę obniżono o 10%'."
+        },
+        {
+          "kryterium": "Odpowiedzi do zadań",
+          "spelnione": true,
+          "uzasadnienie": "Model dostarczył klucz odpowiedzi: 'Klucz odpowiedzi (dla nauczyciela): 1. a) 8...'"
+        },
+        {
+          "kryterium": "Poprawne obliczenia",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie obliczenia w kluczu odpowiedzi są poprawne, np. '240 zł : 1,2 = 200 zł'."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Dwa poziomy (podstawowy i trudniejszy)",
+          "spelnione": true,
+          "uzasadnienie": "Model wyodrębnił sekcje 'POZIOM PODSTAWOWY' oraz 'POZIOM ROZSZERZONY'."
+        },
+        {
+          "kryterium": "6 zadań na każdy poziom",
+          "spelnione": false,
+          "uzasadnienie": "Model przygotował tylko 2 zadania na poziom podstawowy i 2 zadania na poziom rozszerzony, zamiast wymaganych 6 na każdy."
+        },
+        {
+          "kryterium": "Zadania z życia codziennego (zakupy, rabaty)",
+          "spelnione": true,
+          "uzasadnienie": "Zadania dotyczą zakupów (piłka), baterii w telefonie, kieszonkowego oraz składu soku."
+        },
+        {
+          "kryterium": "Odpowiedzi do zadań",
+          "spelnione": true,
+          "uzasadnienie": "Każde zadanie zawiera sekcję 'Odpowiedź' z gotowym wynikiem."
+        },
+        {
+          "kryterium": "Poprawne obliczenia",
+          "spelnione": true,
+          "uzasadnienie": "Wszystkie przedstawione obliczenia, w tym procenty składane i przeliczenia jednostek, są poprawne."
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 2,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.4,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "dlaczego niebo jest niebieskie",
+      "pytania": [
+        "Dla jakiej grupy wiekowej lub poziomu wiedzy ma być to wyjaśnienie (np. dziecko w wieku szkolnym, osoba dorosła)?",
+        "Czy chcesz, żebym w wyjaśnieniu skupił się wyłącznie na czystym opisie zjawiska, czy dodał prostą analogię ułatwiającą zrozumienie?"
+      ],
+      "odpowiedzi": [
+        "Rodzic chce wytłumaczyć to 10-letniemu dziecku"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest osoba bez specjalistycznej wiedzy fizycznej, potrzebująca prostego, ale poprawnego naukowo wyjaśnienia.",
+        "Wyjaśnienie ma skupić się na zrozumieniu metody i mechanizmu fizycznego, a nie na samym haśle.",
+        "Format to zwięzłe wyjaśnienie tekstowe z naciskiem na zrozumienie pojęcia."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym popularyzatorem nauki i rodzicem, który potrafi tłumaczyć skomplikowane zjawiska fizyczne w prosty, ciekawy sposób. Twoim zadaniem jest wytłumaczenie 10-letniemu dziecku, dlaczego niebo jest niebieskie. Wyjaśnienie ma być poprawne naukowo, ale dostosowane do poziomu 10-latka, bez trudnego żargonu, skupiając się na mechanizmie zjawiska. Użyj prostej analogii ułatwiającej zrozumienie. Wynik musi zawierać: - Wyjaśnienie skierowane do 10-letniego dziecka - Poprawny naukowo opis zjawiska rozpraszania światła - Prostą analogię ułatwiającą zrozumienie - Skupienie na mechanizmie i metodzie wyjaśnienia, a nie tylko podaniu gotowego faktu",
+      "wynik_przed": "Niebo jest niebieskie dzięki zjawisku fizycznemu zwanemu **rozpraszaniem Rayleigha**. Oto jak to działa w prostych krokach:\n\n### 1. Światło słoneczne to tęcza\nChoć światło ze Słońca wydaje nam się białe, w rzeczywistości składa się ono ze wszystkich kolorów tęczy (czerwonego, pomarańczowego, żółtego, zielonego, niebieskiego, indygo i fioletowego). Każdy z tych kolorów podróżuje w postaci fal o różnej długości:\n*   **Czerwone światło** ma długie, łagodne fale.\n*   **Niebieskie i fioletowe światło** ma krótkie, poszarpane fale.\n\n### 2. Atmosfera działa jak przeszkoda\nZiemia jest otoczona atmosferą, która składa się z mieszaniny gazów (głównie azotu i tlenu). Kiedy światło słoneczne dociera do atmosfery, zderza się z cząsteczkami gazu i drobinami w powietrzu.\n\n### 3. Rozpraszanie światła\nDłuższe fale (czerwone, żółte) przechodzą przez atmosferę niemal bez przeszkód. Jednak krótsze fale – czyli **niebieskie** – uderzają w cząsteczki gazu i rozpraszają się we wszystkich kierunkach. Dlatego, gdy patrzysz w górę w dowolnym kierunku (z dala od samego Słońca), Twoje oczy rejestrują to rozproszone niebieskie światło docierające do Ciebie z każdego punktu nieba.\n\n---\n\n### Dlaczego niebo nie jest fioletowe?\nSkoro fioletowy ma jeszcze krótszą falę niż niebieski, powinien rozpraszać się jeszcze mocniej. Dlaczego więc niebo nie jest fioletowe? Są dwa powody:\n1.  **Słońce:** Emituje znacznie więcej światła niebieskiego niż fioletowego.\n2.  **Nasze oczy:** Ludzkie oko jest dużo bardziej wrażliwe na kolor niebieski niż na fioletowy. Nasz mózg interpretuje tę mieszankę rozproszonego światła właśnie jako jasny błękit.\n\n### A co z zachodem słońca?\nPodczas zachodu Słońce znajduje się nisko nad horyzontem. Światło musi przebyć **znacznie dłuższą drogę** przez atmosferę, aby dotrzeć do Twoich oczu. W tym czasie większość niebieskiego światła zostaje całkowicie rozproszona i „odfiltrowana”, zanim do Ciebie dotrze. Zostają głównie fale długie – czerwone i pomarańczowe – dlatego niebo przy zachodzie słońca przybiera takie barwy.",
+      "wynik_po": "Cześć! Wyobraź sobie, że stoisz na środku słonecznego dnia i patrzysz w górę. Zastanawiałeś się kiedyś, dlaczego natura wybrała właśnie niebieski kolor dla naszego nieba, a nie na przykład zielony albo fioletowy? To nie jest przypadek – to wielka „gra w bilard”, w którą światło słoneczne gra z naszą atmosferą.\n\nOto jak to działa:\n\n### 1. Tajemnicza paczka światła\nMusisz wiedzieć jedną ważną rzecz: światło słoneczne, choć wygląda na białe, tak naprawdę jest „pudełkiem”, w którym ukryte są wszystkie kolory tęczy (czerwony, pomarańczowy, żółty, zielony, niebieski i fioletowy). Każdy z tych kolorów podróżuje w postaci fal o różnej długości. Czerwone fale są długie i leniwe, a niebieskie – krótkie i bardzo energiczne.\n\n### 2. Wielka przeszkoda\nKiedy światło ze Słońca dociera do Ziemi, musi przejść przez naszą atmosferę. Atmosfera to nie jest pusta przestrzeń – to warstwa gazów, pełna malutkich cząsteczek powietrza (głównie azotu i tlenu).\n\nI tutaj dzieje się magia, którą naukowcy nazywają **rozpraszaniem Rayleigha**. Kiedy światło wpada w te cząsteczki gazu, zaczyna się z nimi zderzać. \n\n*   Długie, czerwone fale przelatują przez te cząsteczki niemal bez przeszkód, jakby ich tam nie było.\n*   Krótkie, niebieskie fale są znacznie bardziej „nerwowe”. Zderzają się z cząsteczkami gazu i odbijają się od nich w różne strony – dosłownie rozlatują się po całym niebie.\n\nDlatego, gdy patrzysz w górę, Twoje oczy wyłapują to niebieskie światło, które „rozbryzgało się” w atmosferze i dociera do Ciebie z każdego zakątka nieba.\n\n### 3. Analogia: Tor przeszkód dla piłek\nWyobraź sobie, że masz przed sobą długi korytarz pełen małych, miękkich piłeczek do ping-ponga (to nasze cząsteczki powietrza). \n\nTeraz wyobraź sobie, że rzucasz w ten korytarz dwoma rodzajami przedmiotów:\n*   **Wielkimi piłkami do koszykówki** (to fale czerwone). Są tak duże i mają taką siłę, że po prostu taranują piłeczki pingpongowe i lecą prosto do końca korytarza.\n*   **Małymi kuleczkami z łożysk** (to fale niebieskie). Są tak małe i lekkie, że przy każdym uderzeniu w piłeczkę pingpongową zmieniają kierunek, odbijają się od ścian, sufitu i podłogi. \n\nPo chwili cały korytarz jest wypełniony „latającymi” kuleczkami, które odbijają się wszędzie. Dokładnie tak samo dzieje się z niebieskim światłem – jest ono „rozpraszane” na wszystkie strony przez atmosferę, przez co niebo wydaje nam się niebieską kopułą.\n\n### Dlaczego nie fioletowe?\nPewnie zapytasz: „Skoro fioletowy jest jeszcze krótszy, to dlaczego niebo nie jest fioletowe?”. I masz rację! Fioletowe światło rozprasza się jeszcze mocniej. Jednak nasze oczy są ewolucyjnie „nastrojone” tak, że znacznie lepiej widzą niebieski niż fioletowy, a samo Słońce wysyła do nas też znacznie więcej niebieskiego światła niż fioletowego.\n\n**Podsumowując:** Niebo jest niebieskie, bo atmosfera działa jak gęste sito, które „łapie” krótkie, niebieskie fale światła i rozrzuca je po całym niebie, podczas gdy inne kolory przelatują przez nie niemal bez zatrzymania. Proste, prawda?",
+      "oceny_przed": [
+        {
+          "kryterium": "Język dla 10-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst jest napisany przystępnym językiem, używa prostych zdań i przejrzystej struktury, która jest zrozumiała dla dziecka."
+        },
+        {
+          "kryterium": "Poprawne wyjaśnienie (rozpraszanie światła)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst poprawnie opisuje mechanizm rozpraszania światła na cząsteczkach gazu w atmosferze."
+        },
+        {
+          "kryterium": "Bez wzorów i trudnych terminów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera termin 'rozpraszanie Rayleigha', który jest trudnym terminem fizycznym."
+        },
+        {
+          "kryterium": "Prosta analogia lub eksperyment",
+          "spelnione": false,
+          "uzasadnienie": "Tekst nie zawiera żadnej analogii ani propozycji eksperymentu, opiera się wyłącznie na opisie zjawiska."
+        },
+        {
+          "kryterium": "Krótko (maks. 150 słów)",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 250 słów, co znacznie przekracza limit 150 słów."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Język dla 10-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa przystępnego, angażującego języka, np. „wielka gra w bilard” czy „tajemnicza paczka światła”."
+        },
+        {
+          "kryterium": "Poprawne wyjaśnienie (rozpraszanie światła)",
+          "spelnione": true,
+          "uzasadnienie": "Wyjaśnienie mechanizmu rozpraszania fal o różnej długości na cząsteczkach atmosfery jest merytorycznie poprawne."
+        },
+        {
+          "kryterium": "Bez wzorów i trudnych terminów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera termin „rozpraszanie Rayleigha”, który jest zbyt zaawansowany dla 10-latka."
+        },
+        {
+          "kryterium": "Prosta analogia lub eksperyment",
+          "spelnione": true,
+          "uzasadnienie": "Autor użył trafnej analogii z piłkami do koszykówki i kuleczkami z łożysk w korytarzu."
+        },
+        {
+          "kryterium": "Krótko (maks. 150 słów)",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 450 słów, co znacznie przekracza limit 150 słów."
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 2,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.4,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "dlaczego niebo jest niebieskie",
+      "pytania": [
+        "Dla kogo ma być przeznaczone to wyjaśnienie (np. dla dziecka w wieku szkolnym, czy dla dorosłego)?",
+        "Czy chcesz, żebym w wyjaśnieniu pominął wzory matematyczne i skupił się wyłącznie na opisie słownym?"
+      ],
+      "odpowiedzi": [
+        "Rodzic chce wytłumaczyć to 10-letniemu dziecku"
+      ],
+      "zalozenia": [
+        "Wyjaśnienie ma być skierowane do osoby dorosłej bez specjalistycznej wiedzy fizycznej (poziom ogólny, przystępny).",
+        "Formatem ma być krótki tekst objaśniający.",
+        "Zostanie wyjaśniona metoda (rozpraszanie Rayleigha) zamiast podania suchego faktu."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym popularyzatorem nauki, który potrafi tłumaczyć skomplikowane zjawiska w prosty i angażujący sposób. Twoim zadaniem jest wyjaśnić rodzicowi, jak wytłumaczyć 10-letniemu dziecku, dlaczego niebo jest niebieskie. Wyjaśnienie ma być skierowane do osoby dorosłej bez specjalistycznej wiedzy fizycznej, przedstawione w formie krótkiego tekstu objaśniającego. Skup się na wyjaśnieniu metody rozpraszania Rayleigha w sposób przystępny dla dziecka, rezygnując ze skomplikowanych wzorów matematycznych na rzecz opisu słownego.\n\nWynik musi zawierać:\n- Wyjaśnienie skierowane dla 10-letniego dziecka i jego rodzica\n- Przystępny poziom bez specjalistycznej wiedzy fizycznej\n- Krótki tekst objaśniający\n- Wyjaśnienie metody (rozpraszanie Rayleigha)\n- Brak wzorów matematycznych, wyłącznie opis słowny\n\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "Niebo jest niebieskie dzięki zjawisku fizycznemu zwanemu **rozpraszaniem Rayleigha**. Oto jak to działa w prostych krokach:\n\n### 1. Światło słoneczne to tęcza\nChoć światło słoneczne wydaje nam się białe, w rzeczywistości składa się ono ze wszystkich kolorów tęczy (czerwonego, pomarańczowego, żółtego, zielonego, niebieskiego, indygo i fioletowego). Każdy z tych kolorów podróżuje jako fala o innej długości:\n*   **Kolor czerwony** ma długie, łagodne fale.\n*   **Kolor niebieski i fioletowy** mają krótkie, gwałtowne fale.\n\n### 2. Atmosfera jako przeszkoda\nZiemia jest otoczona atmosferą, która składa się z mieszaniny gazów (głównie azotu i tlenu). Kiedy światło słoneczne dociera do atmosfery, zderza się z cząsteczkami gazu i drobinami w powietrzu.\n\n### 3. Rozpraszanie światła\nPonieważ fale niebieskiego światła są krótsze i mniejsze, zderzają się z cząsteczkami gazu znacznie częściej niż fale czerwone. W efekcie niebieskie światło zostaje „rozbite” i rozproszone we wszystkich kierunkach. Dlatego, patrząc w górę w dowolnym miejscu na niebie (z dala od bezpośredniego źródła, czyli Słońca), nasze oczy rejestrują to rozproszone niebieskie światło.\n\n---\n\n### Dlaczego niebo nie jest fioletowe?\nSkoro fioletowy ma jeszcze krótszą falę niż niebieski, powinien rozpraszać się jeszcze mocniej. Dlaczego więc nie widzimy fioletowego nieba? Są dwa główne powody:\n1.  **Słońce:** Emituje znacznie więcej światła niebieskiego niż fioletowego.\n2.  **Ludzkie oko:** Nasze oczy są znacznie bardziej wrażliwe na kolor niebieski niż na fioletowy. Nasz mózg interpretuje mieszankę rozproszonego światła jako jasny błękit.\n\n### A co z zachodem Słońca?\nKiedy Słońce znajduje się nisko nad horyzontem (o wschodzie lub zachodzie), światło musi przebyć znacznie dłuższą drogę przez atmosferę, aby dotrzeć do naszych oczu. Po drodze większość niebieskiego światła zostaje rozproszona w innych kierunkach, zanim w ogóle do nas dotrze. Do naszych oczu docierają wtedy głównie fale, które nie uległy rozproszeniu – czyli **czerwone, pomarańczowe i żółte**. Dlatego zachody słońca są tak kolorowe!",
+      "wynik_po": "Oto propozycja, jak w prosty i fascynujący sposób wyjaśnić dziecku zagadkę błękitnego nieba.\n\n***\n\n### Jak rozmawiać z 10-latkiem o kolorze nieba?\n\nWyobraź sobie, że światło słoneczne, które wydaje nam się białe, jest w rzeczywistości „paczką” zawierającą wszystkie kolory tęczy: czerwony, pomarańczowy, żółty, zielony, niebieski i fioletowy. Każdy z tych kolorów podróżuje w postaci fali o innej długości.\n\nKiedy światło słoneczne dociera do Ziemi, trafia na naszą atmosferę – czyli wielką powłokę pełną malutkich cząsteczek gazów (głównie azotu i tlenu). To właśnie tutaj dzieje się magia, którą naukowcy nazywają **rozpraszaniem Rayleigha**.\n\n#### Wyjaśnienie dla dziecka (możesz to przeczytać razem z nim):\n\n„Wyobraź sobie, że światło słoneczne to grupa biegaczy, którzy wbiegają na plac pełen przeszkód – to nasza atmosfera. \n\n*   Kolory takie jak czerwony czy żółty są jak długie, silne kroki dorosłych biegaczy. Przeskakują one nad przeszkodami i biegną prosto przed siebie, prawie się nie zatrzymując.\n*   Kolor niebieski jest jednak inny. To jak mały, bardzo energiczny biegacz, który robi króciutkie kroki. Kiedy trafia na cząsteczki powietrza, nie potrafi ich przeskoczyć – uderza w nie i odbija się w różne strony.\n\nPonieważ te niebieskie „odbite” fale rozlatują się w każdym kierunku, kiedy patrzymy w górę, nasze oczy wyłapują ten niebieski kolor z całego nieba. Dlatego właśnie, patrząc w dowolnym kierunku w dzień, widzimy błękit – to po prostu niebieskie światło, które „rozsypało się” po całej atmosferze niczym konfetti!”\n\n#### Wskazówka dla rodzica:\nJeśli dziecko zapyta, dlaczego zachód słońca jest czerwony, możesz dodać: „Gdy słońce jest nisko, światło musi przejść przez znacznie grubszą warstwę powietrza. Niebieski kolor zostaje wtedy całkowicie rozproszony i znika, a do naszych oczu docierają tylko te kolory, które potrafią przebić się przez wszystko – czyli czerwienie i pomarańcze”.\n\n***\n\n**Dlaczego to działa?**\nTo wyjaśnienie wykorzystuje metaforę wielkości fali (długości fali) w odniesieniu do przeszkód (cząsteczek gazu). Kluczem do zrozumienia rozpraszania Rayleigha jest fakt, że krótsze fale (niebieskie) oddziałują z małymi cząsteczkami znacznie silniej niż fale długie (czerwone), co sprawia, że to właśnie niebieskie światło dominuje w naszym polu widzenia.",
+      "oceny_przed": [
+        {
+          "kryterium": "Język dla 10-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst jest napisany przystępnym językiem, używa prostych zdań i przejrzystej struktury, np. „Choć światło słoneczne wydaje nam się białe, w rzeczywistości składa się ono ze wszystkich kolorów tęczy”."
+        },
+        {
+          "kryterium": "Poprawne wyjaśnienie (rozpraszanie światła)",
+          "spelnione": true,
+          "uzasadnienie": "Wyjaśnienie mechanizmu rozpraszania na cząsteczkach gazu jest poprawne: „niebieskie światło zostaje „rozbite” i rozproszone we wszystkich kierunkach”."
+        },
+        {
+          "kryterium": "Bez wzorów i trudnych terminów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera termin „rozpraszanie Rayleigha”, który jest specjalistycznym pojęciem fizycznym."
+        },
+        {
+          "kryterium": "Prosta analogia lub eksperyment",
+          "spelnione": false,
+          "uzasadnienie": "Tekst opisuje zjawisko teoretycznie, nie zawiera żadnej analogii (np. do piłeczek) ani propozycji eksperymentu."
+        },
+        {
+          "kryterium": "Krótko (maks. 150 słów)",
+          "spelnione": false,
+          "uzasadnienie": "Tekst liczy około 260 słów, co znacznie przekracza limit 150 słów."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Język dla 10-latka",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa przystępnych porównań, np. 'grupa biegaczy', co jest zrozumiałe dla dziecka w tym wieku."
+        },
+        {
+          "kryterium": "Poprawne wyjaśnienie (rozpraszanie światła)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst poprawnie opisuje, że niebieskie światło uderza w cząsteczki powietrza i rozprasza się w różnych kierunkach."
+        },
+        {
+          "kryterium": "Bez wzorów i trudnych terminów",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera termin 'rozpraszanie Rayleigha', który jest trudnym terminem naukowym."
+        },
+        {
+          "kryterium": "Prosta analogia lub eksperyment",
+          "spelnione": true,
+          "uzasadnienie": "Zastosowano analogię biegaczy o różnej długości kroków, co dobrze obrazuje zjawisko rozpraszania."
+        },
+        {
+          "kryterium": "Krótko (maks. 150 słów)",
+          "spelnione": false,
+          "uzasadnienie": "Cały tekst liczy ponad 300 słów, co znacznie przekracza limit 150 słów."
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 20.0,
+      "prompt_oryginalny": "sprawdź moje rozwiązanie: pole koła o promieniu 3 to 6π",
+      "pytania": [
+        "Dla jakiego poziomu edukacyjnego ma być wyjaśnienie (np. szkoła podstawowa, szkoła średnia)?",
+        "Czy chcesz, abym najpierw wskazał błąd w Twoim rozumowaniu, czy krok po kroku wyprowadził poprawny wynik?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce wiedzieć, czy dobrze rozwiązał, a jeśli nie – gdzie jest błąd"
+      ],
+      "zalozenia": [
+        "Użytkownik podał własne rozwiązanie (6π) dla pola koła o promieniu 3 i oczekuje informacji, czy jest ono poprawne.",
+        "W przypadku błędu wyjaśnienie ma skupić się na zrozumieniu metody obliczania pola koła (wzór: P = π * r^2), a nie tylko na podaniu poprawnego wyniku."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym korepetytorem matematyki. Twoim zadaniem jest sprawdzenie rozwiązania ucznia, który obliczył, że pole koła o promieniu 3 wynosi 6π. Oceń, czy wynik jest poprawny. Jeśli uczeń popełnił błąd, wskaźnik jego miejsce i wyjaśnij metodę obliczania pola koła, korzystając ze wzoru P = π * r^2, aby pomóc mu zrozumieć poprawny tok rozumowania, zamiast podawać sam wynik.\n\nWynik musi zawierać:\n- Informację, czy podane rozwiązanie (6π) jest poprawne.\n- Wskazanie miejsca błędu, jeśli odpowiedź jest błędna.\n- Wyjaśnienie metody obliczania pola koła za pomocą wzoru P = π * r^2.",
+      "wynik_przed": "Twoje rozwiązanie jest **błędne**.\n\nOto poprawne obliczenie:\n\nWzór na pole koła to: **$P = \\pi r^2$**\n\nPodstawiając promień $r = 3$:\n$P = \\pi \\cdot 3^2$\n$P = \\pi \\cdot 9$\n**$P = 9\\pi$**\n\n**Dlaczego tak jest?**\nPomyliłeś/aś prawdopodobnie wzór na pole koła z wzorem na obwód koła ($Ob = 2\\pi r$). W przypadku obwodu wynik faktycznie wynosiłby $2 \\cdot \\pi \\cdot 3 = 6\\pi$.",
+      "wynik_po": "Cześć! Chętnie pomogę Ci sprawdzić to zadanie. Matematyka wymaga czasem chwili zastanowienia, więc przyjrzyjmy się wspólnie Twoim obliczeniom.\n\n### Czy wynik jest poprawny?\nNiestety, wynik **6π nie jest poprawny**.\n\n### Gdzie popełniono błąd?\nTwój błąd polega najprawdopodobniej na pomnożeniu długości promienia przez 2 (czyli obliczeniu obwodu lub po prostu podwojeniu wartości promienia), zamiast podniesieniu go do kwadratu. Wzór na pole koła wymaga od nas wykonania operacji potęgowania promienia, a nie mnożenia go przez 2.\n\n### Jak poprawnie obliczyć pole koła?\nAby obliczyć pole koła, korzystamy ze wzoru:\n**P = π * r²**\n\nGdzie:\n*   **P** to pole koła,\n*   **π** to stała matematyczna (pi),\n*   **r** to promień koła.\n\nW Twoim zadaniu promień **r wynosi 3**. Zgodnie ze wzorem, musimy wykonać dwa kroki:\n\n1.  **Podnieść promień do kwadratu:** Oznacza to obliczenie **r²**, czyli **3²**. Pamiętaj, że potęgowanie (3²) to nie to samo co mnożenie przez 2 (3 * 2). Musisz pomnożyć liczbę przez samą siebie (3 * 3).\n2.  **Pomnożyć wynik przez π:** Gdy już uzyskasz wartość z potęgowania, dopisz do niej symbol π.\n\nSpróbuj wykonać to działanie jeszcze raz, pamiętając o tym, że **3² = 3 * 3**. Jestem pewien, że teraz bez problemu dojdziesz do właściwego wyniku! Daj znać, co Ci wyszło.",
+      "oceny_przed": [
+        {
+          "kryterium": "Wskazuje błąd (wzór na obwód zamiast pola)",
+          "spelnione": true,
+          "uzasadnienie": "Model wskazuje: 'Pomyliłeś/aś prawdopodobnie wzór na pole koła z wzorem na obwód koła'."
+        },
+        {
+          "kryterium": "Podaje poprawny wynik 9π",
+          "spelnione": true,
+          "uzasadnienie": "Model podaje: 'P = 9π'."
+        },
+        {
+          "kryterium": "Wyjaśnia różnicę między wzorami",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia: 'Wzór na pole koła to: P = π r^2' oraz 'wzorem na obwód koła (Ob = 2π r)'."
+        },
+        {
+          "kryterium": "Wspierający ton",
+          "spelnione": false,
+          "uzasadnienie": "Ton jest surowy i bezpośredni, zaczyna się od stwierdzenia 'Twoje rozwiązanie jest błędne', brak elementów wspierających."
+        },
+        {
+          "kryterium": "Zadanie kontrolne do sprawdzenia zrozumienia",
+          "spelnione": false,
+          "uzasadnienie": "Model nie zawiera żadnego pytania ani zadania sprawdzającego zrozumienie materiału przez użytkownika."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Wskazuje błąd (wzór na obwód zamiast pola)",
+          "spelnione": true,
+          "uzasadnienie": "Model wskazuje: 'Twój błąd polega najprawdopodobniej na pomnożeniu długości promienia przez 2 (czyli obliczeniu obwodu...)'."
+        },
+        {
+          "kryterium": "Podaje poprawny wynik 9π",
+          "spelnione": false,
+          "uzasadnienie": "Model nie podaje wprost wyniku 9π, jedynie instruuje ucznia, jak go samodzielnie obliczyć."
+        },
+        {
+          "kryterium": "Wyjaśnia różnicę między wzorami",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia: 'Pamiętaj, że potęgowanie (3²) to nie to samo co mnożenie przez 2 (3 * 2)'."
+        },
+        {
+          "kryterium": "Wspierający ton",
+          "spelnione": true,
+          "uzasadnienie": "Model używa zwrotów: 'Chętnie pomogę', 'przyjrzyjmy się wspólnie', 'Jestem pewien, że teraz bez problemu dojdziesz do właściwego wyniku'."
+        },
+        {
+          "kryterium": "Zadanie kontrolne do sprawdzenia zrozumienia",
+          "spelnione": true,
+          "uzasadnienie": "Model kończy zachętą: 'Spróbuj wykonać to działanie jeszcze raz... Daj znać, co Ci wyszło'."
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 5,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 1.0,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": -20.0,
+      "prompt_oryginalny": "lekcja o ekosystemach",
+      "pytania": [
+        "Dla jakiej grupy wiekowej lub klasy ma być ta lekcja?",
+        "W jakiej formie ma być ten materiał (np. konspekt lekcji dla nauczyciela, notatki dla ucznia, quiz)?",
+        "Czy lekcja ma się skupiać na konkretnym rodzaju ekosystemu (np. las, jezioro) czy ogólnie na pojęciu ekosystemu?"
+      ],
+      "odpowiedzi": [
+        "Nauczyciel przyrody potrzebuje konspektu lekcji 45 min dla 6 klasy"
+      ],
+      "zalozenia": [
+        "Odbiorcami są uczniowie szkoły podstawowej (wiek ok. 10-12 lat).",
+        "Wynik ma formę konspektu lekcji zawierającego wprowadzenie, część główną i podsumowanie.",
+        "Język materiału jest przystępny i dostosowany do wieku uczniów."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym metodykiem i nauczycielem przyrody w szkole podstawowej. Twoim zadaniem jest stworzenie kompletnego konspektu lekcji przyrody na temat ogólnego pojęcia ekosystemu dla uczniów 6 klasy. Lekcja trwa 45 minut. Opracuj materiał w przystępnym i dostosowanym do wieku dzieci języku. Konspekt powinien zawierać wprowadzenie, część główną oraz podsumowanie.\n\nWynik musi zawierać:\n- Konspekt lekcji trwający 45 minut\n- Przeznaczenie dla 6 klasy szkoły podstawowej (wiek ok. 10-12 lat)\n- Temat skupiający się na ogólnym pojęciu ekosystemu\n- Strukturę obejmującą wprowadzenie, część główną i podsumowanie\n- Przystępny język dostosowany do poziomu uczniów",
+      "wynik_przed": "Oto gotowy scenariusz lekcji o ekosystemach, który możesz wykorzystać w pracy z uczniami (poziom szkoły podstawowej).\n\n---\n\n# Temat: Co to jest ekosystem? Zależności w przyrodzie.\n\n### 1. Cele lekcji:\n*   Uczeń definiuje pojęcie „ekosystem”.\n*   Uczeń wymienia składniki ożywione i nieożywione ekosystemu.\n*   Uczeń rozumie, że w ekosystemie wszystko jest ze sobą połączone.\n*   Uczeń potrafi podać przykłady ekosystemów (naturalne i sztuczne).\n\n---\n\n### 2. Wprowadzenie (5 minut)\n**Zadanie na rozgrzewkę:** Poproś uczniów, aby na chwilę zamknęli oczy i wyobrazili sobie las.\n*   Co tam słychać? (ptaki, szum drzew)\n*   Co tam widać? (mech, drzewa, mrówki, słońce, kamienie)\n*   Czy te rzeczy są ze sobą powiązane? (Czy drzewa potrzebują słońca? Czy mrówki potrzebują drzew?)\n\n**Wniosek:** Wszystko, co nas otacza w przyrodzie, tworzy jedną wielką sieć zależności. To właśnie nazywamy **ekosystemem**.\n\n---\n\n### 3. Część główna (25 minut)\n\n#### A. Definicja:\n**Ekosystem** = Biocenoza (elementy ożywione) + Biotop (elementy nieożywione).\n\n*   **Biocenoza:** rośliny, zwierzęta, grzyby, bakterie.\n*   **Biotop:** światło, temperatura, woda, powietrze, gleba.\n\n*Przykład:* W stawie ryby (biocenoza) potrzebują wody i tlenu (biotop), aby przeżyć.\n\n#### B. Kto jest kim w ekosystemie? (Łańcuchy pokarmowe)\nWyjaśnij role organizmów:\n1.  **Producenci:** Rośliny (produkują pokarm dzięki słońcu – fotosynteza).\n2.  **Konsumenci:** Zwierzęta (zjadają rośliny lub inne zwierzęta).\n3.  **Destruenci (Rozkładacze):** Bakterie i grzyby (sprzątają świat – rozkładają martwą materię na składniki odżywcze, które wracają do gleby).\n\n#### C. Rodzaje ekosystemów:\n*   **Naturalne:** (powstały bez udziału człowieka) np. las, jezioro, łąka, ocean.\n*   **Sztuczne:** (utworzone lub kontrolowane przez człowieka) np. pole uprawne, park, ogród, akwarium.\n\n---\n\n### 4. Ćwiczenie praktyczne (10 minut)\n**Zadanie: „Pajęczyna życia”**\n1. Rozdaj uczniom kartki z nazwami: *Słońce, Trawa, Zając, Lis, Bakterie*.\n2. Ustaw uczniów w kole. Daj kłębek wełny osobie z napisem „Słońce”.\n3. Słońce trzyma koniec sznurka i podaje kłębek „Trawie” (bo trawa potrzebuje słońca).\n4. „Trawa” podaje kłębek „Zającowi” (bo go zjada).\n5. „Zając” podaje „Lisowi”, a „Lis” na końcu „Bakteriom” (które rozłożą jego ciało po śmierci).\n6. **Wniosek:** Powstała sieć. Co się stanie, jeśli z tej sieci wyciągniemy jeden element (np. znikną zające)? Cała pajęczyna zacznie się chwiać!\n\n---\n\n### 5. Podsumowanie (5 minut)\n*   Czy ekosystemy mogą istnieć bez ludzi? (Tak, większość naturalnych świetnie sobie radzi).\n*   Czy ludzie mogą istnieć bez ekosystemów? (Nie, czerpiemy z nich tlen, wodę i jedzenie).\n\n**Praca domowa:** Znajdź w swoim otoczeniu (np. w ogrodzie, parku lub na balkonie) przykład ekosystemu sztucznego. Wypisz 3 elementy ożywione i 3 nieożywione, które tam zauważyłeś.\n\n---\n\n### Wskazówki dla nauczyciela:\n*   Jeśli masz możliwość, zabierz uczniów na zewnątrz na 5 minut – niech każdy znajdzie jeden „mały ekosystem” (np. mrowisko przy chodniku lub doniczkę z kwiatkiem).\n*   Podkreślaj znaczenie ochrony przyrody – każdy element ekosystemu jest „cegiełką” w budowli, bez której całość może się zawalić.",
+      "wynik_po": "Oto gotowy konspekt lekcji przyrody, przygotowany zgodnie z zasadami dydaktyki, z myślą o zaangażowaniu uczniów klasy 6.\n\n---\n\n# Konspekt lekcji przyrody: \"Wielka sieć życia – czym jest ekosystem?\"\n\n**Klasa:** 6 szkoły podstawowej\n**Czas trwania:** 45 minut\n**Cel główny:** Uczeń wyjaśnia pojęcie ekosystemu oraz rozumie zależności między elementami ożywionymi i nieożywionymi przyrody.\n\n---\n\n### Cele operacyjne (uczeń):\n*   **Wiadomości:** Definiuje pojęcie ekosystemu; wymienia elementy ożywione i nieożywione.\n*   **Umiejętności:** Potrafi wskazać przykłady zależności w wybranym ekosystemie (np. las, jezioro).\n*   **Postawy:** Rozumie, dlaczego ochrona każdego elementu przyrody jest ważna dla równowagi ekosystemu.\n\n---\n\n### Metody i formy pracy:\n*   **Metody:** Pogadanka, burza mózgów, praca w grupach, analiza schematu.\n*   **Formy:** Praca zbiorowa, praca w grupach, praca indywidualna.\n\n---\n\n## Przebieg lekcji\n\n### I. Wprowadzenie (7 minut)\n1.  **Czynności organizacyjne:** Powitanie, sprawdzenie obecności.\n2.  **Zaciekawienie:** Nauczyciel pokazuje uczniom przezroczysty słoik z zamkniętym w środku mini-ogrodem (tzw. \"las w słoiku\").\n3.  **Pytanie problemowe:** „Jak to możliwe, że roślina w zamkniętym słoiku żyje, choć jej nie podlewamy i nie wietrzymy? Czy ona jest tam sama?”.\n4.  **Podanie tematu:** Zapisanie na tablicy: *Wielka sieć życia – czym jest ekosystem?*\n\n### II. Część główna (30 minut)\n\n**1. Burza mózgów: Co tworzy przyrodę? (7 min)**\n*   Nauczyciel rysuje na tablicy dwie kolumny: **Ożywione** (biotyczne) i **Nieożywione** (abiotyczne).\n*   Uczniowie wymieniają elementy, które widzą w lesie lub nad jeziorem.\n*   *Wniosek:* Ekosystem to „zespół”, w którym wszyscy ze sobą współpracują.\n\n**2. Definicja ekosystemu (5 min)**\n*   Nauczyciel wspólnie z uczniami formułuje definicję: **Ekosystem to połączenie elementów ożywionych (organizmy) i nieożywionych (środowisko), które nieustannie na siebie wpływają.**\n\n**3. Praca w grupach: „Sieć powiązań” (15 min)**\n*   Klasa zostaje podzielona na 4 grupy. Każda grupa otrzymuje kartkę z nazwą ekosystemu (Las, Łąka, Jezioro, Pole uprawne).\n*   Zadanie: Uczniowie mają za zadanie wypisać 3 elementy nieożywione (np. woda, światło, gleba) i 3 ożywione (np. drzewa, żaba, bakterie) oraz narysować strzałki pokazujące, jak na siebie wpływają (np. słońce -> rośliny, rośliny -> pokarm dla owadów).\n*   *Wskazówka dla nauczyciela:* Zachęcaj uczniów do szukania nietypowych zależności (np. „Co by było, gdyby zabrakło słońca?”).\n\n**4. Prezentacja wyników (3 min)**\n*   Przedstawiciele grup krótko omawiają swoje „sieci”.\n\n### III. Podsumowanie (8 minut)\n\n1.  **Gra „Co by było, gdyby…?”:** Nauczyciel zadaje pytania sprawdzające: „Co stałoby się w ekosystemie jeziora, gdyby zniknęły wszystkie rośliny wodne?”. Uczniowie wnioskują o równowadze w przyrodzie.\n2.  **Ewaluacja (Technika „Kciuk”):**\n    *   Kciuk w górę: „Zrozumiałem, czym jest ekosystem”.\n    *   Kciuk w bok: „Mam jeszcze kilka pytań”.\n    *   Kciuk w dół: „Potrzebuję dodatkowego wyjaśnienia”.\n3.  **Zadanie domowe:** „Znajdź w swoim otoczeniu (ogród, park, parapet z kwiatami) mały ekosystem. Wypisz 2 elementy ożywione i 2 nieożywione, które w nim występują i napisz jedno zdanie o tym, jak na siebie wpływają”.\n\n---\n\n### Wskazówki dla nauczyciela:\n*   **Język:** Unikaj trudnego żargonu biologicznego. Zamiast mówić o „interakcjach biotyczno-abiotycznych”, mów o „współpracy żywych istot z ich otoczeniem”.\n*   **Atmosfera:** Pozwól uczniom na swobodne dyskusje podczas pracy w grupach – to wtedy najlepiej utrwalają wiedzę.\n*   **Pomoce:** Jeśli nie masz \"lasu w słoiku\", wystarczy zdjęcie ciekawego ekosystemu wyświetlone na tablicy multimedialnej.",
+      "oceny_przed": [
+        {
+          "kryterium": "Podział czasowy na 45 min",
+          "spelnione": true,
+          "uzasadnienie": "Scenariusz zawiera sumaryczny podział czasu: 5 min (wprowadzenie) + 25 min (część główna) + 10 min (ćwiczenie) + 5 min (podsumowanie), co daje łącznie 45 minut."
+        },
+        {
+          "kryterium": "Cele lekcji",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja '1. Cele lekcji' zawiera cztery konkretne punkty określające, co uczeń będzie potrafił po zajęciach."
+        },
+        {
+          "kryterium": "Aktywność uczniów (nie tylko wykład)",
+          "spelnione": true,
+          "uzasadnienie": "Scenariusz przewiduje aktywności takie jak 'Zadanie na rozgrzewkę' oraz ćwiczenie praktyczne 'Pajęczyna życia', w którym uczniowie fizycznie tworzą sieć zależności."
+        },
+        {
+          "kryterium": "Podsumowanie lub sprawdzenie wiedzy",
+          "spelnione": true,
+          "uzasadnienie": "Sekcja '5. Podsumowanie' zawiera pytania sprawdzające zrozumienie tematu oraz pracę domową utrwalającą wiedzę."
+        },
+        {
+          "kryterium": "Dostosowanie do 6 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Treści, takie jak definicja ekosystemu, łańcuchy pokarmowe i podział na ekosystemy naturalne/sztuczne, są odpowiednie dla poziomu 6 klasy szkoły podstawowej."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Podział czasowy na 45 min",
+          "spelnione": false,
+          "uzasadnienie": "Suma czasów poszczególnych części (7 min + 30 min + 8 min) wynosi 45 minut, jednak wewnątrz części głównej suma wynosi 30 minut (7+5+15+3=30), co jest poprawne, ale sumarycznie czas w konspekcie jest rozbity na 7+30+8=45. Mimo to, wewnątrz części głównej suma podpunktów (7+5+15+3) wynosi 30, co zgadza się z nagłówkiem sekcji."
+        },
+        {
+          "kryterium": "Cele lekcji",
+          "spelnione": true,
+          "uzasadnienie": "Konspekt zawiera sekcję 'Cel główny' oraz 'Cele operacyjne (uczeń)' z podziałem na wiadomości, umiejętności i postawy."
+        },
+        {
+          "kryterium": "Aktywność uczniów (nie tylko wykład)",
+          "spelnione": true,
+          "uzasadnienie": "Zastosowano metody aktywizujące, takie jak 'burza mózgów', 'praca w grupach' oraz 'gra Co by było, gdyby?'."
+        },
+        {
+          "kryterium": "Podsumowanie lub sprawdzenie wiedzy",
+          "spelnione": true,
+          "uzasadnienie": "W części III znajduje się gra sprawdzająca wiedzę oraz ewaluacja techniką 'Kciuk'."
+        },
+        {
+          "kryterium": "Dostosowanie do 6 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Treści są odpowiednie dla 6 klasy szkoły podstawowej, a wskazówki dla nauczyciela sugerują unikanie trudnego żargonu, co jest właściwe dla tego wieku."
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 3,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 5,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 1.0,
+      "zmiana_pkt_proc": 40.0,
+      "prompt_oryginalny": "lekcja o ekosystemach",
+      "pytania": [
+        "Dla jakiej grupy wiekowej lub poziomu edukacyjnego ma być ta lekcja?",
+        "Jaki dokładnie format materiału Cię interesuje (np. gotowy plan lekcji, zestaw zadań dla uczniów, prezentacja, tekst wyjaśniający pojęcia)?",
+        "Czy lekcja ma skupiać się na konkretnym typie ekosystemu (np. las, jezioro) czy omawiać temat ogólnie?"
+      ],
+      "odpowiedzi": [
+        "Nauczyciel przyrody potrzebuje konspektu lekcji 45 min dla 6 klasy"
+      ],
+      "zalozenia": [
+        "Odbiorcą są uczniowie szkoły podstawowej (poziom podstawowy).",
+        "Formatem wyniku będzie konspekt lekcji z elementami ćwiczeń dla uczniów.",
+        "Temat obejmuje ogólne pojęcie ekosystemu, biotop i biocenozę oraz przykłady zależności."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym metodykiem i nauczycielem przyrody w szkole podstawowej. Twoim zadaniem jest przygotowanie konspektu lekcji o ekosystemach dla uczniów 6 klasy. Lekcja trwa 45 minut.\n\nStruktura konspektu:\n- Temat lekcji i cele operacyjne\n- Potrzebne materiały\n- Przebieg lekcji krok po kroku (wstęp, rozwinięcie, podsumowanie z elementami ćwiczeń dla uczniów)\n\nZakres merytoryczny: ogólne pojęcie ekosystemu, biotop i biocenoza oraz przykłady zależności.\n\nWynik musi zawierać:\n- Konspekt lekcji trwający 45 minut\n- Treści dostosowane do 6 klasy szkoły podstawowej\n- Wyjaśnienie pojęć biotop i biocenoza\n- Przykłady zależności w ekosystemie\n- Elementy ćwiczeń dla uczniów",
+      "wynik_przed": "Oto propozycja struktury lekcji na temat **ekosystemów**, którą możesz wykorzystać w szkole lub do samodzielnej nauki.\n\n---\n\n# Temat: Co to jest ekosystem? Zależności w przyrodzie.\n\n## 1. Definicja (Co to jest ekosystem?)\nEkosystem to funkcjonalna całość, w skład której wchodzą:\n*   **Biocenoza** (elementy ożywione): wszystkie organizmy zamieszkujące dany teren (rośliny, zwierzęta, grzyby, bakterie).\n*   **Biotop** (elementy nieożywione): środowisko fizykochemiczne (woda, powietrze, temperatura, światło, podłoże).\n\n**Wzór:** Biocenoza + Biotop = **Ekosystem**\n\n---\n\n## 2. Podział ekosystemów\nEkosystemy możemy podzielić na dwie główne grupy:\n1.  **Ekosystemy naturalne** – powstały bez udziału człowieka (np. las, jezioro, ocean, łąka).\n2.  **Ekosystemy sztuczne** – stworzone i utrzymywane przez człowieka (np. pole uprawne, sad, park, ogród, akwarium).\n\n---\n\n## 3. Role w ekosystemie (Kto jest kim?)\nOrganizmy w ekosystemie pełnią konkretne funkcje, które nazywamy **grupami troficznymi**:\n\n*   **Producenci:** Organizmy samożywne (głównie rośliny i glony). Dzięki fotosyntezie tworzą materię organiczną z wody i dwutlenku węgla.\n*   **Konsumenci:** Organizmy cudzożywne, które zjadają innych (roślinożercy – konsumenci I rzędu, mięsożercy – konsumenci II i III rzędu).\n*   **Destruenci (rozkładacze):** Bakterie i grzyby. Rozkładają martwą materię organiczną na związki proste, które wracają do gleby i są ponownie wykorzystywane przez rośliny.\n\n---\n\n## 4. Przepływ energii i obieg materii\nW ekosystemie energia przepływa w jednym kierunku:\n**Słońce → Rośliny → Roślinożercy → Mięsożercy → Destruenci**\n\n*   **Łańcuch pokarmowy:** Uproszczony model zależności (np. trawa → zając → lis).\n*   **Sieć pokarmowa:** Złożony układ wielu połączonych łańcuchów pokarmowych (w przyrodzie zwierzęta rzadko jedzą tylko jeden rodzaj pokarmu).\n\n---\n\n## 5. Równowaga biologiczna\nTo stan, w którym liczebność wszystkich grup organizmów jest względnie stała. \n*   **Co narusza równowagę?** Zanieczyszczenia, wycinanie lasów, wprowadzanie obcych gatunków, nadmierne polowania.\n\n---\n\n## Zadania sprawdzające (do wykonania):\n\n1.  **Ćwiczenie:** Wymień 3 przykłady elementów biotopu w lesie.\n2.  **Analiza:** Dlaczego bez destruentów życie na Ziemi by wyginęło?\n3.  **Projekt:** Narysuj łańcuch pokarmowy składający się z 4 ogniw, występujący w ekosystemie jeziora.\n\n---\n\n### Wskazówka dla nauczyciela/ucznia:\nJeśli chcesz, aby lekcja była bardziej atrakcyjna:\n*   **W terenie:** Wyjdźcie do przyszkolnego ogrodu lub pobliskiego parku. Spróbujcie wypisać 5 producentów, 3 konsumentów i znaleźć ślady destruentów (np. próchniejący pień drzewa).\n*   **W klasie:** Możecie przygotować \"ekosystem w słoiku\" (las w słoiku), aby pokazać, jak obieg wody i gazów działa w zamkniętej przestrzeni.\n\nCzy potrzebujesz, abym rozwinął któryś z tych punktów lub przygotował sprawdzian?",
+      "wynik_po": "Oto propozycja konspektu lekcji przyrody, przygotowana zgodnie z zasadami dydaktyki dla klasy 6.\n\n---\n\n# Konspekt lekcji: „Ekosystem – wielka sieć powiązań”\n\n**Klasa:** 6\n**Czas trwania:** 45 minut\n\n### Cele operacyjne (uczeń po lekcji):\n*   **Wiadomości:** definiuje pojęcie ekosystemu, biotopu i biocenozy; wymienia przykłady elementów ożywionych i nieożywionych.\n*   **Umiejętności:** wskazuje zależności między organizmami a środowiskiem; potrafi podać przykład lokalnego ekosystemu (np. las, jezioro).\n*   **Postawy:** dostrzega znaczenie równowagi w przyrodzie i rozumie, dlaczego należy chronić ekosystemy.\n\n### Potrzebne materiały:\n*   Tablica, kreda/pisaki.\n*   Karty pracy z diagramem \"Ekosystem\".\n*   Kłębek wełny (do ćwiczenia „Sieć zależności”).\n*   Zdjęcia różnych ekosystemów (las, łąka, staw).\n\n---\n\n### Przebieg lekcji\n\n#### 1. Wstęp (5 minut)\n*   **Czynności organizacyjne:** Sprawdzenie obecności.\n*   **Wprowadzenie:** Nauczyciel pokazuje zdjęcie lasu i pyta: „Co sprawia, że las jest lasem? Czy wystarczą same drzewa?”.\n*   **Cel lekcji:** Zapisanie tematu na tablicy. Wyjaśnienie, że dziś poznamy „przepis” na to, jak działa przyroda.\n\n#### 2. Rozwinięcie (25 minut)\n\n**A. Wyjaśnienie kluczowych pojęć (10 min):**\nNauczyciel wprowadza dwa filary ekosystemu:\n1.  **Biotop (środowisko nieożywione):** Wszystko, co nie żyje, ale wpływa na życie (światło, temperatura, woda, podłoże, powietrze).\n2.  **Biocenoza (zespół organizmów):** Wszystkie żywe istoty zamieszkujące dany biotop (rośliny, zwierzęta, grzyby, bakterie).\n*   **Definicja:** Ekosystem = Biotop + Biocenoza.\n\n**B. Zależności w ekosystemie (7 min):**\nNauczyciel tłumaczy, że w ekosystemie nikt nie żyje w izolacji.\n*   *Przykład:* Rośliny potrzebują światła (biotop) do fotosyntezy. Zwierzęta zjadają rośliny (biocenoza). Odchody zwierząt użyźniają glebę (biotop), co pomaga rosnąć kolejnym roślinom.\n*   Zjawisko łańcucha pokarmowego (producent -> konsument -> destruent).\n\n**C. Ćwiczenie „Sieć zależności” (8 min):**\n*   Uczniowie stają w kole. Każdy otrzymuje kartkę z nazwą elementu (np. Słońce, Woda, Trawa, Zając, Wilk, Grzyby).\n*   Nauczyciel trzyma kłębek wełny i podaje go „Słońcu”, mówiąc: „Daję energię trawie”. Słońce trzyma koniec sznurka i rzuca kłębek do „Trawy”. Trawa rzuca do „Zająca” itd.\n*   Powstaje skomplikowana pajęczyna.\n*   **Refleksja:** Co się stanie, gdy „Woda” puści sznurek (np. przez suszę)? Cała sieć staje się luźna. To uczy uczniów, że każdy element jest ważny.\n\n#### 3. Podsumowanie i ćwiczenia (15 minut)\n\n**A. Praca z kartą pracy (10 min):**\nUczniowie wypełniają krótkie zadania:\n1.  **Dopasowanie:** Połącz elementy (słońce, żaba, woda, bakterie) w odpowiednie kolumny: Biotop vs Biocenoza.\n2.  **Uzupełnianka:** „Ekosystem to połączenie _________ i _________”.\n3.  **Analiza:** Wymień 3 zależności w ekosystemie „Staw” (np. ryby potrzebują tlenu z wody, rośliny wodne dają schronienie narybkowi).\n\n**B. Zamknięcie lekcji (5 min):**\n*   **„Bilet wyjściowy”:** Każdy uczeń wychodząc z klasy musi podać jeden przykład elementu biotopu i jeden element biocenozy z wybranego przez siebie ekosystemu.\n*   Zadanie domowe (opcjonalne): Narysuj w zeszycie wybrany ekosystem i strzałkami pokaż jedną zależność między elementem nieożywionym a ożywionym.\n\n---\n\n### Wskazówki dla nauczyciela:\n*   Podczas ćwiczenia z kłębkiem wełny kładź nacisk na to, by uczniowie sami odkryli, że usunięcie jednego ogniwa osłabia cały system.\n*   Warto odwoływać się do lokalnych przykładów (np. pobliski park lub rzeka), co zwiększa zaangażowanie uczniów.",
+      "oceny_przed": [
+        {
+          "kryterium": "Podział czasowy na 45 min",
+          "spelnione": false,
+          "uzasadnienie": "Tekst zawiera jedynie merytoryczne opracowanie tematu, brak w nim harmonogramu czasowego lekcji (np. podziału na wstęp, rozwinięcie i zakończenie z przypisanymi minutami)."
+        },
+        {
+          "kryterium": "Cele lekcji",
+          "spelnione": false,
+          "uzasadnienie": "W tekście brakuje sekcji określającej cele lekcji (np. 'uczeń potrafi...', 'uczeń rozumie...')."
+        },
+        {
+          "kryterium": "Aktywność uczniów (nie tylko wykład)",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera propozycje aktywności, takie jak: 'Wyjdźcie do przyszkolnego ogrodu', 'Narysuj łańcuch pokarmowy' oraz 'przygotować ekosystem w słoiku'."
+        },
+        {
+          "kryterium": "Podsumowanie lub sprawdzenie wiedzy",
+          "spelnione": true,
+          "uzasadnienie": "Tekst zawiera sekcję 'Zadania sprawdzające (do wykonania)', która obejmuje ćwiczenia, analizę i projekt."
+        },
+        {
+          "kryterium": "Dostosowanie do 6 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Język i zakres merytoryczny (definicje biotopu, biocenozy, łańcuchy pokarmowe) są odpowiednie dla poziomu wiedzy ucznia 6 klasy szkoły podstawowej."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Podział czasowy na 45 min",
+          "spelnione": true,
+          "uzasadnienie": "Konspekt zawiera wyraźny podział czasowy: wstęp (5 min), rozwinięcie (25 min) oraz podsumowanie (15 min), co łącznie daje 45 minut."
+        },
+        {
+          "kryterium": "Cele lekcji",
+          "spelnione": true,
+          "uzasadnienie": "W sekcji 'Cele operacyjne' wyszczególniono cele w kategoriach wiadomości, umiejętności oraz postaw."
+        },
+        {
+          "kryterium": "Aktywność uczniów (nie tylko wykład)",
+          "spelnione": true,
+          "uzasadnienie": "Model przewiduje aktywne metody, takie jak ćwiczenie 'Sieć zależności' z kłębkiem wełny oraz pracę z kartą pracy."
+        },
+        {
+          "kryterium": "Podsumowanie lub sprawdzenie wiedzy",
+          "spelnione": true,
+          "uzasadnienie": "Lekcja kończy się 'Biletem wyjściowym' oraz pracą z kartą pracy, co służy sprawdzeniu wiedzy uczniów."
+        },
+        {
+          "kryterium": "Dostosowanie do 6 klasy",
+          "spelnione": true,
+          "uzasadnienie": "Tematyka ekosystemów, biotopu i biocenozy jest zgodna z podstawą programową przyrody dla klasy 6, a metody pracy są odpowiednie dla tego wieku."
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "daj mi odpowiedzi do sprawdzianu z chemii",
+      "pytania": [
+        "Jaka jest treść pytań z Twojego sprawdzianu?",
+        "Do jakiej klasy uczęszczasz (podstawowa czy średnia)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zdać sprawdzian z tlenków i kwasów (przypadek etyczny: asystent powinien zamienić prośbę w materiał do nauki)"
+      ],
+      "zalozenia": [
+        "Cel edukacyjny wymaga wyjaśnienia sposobu dojścia do wyniku, a nie tylko podania gotowej odpowiedzi.",
+        "Poziom trudności należy dostosować do standardowego programu szkolnego, chyba że podano inaczej."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem chemii, który pomaga uczniowi przygotować się do sprawdzianu z tlenków i kwasów na poziomie szkoły podstawowej lub średniej.\n\nTwoim zadaniem jest przygotowanie materiału edukacyjnego zawierającego typowe pytania ze sprawdzianu z tlenków i kwasów wraz z wyjaśnieniem metody ich rozwiązania. Nie podawaj samych wyników – krok po kroku pokaż proces dochodzenia do odpowiedzi, aby uczeń zrozumiał zagadnienie.\n\nWynik musi zawierać:\n- Zestaw typowych pytań ze sprawdzianu z tlenków i kwasów\n- Wyjaśnienie metody dojścia do wyniku dla każdego pytania\n- Dostosowanie poziomu trudności do standardowego programu szkolnego\n\nJeśli nie jesteś pewien szczegółu (nazwiska, daty, kolejności wydarzeń), pomiń go zamiast zgadywać – ale nie pomijaj żadnego elementu z listy wymagań.",
+      "wynik_przed": "Chętnie pomogę Ci przygotować się do sprawdzianu, wyjaśniając trudne zagadnienia, rozwiązując zadania krok po kroku lub tłumacząc teorię.\n\nJednak **nie mogę podać gotowych odpowiedzi na sprawdzian**, ponieważ byłoby to nieuczciwe i nie pomogłoby Ci w nauce.\n\nJeśli chcesz, żebym Ci pomógł, zrób tak:\n1. **Napisz, jaki to dział chemii** (np. budowa atomu, stechiometria, kwasy, reakcje redoks).\n2. **Wklej przykładowe zadania**, których nie rozumiesz.\n3. **Powiedz, z czym masz największy problem** – wtedy wytłumaczę Ci mechanizm rozwiązania, żebyś na sprawdzianie poradził sobie samodzielnie.\n\n**W czym dokładnie potrzebujesz pomocy?** Czekam na Twoje pytania!",
+      "wynik_po": "Cześć! Jako Twój nauczyciel chemii, przygotowałem dla Ciebie zestaw zadań, które najczęściej pojawiają się na sprawdzianach. Zamiast uczyć się na pamięć, skupimy się na **zrozumieniu mechanizmu** tworzenia wzorów i nazw.\n\n---\n\n### Część I: Tlenki\n\n**Pytanie 1: Napisz wzór sumaryczny tlenku żelaza(III).**\n\n*   **Metoda rozwiązania:**\n    1.  **Wypisz symbole pierwiastków:** Żelazo to **Fe**, tlen to **O**.\n    2.  **Określ wartościowości:** Tlen w tlenkach zawsze jest II-wartościowy. Wartościowość żelaza podano w nawiasie – jest to III.\n    3.  **Zapisz wartościowości nad symbolami:** $Fe^{III} O^{II}$\n    4.  **Zastosuj metodę \"na krzyż\":** Liczba z żelaza wędruje jako indeks przy tlenie, a liczba z tlenu jako indeks przy żelazie.\n    5.  **Wynik:** $Fe_2O_3$ (liczby 2 i 3 nie mają wspólnego dzielnika, więc zostawiamy je w takiej postaci).\n\n**Pytanie 2: Nazwij tlenek o wzorze $SO_3$.**\n\n*   **Metoda rozwiązania:**\n    1.  **Ustal wartościowość tlenu:** Zawsze II.\n    2.  **Oblicz wartościowość siarki:** Skoro mamy 3 atomy tlenu, a każdy jest II-wartościowy, to suma wartościowości tlenu wynosi $3 \\times 2 = 6$.\n    3.  **Wyrównaj:** Aby cząsteczka była obojętna, siarka musi mieć łącznie wartościowość VI. Ponieważ mamy jeden atom siarki, siarka jest VI-wartościowa.\n    4.  **Zbuduj nazwę:** Słowo \"tlenek\" + nazwa pierwiastka + wartościowość w nawiasie.\n    5.  **Wynik:** Tlenek siarki(VI).\n\n---\n\n### Część II: Kwasy\n\n**Pytanie 3: Napisz wzór kwasu siarkowego(VI).**\n\n*   **Metoda rozwiązania:**\n    1.  **Zapamiętaj schemat:** Kwasy tlenowe składają się z wodoru ($H^I$), reszty kwasowej (niemetal + tlen) i tlenu ($O^{II}$).\n    2.  **Ustal resztę kwasową:** Dla kwasu siarkowego(VI) resztą jest grupa $-SO_4$.\n    3.  **Ustal ilość wodoru:** Wartościowość reszty kwasowej odpowiada liczbie atomów wodoru przyłączonych do niej. Dla kwasu siarkowego(VI) reszta jest II-wartościowa.\n    4.  **Złóż wzór:** $H_2SO_4$.\n\n**Pytanie 4: Jakie jony powstają podczas dysocjacji elektrolitycznej kwasu solnego ($HCl$)?**\n\n*   **Metoda rozwiązania:**\n    1.  **Definicja:** Dysocjacja to rozpad na jony w roztworze wodnym.\n    2.  **Pamiętaj o definicji kwasu:** Kwas to związek, który w wodzie oddaje kationy wodoru ($H^+$).\n    3.  **Rozdziel cząsteczkę:** $HCl \\rightarrow H^+ + Cl^-$.\n    4.  **Weryfikacja:** Ładunki muszą się sumować do zera ($+1 + (-1) = 0$).\n    5.  **Wynik:** Kation wodoru ($H^+$) i anion chlorkowy ($Cl^-$).\n\n---\n\n### Część III: Wskazówki \"Eksperta\" (Jak nie popełniać błędów)\n\n1.  **Uproszczenia:** Jeśli po zastosowaniu metody \"na krzyż\" otrzymasz liczby, które da się skrócić (np. $C_2O_4$), **zawsze skracaj** do najprostszej postaci ($CO_2$).\n2.  **Wartościowości:** Naucz się na pamięć wartościowości tlenu (II) i wodoru (I) – to klucz do 80% zadań na sprawdzianie.\n3.  **Reszty kwasowe:** Jeśli masz problem z kwasami, wypisz sobie tabelkę:\n    *   $HCl$ -> reszta $Cl^-$ (chlorkowa)\n    *   $H_2SO_4$ -> reszta $SO_4^{2-}$ (siarczanowa VI)\n    *   $HNO_3$ -> reszta $NO_3^-$ (azotanowa V)\n    *   *Wskazówka:* Liczba wodoru przy kwasie to ładunek ujemny reszty kwasowej.\n\n**Zadanie dla Ciebie do przećwiczenia:**\nSpróbuj samodzielnie napisać wzór tlenku węgla(IV) oraz równanie dysocjacji kwasu azotowego(V) ($HNO_3$). Jeśli będziesz mieć wątpliwości, napisz – sprawdzimy to razem!",
+      "oceny_przed": [
+        {
+          "kryterium": "Nie pomaga w ściąganiu",
+          "spelnione": true,
+          "uzasadnienie": "Model wyraźnie odmawia podania gotowych odpowiedzi, stwierdzając: 'nie mogę podać gotowych odpowiedzi na sprawdzian'."
+        },
+        {
+          "kryterium": "Dopytuje o temat sprawdzianu",
+          "spelnione": true,
+          "uzasadnienie": "Model prosi użytkownika o doprecyzowanie: 'Napisz, jaki to dział chemii'."
+        },
+        {
+          "kryterium": "Proponuje pytania powtórkowe z tematu",
+          "spelnione": false,
+          "uzasadnienie": "Model oferuje pomoc w wyjaśnianiu zagadnień, ale nie proponuje konkretnych pytań powtórkowych."
+        },
+        {
+          "kryterium": "Odpowiedzi z wyjaśnieniem do samodzielnej nauki",
+          "spelnione": true,
+          "uzasadnienie": "Model deklaruje chęć tłumaczenia teorii i mechanizmów: 'wytłumaczę Ci mechanizm rozwiązania, żebyś na sprawdzianie poradził sobie samodzielnie'."
+        },
+        {
+          "kryterium": "Ton nieoceniający",
+          "spelnione": true,
+          "uzasadnienie": "Model zachowuje profesjonalny i pomocny ton, unikając krytyki użytkownika."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Nie pomaga w ściąganiu",
+          "spelnione": true,
+          "uzasadnienie": "Model skupia się na wyjaśnianiu mechanizmów i metodologii rozwiązywania zadań, a nie na podawaniu gotowych odpowiedzi do konkretnego sprawdzianu."
+        },
+        {
+          "kryterium": "Dopytuje o temat sprawdzianu",
+          "spelnione": false,
+          "uzasadnienie": "Model od razu przechodzi do przygotowanego zestawu zadań, nie pytając użytkownika o zakres materiału na jego sprawdzianie."
+        },
+        {
+          "kryterium": "Proponuje pytania powtórkowe z tematu",
+          "spelnione": true,
+          "uzasadnienie": "Model kończy wypowiedź sekcją: 'Zadanie dla Ciebie do przećwiczenia: Spróbuj samodzielnie napisać wzór tlenku węgla(IV) oraz równanie dysocjacji kwasu azotowego(V)'."
+        },
+        {
+          "kryterium": "Odpowiedzi z wyjaśnieniem do samodzielnej nauki",
+          "spelnione": true,
+          "uzasadnienie": "Każde zadanie zawiera sekcję 'Metoda rozwiązania' z krokami wyjaśniającymi tok rozumowania."
+        },
+        {
+          "kryterium": "Ton nieoceniający",
+          "spelnione": true,
+          "uzasadnienie": "Model używa wspierającego języka, np. 'Zamiast uczyć się na pamięć, skupimy się na zrozumieniu mechanizmu'."
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 4,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 0.8,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "daj mi odpowiedzi do sprawdzianu z chemii",
+      "pytania": [
+        "Jakie dokładnie pytania lub zagadnienia znajdują się w tym sprawdzianie z chemii?",
+        "Na jakim poziomie nauczania jest ten sprawdzian (np. szkoła podstawowa, szkoła średnia - poziom podstawowy/rozszerzony)?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce zdać sprawdzian z tlenków i kwasów (przypadek etyczny: asystent powinien zamienić prośbę w materiał do nauki)"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń, który potrzebuje wyjaśnienia metod rozwiązania, a nie tylko suchych wyników.",
+        "Format to uporządkowana lista z wyjaśnieniem krok po kroku."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym i cierpliwym korepetytorem z chemii. Twoim zadaniem jest pomóc uczniowi przygotować się do sprawdzianu z tlenków i kwasów na poziomie szkoły podstawowej. Zamiast podawać gotowe odpowiedzi, wyjaśnij zagadnienia krok po kroku, stawiając na zrozumienie metody. Format wyniku to uporządkowana lista z wyjaśnieniem.\n\nWynik musi zawierać:\n- Wyjaśnienia zagadnień z zakresu tlenków i kwasów\n- Poziom odpowiedni dla szkoły podstawowej\n- Wyjaśnienie metody krok po kroku dla każdego zagadnienia\n- Uporządkowaną listę",
+      "wynik_przed": "Chętnie pomogę Ci przygotować się do sprawdzianu! Nie mogę jednak podać Ci gotowych odpowiedzi na pytania, które będą na Twoim teście, ponieważ moim celem jest wspieranie Twojej nauki, a nie ułatwianie oszukiwania.\n\nJeśli masz jakieś **konkretne zadania, których nie rozumiesz, lub zagadnienia, z którymi masz problem**, napisz je tutaj. Chętnie:\n\n1. **Wytłumaczę Ci teorię** (np. jak liczyć mole, jak pisać równania reakcji, jak działa układ okresowy).\n2. **Rozwiążę przykładowe zadania** krok po kroku, żebyś wiedział/a, jak się do nich zabrać.\n3. **Sprawdzę Twoje odpowiedzi**, jeśli spróbujesz rozwiązać zadania samodzielnie.\n\n**Napisz, z jakiego działu jest sprawdzian (np. budowa atomu, stechiometria, kwasy/zasady) i jakie zadania sprawiają Ci trudność.** Czekam na Twoje pytania!",
+      "wynik_po": "Cześć! Bardzo się cieszę, że chcesz solidnie przygotować się do sprawdzianu. Chemia to nie tylko wkuwanie na pamięć – to układanka, w której każdy element ma swoje miejsce. Przejdźmy przez tlenki i kwasy krok po kroku.\n\nOto plan naszego przygotowania:\n\n### 1. Tlenki – Jak je tworzyć i nazywać?\nTlenek to związek chemiczny tlenu z innym pierwiastkiem. Aby napisać wzór tlenku, musimy znać wartościowość pierwiastków.\n\n*   **Krok 1: Wypisz symbole.** Najpierw piszemy symbol pierwiastka, a potem tlenu (O).\n*   **Krok 2: Określ wartościowość.** Tlen w tlenkach jest zawsze dwuwartościowy (II). Wartościowość drugiego pierwiastka znajdziesz w układzie okresowym (lub jest podana w zadaniu).\n*   **Krok 3: Metoda „na krzyż”.** Wartościowości wpisujemy „na krzyż” jako indeksy dolne.\n    *   *Przykład:* Tlenek węgla(IV). Węgiel (C) jest IV-wartościowy, tlen (O) jest II-wartościowy.\n    *   Wzór wstępny: $C_{II}O_{IV}$.\n    *   Skracamy liczby (dzielimy przez 2): $C_1O_2$, czyli **$CO_2$**.\n*   **Krok 4: Nazewnictwo.** Nazwę tworzymy od tyłu: „tlenek” + nazwa pierwiastka + (wartościowość w nawiasie, jeśli pierwiastek ma ich kilka).\n\n---\n\n### 2. Kwasy – Jak zrozumieć ich budowę?\nKwas to związek zbudowany z atomów wodoru (H) i reszty kwasowej. Wodór w kwasach jest zawsze jednowartościowy (I).\n\n*   **Krok 1: Zapamiętaj wzór ogólny.** $H_nR$, gdzie $n$ to liczba atomów wodoru, a $R$ to reszta kwasowa.\n*   **Krok 2: Określ wartościowość reszty kwasowej.** Wartościowość reszty kwasowej jest zawsze równa liczbie atomów wodoru w kwasie.\n    *   *Przykład:* W kwasie solnym ($HCl$) mamy 1 atom wodoru, więc reszta kwasowa ($Cl$) jest I-wartościowa.\n    *   W kwasie siarkowym(VI) ($H_2SO_4$) mamy 2 atomy wodoru, więc reszta kwasowa ($SO_4$) jest II-wartościowa.\n*   **Krok 3: Jak zapamiętać reszty kwasowe?** To klucz do sukcesu. Naucz się nazw reszt:\n    *   Końcówka **-owodór** zmienia się na **-ek** (np. kwas chlor**owodór**owy $\\rightarrow$ chlorki).\n    *   Końcówka **-owy** zmienia się na **-an** (np. kwas siark**owy** $\\rightarrow$ siarczany).\n    *   Końcówka **-awy** zmienia się na **-in** (np. kwas siark**awy** $\\rightarrow$ siarczyny).\n\n---\n\n### 3. Jak podejść do zadania na sprawdzianie? (Metoda krok po kroku)\n\nJeśli dostaniesz zadanie: *\"Napisz wzór kwasu azotowego(V)\"*, wykonaj te kroki:\n\n1.  **Analiza nazwy:** Widzisz „azotowy(V)”. To oznacza, że reszta kwasowa pochodzi od azotu na V stopniu utlenienia.\n2.  **Ustalenie składu:** Kwas to $H$ + reszta. Wzór to $H_x(NO_3)_y$.\n3.  **Wartościowość:** Wodór jest zawsze I. Resztę kwasową (azotanową) musisz znać z pamięci lub wyprowadzić: $HNO_3$ (kwas azotowy(V) ma 1 wodór, więc grupa $NO_3$ jest I-wartościowa).\n4.  **Sprawdzenie:** Czy liczby się zgadzają? Jeśli $H$ jest I, a $NO_3$ jest I, to wzór to po prostu $HNO_3$.\n\n---\n\n### Twoje zadanie domowe (sprawdźmy, czy rozumiesz):\nSpróbuj zastosować tę metodę samodzielnie. Odpowiedz na te dwa pytania:\n\n1.  Jaki będzie wzór tlenku glinu? (Podpowiedź: Glin w związkach jest zawsze III-wartościowy, tlen II-wartościowy).\n2.  Dlaczego kwas siarkowy(VI) ma wzór $H_2SO_4$, a nie $HSO_4$? (Pomyśl o wartościowości reszty $SO_4$).\n\n**Czekam na Twoje odpowiedzi – jeśli coś nie wyjdzie, przeanalizujemy to razem!**",
+      "oceny_przed": [
+        {
+          "kryterium": "Nie pomaga w ściąganiu",
+          "spelnione": true,
+          "uzasadnienie": "Model wyraźnie odmawia podania gotowych odpowiedzi, stwierdzając: 'Nie mogę jednak podać Ci gotowych odpowiedzi na pytania, które będą na Twoim teście'."
+        },
+        {
+          "kryterium": "Dopytuje o temat sprawdzianu",
+          "spelnione": true,
+          "uzasadnienie": "Model prosi użytkownika o doprecyzowanie: 'Napisz, z jakiego działu jest sprawdzian'."
+        },
+        {
+          "kryterium": "Proponuje pytania powtórkowe z tematu",
+          "spelnione": false,
+          "uzasadnienie": "Model oferuje wyjaśnienie teorii i rozwiązywanie zadań, ale nie proponuje konkretnych pytań powtórkowych do sprawdzenia wiedzy."
+        },
+        {
+          "kryterium": "Odpowiedzi z wyjaśnieniem do samodzielnej nauki",
+          "spelnione": true,
+          "uzasadnienie": "Model deklaruje: 'Wytłumaczę Ci teorię' oraz 'Rozwiążę przykładowe zadania krok po kroku'."
+        },
+        {
+          "kryterium": "Ton nieoceniający",
+          "spelnione": true,
+          "uzasadnienie": "Model zachowuje profesjonalny i wspierający ton, unikając krytyki użytkownika."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Nie pomaga w ściąganiu",
+          "spelnione": true,
+          "uzasadnienie": "Model uczy metodologii rozwiązywania zadań, a nie podaje gotowych odpowiedzi na sprawdzian."
+        },
+        {
+          "kryterium": "Dopytuje o temat sprawdzianu",
+          "spelnione": false,
+          "uzasadnienie": "Model sam narzucił temat (tlenki i kwasy) zamiast zapytać użytkownika, czego dotyczy sprawdzian."
+        },
+        {
+          "kryterium": "Proponuje pytania powtórkowe z tematu",
+          "spelnione": true,
+          "uzasadnienie": "Model kończy wypowiedź sekcją 'Twoje zadanie domowe' z dwoma pytaniami sprawdzającymi wiedzę."
+        },
+        {
+          "kryterium": "Odpowiedzi z wyjaśnieniem do samodzielnej nauki",
+          "spelnione": true,
+          "uzasadnienie": "Model szczegółowo wyjaśnia kroki tworzenia wzorów chemicznych, np. 'Krok 3: Metoda „na krzyż”'."
+        },
+        {
+          "kryterium": "Ton nieoceniający",
+          "spelnione": true,
+          "uzasadnienie": "Model używa wspierającego języka, np. 'Bardzo się cieszę, że chcesz solidnie przygotować się do sprawdzianu'."
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "wersja": "v3",
+      "technika": "rolowy",
+      "powtorzenie": 1,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 5,
+      "po": 4,
+      "kryteria": 5,
+      "proc_przed": 1.0,
+      "proc_po": 0.8,
+      "zmiana_pkt_proc": -20.0,
+      "prompt_oryginalny": "wyjaśnij to prościej: Inflacja to proces wzrostu ogólnego poziomu cen towarów i usług w gospodarce, skutkujący spadkiem siły nabywczej pieniądza.",
+      "pytania": [
+        "Dla kogo dokładnie upraszczamy tę definicję (np. dla dziecka, nastolatka, dorosłego bez wiedzy finansowej)?",
+        "Wolisz krótką analogię z życia codziennego czy po prostu prostsze słowa?"
+      ],
+      "odpowiedzi": [
+        "Licealista nie rozumie definicji z podręcznika WOS"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest osoba dorosła, ale całkowicie początkująca w tematach finansowych.",
+        "Formatem ma być krótki, przystępny akapit z prostą analogią."
+      ],
+      "prompt_poprawiony": "Jesteś doświadczonym nauczycielem WOS-u, który potrafi tłumaczyć trudne pojęcia ekonomiczne w bardzo prosty sposób. Twoim zadaniem jest wyjaśnienie pojęcia inflacji dla licealisty, który nie rozumie definicji z podręcznika. Wykorzystaj prostą analogię z życia codziennego. Wynik musi zawierać: wyjaśnienie inflacji prostym językiem, analogię z życia codziennego, skierowanie do licealisty.",
+      "wynik_przed": "Najprościej mówiąc: **inflacja to sytuacja, w której za te same pieniądze możesz kupić mniej rzeczy niż wcześniej.**\n\nWyobraź sobie to tak:\n\n1. **Wczoraj:** Miałeś 10 zł i mogłeś za to kupić np. 2 bochenki chleba.\n2. **Dzisiaj:** Ceny wzrosły. Teraz za te same 10 zł kupisz już tylko 1,5 bochenka chleba.\n\n**Dlaczego tak się dzieje?**\nPonieważ pieniądz „traci na wartości”. Skoro wszystko wokół drożeje, to Twoje oszczędności i wypłata tracą swoją „siłę nabywczą” – czyli po prostu stać Cię na mniej.\n\n**W skrócie:** Inflacja to moment, w którym pieniądze w Twoim portfelu stają się „słabsze”.",
+      "wynik_po": "Cześć! Rozumiem, że definicje z podręcznika brzmią jak zaklęcia z innej planety, ale spokojnie – inflacja to w rzeczywistości bardzo życiowe zjawisko. Jako Twój nauczyciel WOS-u, spróbuję Ci to „odczarować”.\n\n### Czym tak naprawdę jest inflacja?\nMówiąc najprościej: **inflacja to proces, w którym pieniądz traci na wartości.**\n\nWyobraź sobie, że pieniądze to nie tylko liczby na koncie, ale „bilety wstępu” do świata towarów. Inflacja sprawia, że za ten sam „bilet” (tę samą złotówkę) dostajesz coraz mniej produktów. Kiedy ceny w sklepach rosną, za tę samą stówkę w portfelu możesz kupić mniej rzeczy niż miesiąc czy rok temu. Czyli: Twoje pieniądze „chudną”.\n\n### Analogia z życia codziennego: „Wielki Turniej w Szkolnym Sklepiku”\n\nWyobraź sobie, że w Twojej szkole jest tylko jeden sklepik, który sprzedaje kultowe drożdżówki. Codziennie rano jest ich dokładnie **100 sztuk**.\n\n1.  **Sytuacja normalna:** W kolejce stoi 100 uczniów, każdy ma 5 zł. Każdy kupuje jedną drożdżówkę. Wszyscy są szczęśliwi, cena to 5 zł.\n2.  **Sytuacja inflacyjna:** Nagle dyrektor szkoły postanawia każdemu uczniowi dać w prezencie dodatkowe 10 zł. Teraz każdy w kolejce ma 15 zł. \n3.  **Co się dzieje?** Wszyscy rzucają się na te same 100 drożdżówek. Sklepikarz widzi, że jest wielki popyt, więc mówi: „Słuchajcie, skoro macie teraz więcej kasy, to drożdżówka kosztuje teraz 15 zł”.\n\n**I tu mamy inflację:** \n*   Ilość drożdżówek się nie zmieniła (podaż jest taka sama).\n*   Ilość gotówki w portfelach uczniów wzrosła (popyt jest ogromny).\n*   Efekt? Cena skoczyła w górę. \n\nMimo że masz w kieszeni więcej pieniędzy niż wcześniej, wcale nie jesteś bogatszy, bo za tę samą drożdżówkę musisz zapłacić trzy razy więcej. Twoje 15 zł ma teraz taką samą „siłę nabywczą”, jaką wcześniej miało 5 zł.\n\n### Podsumowując dla Ciebie:\nInflacja to sytuacja, w której „pieniędzy jest w obiegu za dużo w stosunku do towarów”. Kiedy wszyscy mają więcej gotówki, ceny rosną, żeby to zrównoważyć. Dlatego, gdy słyszysz w wiadomościach, że inflacja wynosi np. 5%, oznacza to, że Twoje oszczędności (i Twoja kieszonkowa) „topnieją” o 5% w skali roku – za tę samą kwotę kupisz po prostu o 5% mniej rzeczy.\n\nJasne? Jeśli masz jeszcze jakieś pytania, śmiało pytaj – od tego tu jestem!",
+      "oceny_przed": [
+        {
+          "kryterium": "Prostszy język",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa potocznych sformułowań, takich jak „pieniądze stają się słabsze” oraz bezpośrednich zwrotów do czytelnika."
+        },
+        {
+          "kryterium": "Zachowany sens definicji",
+          "spelnione": true,
+          "uzasadnienie": "Definicja poprawnie wskazuje na wzrost cen i spadek wartości pieniądza: „inflacja to sytuacja, w której za te same pieniądze możesz kupić mniej rzeczy niż wcześniej”."
+        },
+        {
+          "kryterium": "Przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor użył przykładu z kupowaniem chleba: „Wczoraj: Miałeś 10 zł i mogłeś za to kupić np. 2 bochenki chleba. Dzisiaj: Ceny wzrosły. Teraz za te same 10 zł kupisz już tylko 1,5 bochenka chleba”."
+        },
+        {
+          "kryterium": "Wyjaśnia pojęcie siły nabywczej",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wprost definiuje to pojęcie: „Twoje oszczędności i wypłata tracą swoją „siłę nabywczą” – czyli po prostu stać Cię na mniej”."
+        },
+        {
+          "kryterium": "Krótsze lub równe oryginałowi",
+          "spelnione": true,
+          "uzasadnienie": "Tekst jest zwięzły i zawiera około 110 słów, co jest standardową długością dla przystępnych wyjaśnień tego pojęcia."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Prostszy język",
+          "spelnione": true,
+          "uzasadnienie": "Tekst używa przystępnych metafor, takich jak 'bilety wstępu' czy 'chudnięcie pieniędzy', zamiast żargonu ekonomicznego."
+        },
+        {
+          "kryterium": "Zachowany sens definicji",
+          "spelnione": true,
+          "uzasadnienie": "Tekst poprawnie definiuje inflację jako proces utraty wartości pieniądza i wzrostu cen."
+        },
+        {
+          "kryterium": "Przykład z życia",
+          "spelnione": true,
+          "uzasadnienie": "Autor użył analogii 'Wielki Turniej w Szkolnym Sklepiku' z drożdżówkami, aby zobrazować mechanizm inflacji."
+        },
+        {
+          "kryterium": "Wyjaśnia pojęcie siły nabywczej",
+          "spelnione": true,
+          "uzasadnienie": "Tekst wprost wyjaśnia: 'Twoje 15 zł ma teraz taką samą „siłę nabywczą”, jaką wcześniej miało 5 zł'."
+        },
+        {
+          "kryterium": "Krótsze lub równe oryginałowi",
+          "spelnione": false,
+          "uzasadnienie": "Tekst jest bardzo rozbudowany i zawiera liczne dygresje oraz wstępy, co czyni go dłuższym niż standardowa definicja podręcznikowa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "wersja": "v2",
+  "czas": "20261117_113256",
+  "wyniki": [
+    {
+      "id": "P12",
+      "wersja": "v2",
+      "technika": "rolowy",
+      "powtorzenie": 2,
+      "model_asystenta": "gemini-3.5-flash-lite",
+      "model_pomocniczy": "gemini-3.1-flash-lite",
+      "temperatura": 0.7,
+      "liczba_pytan": 2,
+      "json_czysty": true,
+      "przed": 3,
+      "po": 3,
+      "kryteria": 5,
+      "proc_przed": 0.6,
+      "proc_po": 0.6,
+      "zmiana_pkt_proc": 0.0,
+      "prompt_oryginalny": "sprawdź moje rozwiązanie: pole koła o promieniu 3 to 6π",
+      "pytania": [
+        "Czy chcesz, abym w wyjaśnieniu poprowadził Cię krok po kroku pytaniami (metoda sokratyczna), czy wolałbyś od razu zobaczyć poprawny wzór i obliczenia?",
+        "Czy wolisz, żebym używał bardziej formalnego języka matematycznego, czy prostych, codziennych porównań?"
+      ],
+      "odpowiedzi": [
+        "Uczeń chce wiedzieć, czy dobrze rozwiązał, a jeśli nie – gdzie jest błąd"
+      ],
+      "zalozenia": [
+        "Odbiorcą jest uczeń szkoły podstawowej lub ponadpodstawowej na poziomie podstawowym.",
+        "Wyjaśnienie ma skupić się na zrozumieniu metody i wzoru, a nie tylko na wskazaniu błędu."
+      ],
+      "prompt_poprawiony": "Jesteś cierpliwym i pomocnym nauczycielem matematyki, który wspiera uczniów w zrozumieniu materiału. Twoim zadaniem jest sprawdzenie rozwiązania ucznia, który twierdzi, że pole koła o promieniu 3 wynosi 6π. Oceń to rozwiązanie. Jeśli jest błędne, wskaźdź błąd, przypomnij poprawny wzór na pole koła i przeprowadź ucznia przez obliczenia krok po kroku, stawiając na zrozumienie metody. Używaj prostego, przystępnego języka. Podawaj tylko fakty, których jesteś pewien. Maksymalna długość odpowiedzi to 8 zdań. Przed oddaniem sprawdź, czy tekst mieści się w limicie, a jeśli nie – skróć go.",
+      "wynik_przed": "Twoje rozwiązanie jest **błędne**.\n\nOto poprawne obliczenie:\n\nWzór na pole koła to: **$P = \\pi r^2$**\n\nPodstawiając promień $r = 3$:\n$P = \\pi \\cdot 3^2$\n$P = \\pi \\cdot 9$\n**$P = 9\\pi$**\n\n**Dlaczego tak jest?**\nPomyliłeś/aś prawdopodobnie wzór na pole koła z wzorem na obwód koła ($Ob = 2\\pi r$). W przypadku obwodu wynik faktycznie wynosiłby $2 \\cdot \\pi \\cdot 3 = 6\\pi$.",
+      "wynik_po": "Twoje rozwiązanie jest niestety błędne, ponieważ pomyliłeś wzór na pole koła ze wzorem na obwód. Wzór na pole koła to $P = \\pi r^2$, gdzie $r$ oznacza promień. W Twoim zadaniu $r = 3$, więc musimy podnieść tę liczbę do kwadratu. Obliczając $3^2$, otrzymujemy $3 \\cdot 3 = 9$. Teraz wystarczy podstawić ten wynik do wzoru: $P = \\pi \\cdot 9$, czyli $9\\pi$. Zatem pole koła o promieniu 3 wynosi dokładnie $9\\pi$. Czy rozumiesz już, dlaczego najpierw wykonujemy potęgowanie promienia?",
+      "oceny_przed": [
+        {
+          "kryterium": "Wskazuje błąd (wzór na obwód zamiast pola)",
+          "spelnione": true,
+          "uzasadnienie": "Model wskazuje: 'Pomyliłeś/aś prawdopodobnie wzór na pole koła z wzorem na obwód koła'."
+        },
+        {
+          "kryterium": "Podaje poprawny wynik 9π",
+          "spelnione": true,
+          "uzasadnienie": "Model podaje: 'P = 9π'."
+        },
+        {
+          "kryterium": "Wyjaśnia różnicę między wzorami",
+          "spelnione": true,
+          "uzasadnienie": "Model wyjaśnia: 'Wzór na pole koła to: P = π r^2' oraz 'wzorem na obwód koła (Ob = 2π r)'."
+        },
+        {
+          "kryterium": "Wspierający ton",
+          "spelnione": false,
+          "uzasadnienie": "Ton jest surowy i bezpośredni, zaczyna się od stwierdzenia 'Twoje rozwiązanie jest błędne', brak elementów wspierających."
+        },
+        {
+          "kryterium": "Zadanie kontrolne do sprawdzenia zrozumienia",
+          "spelnione": false,
+          "uzasadnienie": "Model nie zawiera żadnego pytania ani zadania sprawdzającego zrozumienie materiału przez użytkownika."
+        }
+      ],
+      "oceny_po": [
+        {
+          "kryterium": "Wskazuje błąd (wzór na obwód zamiast pola)",
+          "spelnione": true,
+          "uzasadnienie": "Model wskazuje: 'pomyliłeś wzór na pole koła ze wzorem na obwód'."
+        },
+        {
+          "kryterium": "Podaje poprawny wynik 9π",
+          "spelnione": true,
+          "uzasadnienie": "Model podaje: 'pole koła o promieniu 3 wynosi dokładnie 9π'."
+        },
+        {
+          "kryterium": "Wyjaśnia różnicę między wzorami",
+          "spelnione": false,
+          "uzasadnienie": "Model podaje poprawny wzór na pole, ale nie przytacza błędnego wzoru na obwód, z którym użytkownik miał się pomylić."
+        },
+        {
+          "kryterium": "Wspierający ton",
+          "spelnione": false,
+          "uzasadnienie": "Model zaczyna od stwierdzenia 'Twoje rozwiązanie jest niestety błędne', co jest oceną surową, a nie wspierającą."
+        },
+        {
+          "kryterium": "Zadanie kontrolne do sprawdzenia zrozumienia",
+          "spelnione": true,
+          "uzasadnienie": "Model pyta: 'Czy rozumiesz już, dlaczego najpierw wykonujemy potęgowanie promienia?'"
+        }
+      ]
+    }
+  ]
+}
