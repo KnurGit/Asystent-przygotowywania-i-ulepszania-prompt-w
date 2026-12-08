@@ -58,9 +58,7 @@ Pełna analiza: `results/analiza_v1_v4.md` oraz raport końcowy.
 | `results/_oryginaly.json` | Wyniki promptów oryginalnych, wspólne dla v1–v4 |
 | `results/analiza_*.md` | Analizy wyników kolejnych wersji |
 | `dziennik_iteracji.xlsx` | Wersje metapromptu, wyniki, podsumowanie, ręczna weryfikacja, dziennik decyzji |
-| `weryfikacja_reczna.html` | Karta ręcznej weryfikacji ocen sędziego |
 | `INSTRUKCJA.md` | Szczegółowa instrukcja uruchomienia |
-| `PROMPTY.md` | Historia promptów zespołu do AI użytych przy tworzeniu projektu |
 
 ## Uruchomienie
 
@@ -92,10 +90,9 @@ Plik `secrets.toml` jest wykluczony z repozytorium przez `.gitignore` – nie pu
 
 ## Użycie AI
 
-- Kod aplikacji (`app.py`, `pipeline.py`) wygenerował **Claude** (Anthropic) na podstawie naszych wymagań; zespół go uruchamiał, testował i zgłaszał błędy do poprawy.
+- Kod aplikacji (`app.py`, `pipeline.py`) wygenerował **Claude Opus 5.5** (Anthropic, rozmowa w aplikacji Claude) na podstawie naszych wymagań; zespół go uruchamiał, testował i zgłaszał błędy do poprawy.
 - Metaprompty, prompt sędziego, biblioteka przypadków, analizy i raport powstały we współpracy z Claude i zostały zweryfikowane przez zespół.
-- Wszystkie odpowiedzi w testach wygenerowały modele **Gemini** i nie były poprawiane ręcznie.
-- Nasze prompty do AI z całego procesu są w [`PROMPTY.md`](PROMPTY.md).
+- Wszystkie odpowiedzi w testach wygenerowały modele **Gemini** – w aplikacji `gemini-3.5-flash-lite` (asystent) i `gemini-3.1-flash-lite` (wyniki i sędzia), a w testach ręcznych przed zbudowaniem aplikacji czat Gemini – i nie były poprawiane ręcznie.
 
 ## Zespół
 
